@@ -5,6 +5,8 @@ interface FeatureCardProps {
   description: string;
   icon: string;
   href: string;
+  fullPage?: boolean;
+  actionLabel?: string;
   stats?: {
     label: string;
     value: string;
@@ -16,10 +18,13 @@ export default function FeatureCard({
   description,
   icon,
   href,
+  fullPage = false,
+  actionLabel = '了解更多',
   stats,
 }: FeatureCardProps) {
+  const CardLink = fullPage ? 'a' : Link;
   return (
-    <Link
+    <CardLink
       href={href}
       className="group bg-white border border-border rounded-xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1"
     >
@@ -54,9 +59,9 @@ export default function FeatureCard({
 
       {/* 箭头图标 */}
       <div className="flex items-center gap-2 text-primary text-sm font-medium mt-4 group-hover:gap-3 transition-all">
-        了解更多
+        {actionLabel}
         <span>→</span>
       </div>
-    </Link>
+    </CardLink>
   );
 }

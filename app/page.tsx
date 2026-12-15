@@ -23,7 +23,7 @@ export default function Home() {
               从这里开始探索
             </h2>
             <p className="text-foreground-muted max-w-2xl mx-auto text-lg leading-relaxed">
-              认识CC妈，阅读实战分享，体验学习地图与数学益智游戏
+              认识CC妈，阅读实战分享，体验历史博物馆、学习地图与数学益智游戏
             </p>
           </div>
 
@@ -77,6 +77,18 @@ export default function Home() {
               stats={{
                 label: "益智游戏",
                 value: "1个"
+              }}
+            />
+            <FeatureCard
+              title="历史时空博物馆"
+              description="穿越五千年，在朝代、地图、人物与古人生活中探索中国历史"
+              icon="🏛️"
+              href="/history"
+              fullPage
+              actionLabel="进入博物馆"
+              stats={{
+                label: "互动探索",
+                value: "六大主题"
               }}
             />
             <FeatureCard

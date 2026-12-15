@@ -7,6 +7,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 基础页面
   const staticPages = [
     {
+      url: `${baseUrl}/history`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    },
+    {
       url: baseUrl,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,

@@ -1,0 +1,463 @@
+{
+  "relics": [
+    {
+      "id": "bronze-ding",
+      "name": "后母戊鼎",
+      "period": "商",
+      "material": "青铜",
+      "image": "assets/relics/bronze-ding.svg",
+      "summary": "目前已知中国古代最重的青铜器，重832.84千克。",
+      "detail": "商代晚期的青铜方鼎。器腹内壁铸铭“后母戊”，是商王母亲的庙号。鼎身与四足一体铸造，鼎耳二次浇铸，需要一千多千克金属原料，可见商代冶铸规模之大。",
+      "evidenceType": "出土文物",
+      "museum": "中国国家博物馆",
+      "source": {
+        "title": "“后母戊”青铜方鼎 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247255.shtml"
+      },
+      "interactive": "点击部件",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/bronze-ding.jpg",
+      "photoAlt": "后母戊鼎正面局部特写，藏于中国国家博物馆",
+      "photoSource": {
+        "title": "File:HouMuWuDingFullView.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:HouMuWuDingFullView.jpg",
+        "author": "Mlogic",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "photoNote": "CC BY-SA 3.0，需署名"
+    },
+    {
+      "id": "oracle-bone",
+      "name": "大型牛骨刻辞",
+      "period": "商",
+      "material": "兽骨",
+      "image": "assets/relics/oracle-bone.svg",
+      "summary": "刻在牛骨上的文字，正面记述“甲辰之夕，有大骤风”。",
+      "detail": "甲骨阴刻文字并填朱，背面记载“北方有敌人入侵”等内容。殷墟共发现甲骨约15万片，单字5000多个，其中约4000多个可识读。",
+      "evidenceType": "出土文物",
+      "museum": "中国国家博物馆",
+      "source": {
+        "title": "大型牛骨刻辞 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_26026.shtml"
+      },
+      "interactive": "点击部件",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/oracle-bone.jpg",
+      "photoAlt": "商代牛骨刻辞特写，正面可见甲骨文字",
+      "photoSource": {
+        "title": "File:Shang Inscribed Ox Bone (9830574766).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Shang_Inscribed_Ox_Bone_(9830574766).jpg",
+        "author": "Gary Lee Todd（Flickr）/ Orizan（Commons 上传）",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "photoNote": "公有领域（CC0）"
+    },
+    {
+      "id": "jade-bi",
+      "name": "玉璧",
+      "period": "史前（良渚文化）",
+      "material": "玉",
+      "image": "assets/relics/jade-bi.svg",
+      "summary": "中间的孔叫“好”，四周的宽边叫“肉”。古人用它礼天。",
+      "detail": "《周礼》云“苍璧礼天”。良渚文化遗址出土大量玉璧，多成批出现在墓葬中，是礼玉的代表。",
+      "evidenceType": "出土文物",
+      "museum": "中国国家博物馆",
+      "source": {
+        "title": "玉璧 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247251.shtml"
+      },
+      "interactive": "切换光线",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/jade-bi.jpg",
+      "photoAlt": "良渚文化玉璧正面，藏于江苏南京博物院",
+      "photoSource": {
+        "title": "File:Liangzhu Culture Jade Bi Disc 09.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Bi_Disc_09.jpg",
+        "author": "Gary Lee Todd, Ph.D.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "photoNote": "公有领域（CC0）"
+    },
+    {
+      "id": "jade-cong",
+      "name": "人面纹玉琮",
+      "period": "史前（良渚文化）",
+      "material": "玉",
+      "image": "assets/relics/jade-cong.svg",
+      "summary": "外方内圆，四面刻着带羽冠的人面纹。",
+      "detail": "青灰色扁方柱体筒形，单节，内圆外方，中心孔两面对钻。在良渚文化玉器中，琮是象征神权的重器。",
+      "evidenceType": "出土文物",
+      "museum": "中国国家博物馆",
+      "source": {
+        "title": "人面纹玉琮 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202104/t20210415_249733.shtml"
+      },
+      "interactive": "拖动旋转",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/jade-cong.jpg",
+      "photoAlt": "人面纹玉琮侧视，藏于上海博物馆",
+      "photoSource": {
+        "title": "File:Liangzhu Culture Jade Cong 08.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Cong_08.jpg",
+        "author": "Gary Lee Todd, Ph.D.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "photoNote": "公有领域（CC0）"
+    },
+    {
+      "id": "bronze-owl-zun",
+      "name": "妇好青铜鸮尊",
+      "period": "商",
+      "material": "青铜",
+      "image": "assets/relics/bronze-owl-zun.svg",
+      "summary": "商王武丁的妻子妇好墓出土的一对青铜鸮尊之一。",
+      "detail": "整器为一站立鸮形，昂首、歧冠、钩喙，两爪粗壮，宽尾下垂。器身口内壁铸铭文“妇好”。妇好是中国历史上有据可查的第一位女将军。",
+      "evidenceType": "出土文物",
+      "museum": "中国国家博物馆",
+      "source": {
+        "title": "“妇好”青铜鸮尊 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202107/t20210728_250872.shtml"
+      },
+      "interactive": "拖动旋转",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/bronze-owl-zun.jpg",
+      "photoAlt": "妇好青铜鸮尊正面，藏于河南博物院",
+      "photoSource": {
+        "title": "File:Fuhao Owl Zun front.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Fuhao_Owl_Zun_front.jpg",
+        "author": "Cangminzho",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoNote": "CC BY-SA 4.0，需署名"
+    },
+    {
+      "id": "terracotta-warrior",
+      "name": "兵马俑",
+      "period": "秦",
+      "material": "陶",
+      "image": "assets/relics/terracotta-warrior.svg",
+      "summary": "1974年陕西临潼发现的陶俑陶马，模拟真实军阵。",
+      "detail": "秦始皇帝陵一号坑的兵马俑以陶俑陶马模拟真实军阵，是世界考古史上罕见的发现。俑的服饰、发式、兵器各有不同。",
+      "evidenceType": "出土文物",
+      "museum": "秦始皇帝陵博物院",
+      "source": {
+        "title": "一号坑 — 秦始皇帝陵博物院",
+        "url": "https://www.bmy.com.cn/pitone.html"
+      },
+      "interactive": "拖动旋转",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/terracotta-warrior.jpg",
+      "photoAlt": "秦兵马俑一号坑军阵局部",
+      "photoSource": {
+        "title": "File:Terracotta warriors.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Terracotta_warriors.jpg",
+        "author": "TarnishedPath",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoNote": "CC BY-SA 4.0，需署名"
+    },
+    {
+      "id": "tang-camel",
+      "name": "三彩釉陶载乐骆驼",
+      "period": "唐",
+      "material": "陶（三彩釉）",
+      "image": "assets/relics/tang-camel.svg",
+      "summary": "骆驼背上驮着5个人，中间一个胡人在跳舞。",
+      "detail": "这件陶俑表现的是长安百戏中的一个杂技节目。骆驼昂首挺立，驮载5个汉、胡成年男子，乐器仅残留一把琵琶，其余4人围坐演奏。",
+      "evidenceType": "出土文物",
+      "museum": "中国国家博物馆",
+      "source": {
+        "title": "三彩釉陶载乐骆驼 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247230.shtml"
+      },
+      "interactive": "拖动旋转",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/tang-camel.jpg",
+      "photoAlt": "唐三彩载乐骆驼俑正面，藏于中国国家博物馆",
+      "photoSource": {
+        "title": "File:Tang Sancai Porcelain with Musicians on a Camel.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Porcelain_with_Musicians_on_a_Camel.jpg",
+        "author": "Gary Lee Todd, Ph.D.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "photoNote": "公有领域（CC0）"
+    },
+    {
+      "id": "tang-gold-bowl",
+      "name": "唐鸳鸯莲瓣纹金碗",
+      "period": "唐",
+      "material": "金",
+      "image": "assets/relics/tang-gold-bowl.svg",
+      "summary": "高5.5厘米，重391克，唐代金银器的代表。",
+      "detail": "陕西历史博物馆藏唐鸳鸯莲瓣纹金碗，器身饰鸳鸯与莲瓣纹，为一级文物。唐代金银器工艺达到高峰。",
+      "evidenceType": "出土文物",
+      "museum": "陕西历史博物馆",
+      "source": {
+        "title": "唐鸳鸯莲瓣纹金碗 — 陕西历史博物馆",
+        "url": "https://www.sxhm.com/collections/detail/9975.html"
+      },
+      "interactive": "切换光线",
+      "isIllustration": true,
+      "illustrationNote": "示意图，非文物照片",
+      "photoNote": "未找到开放许可的实物照片，暂用示意图"
+    },
+    {
+      "id": "song-vase",
+      "name": "汝窑天青釉三足樽承盘",
+      "period": "宋",
+      "material": "瓷（汝窑）",
+      "image": "assets/relics/song-vase.svg",
+      "summary": "汝窑天青釉，温润如脂，工艺失传已久。",
+      "detail": "宋汝窑天青釉三足樽承盘，高4厘米，口径18.5厘米。汝、官、哥、钧、定是后世常说的五大名窑，汝窑位列第一。",
+      "evidenceType": "传世文物",
+      "museum": "故宫博物院",
+      "source": {
+        "title": "汝窑天青釉三足樽承盘 — 故宫博物院",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226762.html"
+      },
+      "interactive": "切换光线",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/song-vase.jpg",
+      "photoAlt": "汝窑天青釉弦纹尊正视，藏于故宫博物院",
+      "photoSource": {
+        "title": "File:Light-sky-blue Glazed Zun Container with Bowstring Patterns, Ru Ware, 2017-05-21.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Light-sky-blue_Glazed_Zun_Container_with_Bowstring_Patterns,_Ru_Ware,_2017-05-21.jpg",
+        "author": "Siyuwj",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoNote": "CC BY-SA 4.0，需署名。该照片与三足樽承盘同为故宫汝窑藏器，但为弦纹尊而非三足樽承盘。"
+    },
+    {
+      "id": "ming-porcelain",
+      "name": "青花缠枝花卉纹盘",
+      "period": "明（永乐）",
+      "material": "瓷（青花）",
+      "image": "assets/relics/ming-porcelain.svg",
+      "summary": "明代永乐年间的青花精品，用进口钴料绘制。",
+      "detail": "折沿，圆腹，圈足。盘心及内外壁皆绘缠枝花卉。青花用苏尼勃青料，色彩不匀，有结晶斑，釉面肥润光洁。",
+      "evidenceType": "传世文物",
+      "museum": "中国国家博物馆",
+      "source": {
+        "title": "青花缠枝花卉纹盘 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_28101.shtml"
+      },
+      "interactive": "拖动旋转",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/ming-porcelain.jpg",
+      "photoAlt": "青花缠枝花卉纹盘正面（明宣德）",
+      "photoSource": {
+        "title": "File:青花缠枝花卉纹盘 ZNQ.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E8%8A%B1%E7%BC%A0%E6%9E%9D%E8%8A%B1%E5%8D%89%E7%BA%B9%E7%9B%98_ZNQ.jpg",
+        "author": "Cangminzho",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoNote": "CC BY-SA 4.0，需署名"
+    },
+    {
+      "id": "qing-jade",
+      "name": "清玉器",
+      "period": "清",
+      "material": "玉",
+      "image": "assets/relics/qing-jade.svg",
+      "summary": "清代宫廷玉器工艺达到高峰。",
+      "detail": "故宫博物院收藏的清代玉器数量众多，材质、工艺、题材均达到古代玉器的高峰。玉石器是故宫藏品的重要门类。",
+      "evidenceType": "传世文物",
+      "museum": "故宫博物院",
+      "source": {
+        "title": "玉石器 — 故宫博物院",
+        "url": "https://www.dpm.org.cn/collection/jades/p/12.html"
+      },
+      "interactive": "切换光线",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/qing-jade.jpg",
+      "photoAlt": "清代玉龙正面，藏于辽宁博物馆",
+      "photoSource": {
+        "title": "File:Qing Jade Dragon 01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Qing_Jade_Dragon_01.jpg",
+        "author": "Gary Lee Todd, Ph.D.",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "photoNote": "公有领域（CC0）"
+    },
+    {
+      "id": "jiahu-flute",
+      "name": "贾湖骨笛",
+      "period": "史前（约公元前7000年）",
+      "material": "鹤类翅膀骨",
+      "image": "assets/relics/jiahu-flute.svg",
+      "summary": "中国境内目前发现年代最早的笛类乐器之一，至今约八千多年。",
+      "detail": "河南舞阳贾湖遗址出土，用鹤类翅膀骨制成，能吹出多个音阶。河南博物院藏。",
+      "evidenceType": "出土文物",
+      "museum": "河南博物院",
+      "source": {
+        "title": "舞阳贾湖骨笛 — 河南博物院",
+        "url": "https://www.chnmus.net/ch/collection/appraise/details.html?id=512152053903974657"
+      },
+      "interactive": "拖动旋转",
+      "isIllustration": false,
+      "illustrationNote": "实物照片（非文物照片说明）",
+      "photo": "assets/relics/photos/jiahu-flute.jpg",
+      "photoAlt": "贾湖骨笛正视，藏于漯河市博物馆",
+      "photoSource": {
+        "title": "File:Jiahu Bone Flute.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Jiahu_Bone_Flute.jpg",
+        "author": "ASHillocks",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoNote": "CC BY-SA 4.0，需署名"
+    }
+  ],
+  "inventions": [
+    {
+      "id": "paper",
+      "name": "造纸术",
+      "period": "汉（改进于东汉）",
+      "icon": "assets/icons/paper.svg",
+      "childExplanation": "西汉已有麻纸，东汉蔡伦用树皮、麻头、破布、旧渔网改进造纸工艺，纸从此便宜好用。",
+      "whyItMatters": "文字变得可以大量复制，知识传播的速度大大加快。",
+      "evidenceNote": "“蔡伦发明造纸术”是通俗说法，更准确的表述是“蔡伦改进造纸术”。",
+      "source": {
+        "title": "科技的力量 · 中国国家博物馆专题",
+        "url": "https://www.chnmuseum.cn/portals/0/web/zt/202012kxyjs/"
+      }
+    },
+    {
+      "id": "printing",
+      "name": "活字印刷术",
+      "period": "北宋",
+      "icon": "assets/icons/printing.svg",
+      "childExplanation": "毕昇用胶泥刻字，每字一印，火烧令硬。用铁板铺药排版印刷，一版排完还能拆开重复使用。",
+      "whyItMatters": "书籍不再需要整版雕刻，知识传播更快也更便宜。",
+      "evidenceNote": "据沈括《梦溪笔谈》记载。",
+      "source": {
+        "title": "活字印刷术 — 中国非物质文化遗产网",
+        "url": "https://www.ihchina.cn/art/detail/id/22243.html"
+      }
+    },
+    {
+      "id": "compass",
+      "name": "指南针",
+      "period": "北宋（用于航海）",
+      "icon": "assets/icons/compass.svg",
+      "childExplanation": "北宋末朱彧《萍洲可谈》记载了海船上使用指南针。南宋时已普遍用于航海。",
+      "whyItMatters": "船只在海上不再迷路，海上贸易因此大大扩展。",
+      "evidenceNote": "“指南针”的磁学原理更早被发现，此处指用于航海的时间。",
+      "source": {
+        "title": "指南针 — 河南省科学技术馆",
+        "url": "https://www.hstm.org.cn/dynamic/permanentPavilion/area/details.html?id=5600"
+      }
+    },
+    {
+      "id": "gunpowder",
+      "name": "火药",
+      "period": "唐末五代（用于军事）",
+      "icon": "assets/icons/gunpowder.svg",
+      "childExplanation": "火药大约在唐末五代开始用于军事，宋代出现多种火器。",
+      "whyItMatters": "火药改变了战争的方式，也改变了世界的历史。",
+      "evidenceNote": "火药的配方与用途有一个发展过程，不同史料记载略有差异。",
+      "source": {
+        "title": "中国国家博物馆 · 藏品",
+        "url": "https://www.chnmuseum.cn/zp/"
+      }
+    },
+    {
+      "id": "silk",
+      "name": "养蚕缫丝",
+      "period": "史前至商周",
+      "icon": "assets/icons/silk.svg",
+      "childExplanation": "中国人很早就学会养蚕、缫丝、织绸，丝绸成为重要的出口商品。",
+      "whyItMatters": "丝绸之路因它得名，丝绸是最早连接东西方的商品之一。",
+      "evidenceNote": "最早的丝绸实物可追溯到新石器时代晚期。",
+      "source": {
+        "title": "中国非物质文化遗产网",
+        "url": "https://www.ihchina.cn/"
+      }
+    },
+    {
+      "id": "bronze-casting",
+      "name": "青铜铸造",
+      "period": "商周",
+      "icon": "assets/icons/bronze.svg",
+      "childExplanation": "用泥模、陶范、合范浇铸出巨大而精美的青铜器。",
+      "whyItMatters": "后母戊鼎重832.84千克，需要一千多千克金属原料，说明商代冶铸规模巨大。",
+      "evidenceNote": "青铜器的合金比例与《考工记》的记载基本相符。",
+      "source": {
+        "title": "“后母戊”青铜方鼎 — 中国国家博物馆",
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247255.shtml"
+      }
+    },
+    {
+      "id": "porcelain",
+      "name": "瓷器",
+      "period": "东汉至唐宋",
+      "icon": "assets/icons/porcelain.svg",
+      "childExplanation": "瓷土高温烧成，表面施釉，比陶器更硬更亮。",
+      "whyItMatters": "宋代的汝、官、哥、钧、定五大名窑，把瓷器工艺推到高峰，瓷器大量出口。",
+      "evidenceNote": "瓷器最早出现于东汉时期，宋代达到高峰。",
+      "source": {
+        "title": "汝窑天青釉三足樽承盘 — 故宫博物院",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226762.html"
+      }
+    },
+    {
+      "id": "seismograph",
+      "name": "候风地动仪",
+      "period": "东汉",
+      "icon": "assets/icons/seismograph.svg",
+      "childExplanation": "张衡造出候风地动仪，能测出地震的方向。",
+      "whyItMatters": "这是世界上最早的测震仪器之一。",
+      "evidenceNote": "地动仪的原件已佚，今天的复制品根据《后汉书》记载复原。",
+      "source": {
+        "title": "科技的力量 · 中国国家博物馆专题",
+        "url": "https://www.chnmuseum.cn/portals/0/web/zt/202012kxyjs/"
+      }
+    },
+    {
+      "id": "canal",
+      "name": "大运河",
+      "period": "隋",
+      "icon": "assets/icons/canal.svg",
+      "childExplanation": "隋炀帝征发民力开凿大运河，从涿郡沟通海河、黄河、淮河、长江直到余杭。",
+      "whyItMatters": "它把北方政治中心与江南财赋连在了一起，全长两千多公里。",
+      "evidenceNote": "大运河至今仍在使用，部分河段列入世界文化遗产。",
+      "source": {
+        "title": "国家文物局",
+        "url": "http://www.ncha.gov.cn/"
+      }
+    },
+    {
+      "id": "calendar",
+      "name": "《授时历》",
+      "period": "元",
+      "icon": "assets/icons/calendar.svg",
+      "childExplanation": "郭守敬主持编成的历法，一年365.2425天，与今天使用的公历几乎相同。",
+      "whyItMatters": "农民可以更准确地知道什么时候播种、什么时候收获。",
+      "evidenceNote": "1280年颁行。",
+      "source": {
+        "title": "中国国家博物馆 · 藏品",
+        "url": "https://www.chnmuseum.cn/zp/"
+      }
+    }
+  ]
+}

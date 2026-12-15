@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<base href="/history/">
+<meta name="description" content="穿越五千年，探索中国历史中的朝代、地图、人物、古人生活、文明发明与历史闯关。">
+<link rel="canonical" href="https://ccma-ai.com/history">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>穿越五千年·中国历史时空博物馆</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="view-curtain" aria-hidden="true"><span class="curtain-gold"></span></div>
+<div class="letterbox letterbox-top" aria-hidden="true"></div>
+<div class="letterbox letterbox-bottom" aria-hidden="true"></div>
+
+<header id="site-header">
+  <div class="brand-row">
+    <button id="home-link" class="brand" aria-label="返回首页">穿越五千年</button>
+    <p class="brand-sub">中国历史时空博物馆</p>
+    <div class="header-actions">
+      <a class="ghost-btn small" href="/">返回CC妈官网</a>
+      <button id="cinema-mode-btn" class="ghost-btn small" aria-pressed="false">电影模式 · 适合录屏</button>
+      <button id="fullscreen-btn" class="icon-btn" aria-label="全屏演示">⛶</button>
+    </div>
+  </div>
+  <nav aria-label="主导航">
+    <button class="nav-btn active" data-view="home">首页</button>
+    <button class="nav-btn" data-view="timeline">朝代穿越</button>
+    <button class="nav-btn" data-view="map">历史地图</button>
+    <button class="nav-btn" data-view="people">历史人物</button>
+    <button class="nav-btn" data-view="life">古人生活</button>
+    <button class="nav-btn" data-view="invention">文明发明</button>
+    <button class="nav-btn" data-view="quiz">历史闯关</button>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="global-state" hidden>
+    <div id="loading-state">
+      <div class="loader-ring"></div>
+      <p>正在打开时空之门…</p>
+    </div>
+    <div id="error-state" hidden>
+      <h2>时空之门暂时无法打开</h2>
+      <p id="error-message">数据加载失败，请确认已通过本地服务器打开页面。</p>
+      <button id="retry-btn" class="primary-btn">重新加载</button>
+    </div>
+  </section>
+
+  <section id="view-home" class="view active">
+    <div class="hero">
+      <picture class="cinematic-picture">
+        <source type="image/webp" srcset="assets/scenes/render/home.webp">
+        <img class="hero-image" id="hero-image" src="assets/scenes/render/home.jpg" data-webp="assets/scenes/render/home.webp" data-jpg="assets/scenes/render/home.jpg" data-fallback="assets/scenes/home.svg" alt="" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async" width="1920" height="960">
+      </picture>
+      <div id="hero-dust" class="hero-dust" aria-hidden="true"></div>
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">沉浸式 · 教育 · 离线可玩</p>
+        <h1>穿越五千年<span>中国历史时空博物馆</span></h1>
+        <p class="lede">如果能穿越时空，你想先去哪一站？走进古人的街巷，认识历史人物，寻找文物里的小秘密。</p>
+        <div class="hero-actions">
+          <button class="primary-btn" data-goto="timeline">开始朝代穿越</button>
+          <button class="ghost-btn" id="auto-tour-btn">自动穿越</button>
+        </div>
+      </div>
+    </div>
+    <div class="portal-grid">
+      <button class="portal" data-goto="timeline" data-reveal><img class="portal-icon" src="assets/icons/timeline.svg" alt=""><strong>朝代穿越</strong><small>走进不同的历史年代</small></button>
+      <button class="portal" data-goto="map" data-reveal><img class="portal-icon" src="assets/icons/map.svg" alt=""><strong>历史地图</strong><small>认识历史中的地点</small></button>
+      <button class="portal" data-goto="people" data-reveal><img class="portal-icon" src="assets/icons/people.svg" alt=""><strong>历史人物</strong><small>结识古人的智慧与勇气</small></button>
+      <button class="portal" data-goto="life" data-reveal><img class="portal-icon" src="assets/icons/life.svg" alt=""><strong>古人生活</strong><small>逛一逛汉长安与唐宋市集</small></button>
+      <button class="portal" data-goto="invention" data-reveal><img class="portal-icon" src="assets/icons/invention.svg" alt=""><strong>文明发明</strong><small>探索发明与文物的秘密</small></button>
+      <button class="portal" data-goto="quiz" data-reveal><img class="portal-icon" src="assets/icons/quiz.svg" alt=""><strong>历史闯关</strong><small>挑战自己，收集徽章</small></button>
+    </div>
+  </section>
+
+  <section id="view-timeline" class="view">
+    <div class="section-head">
+      <h2>朝代穿越</h2>
+      <p class="muted">左侧目录选朝代，右侧舞台立刻换景；胶片条可横向滑动，<kbd>←</kbd> <kbd>→</kbd> 键切换阶段。</p>
+    </div>
+
+    <div class="timeline-shell">
+      <div class="timeline-controls">
+        <button id="timeline-play" class="icon-btn" aria-label="播放时间轴">▶</button>
+        <div class="timeline-actions">
+          <span id="timeline-count">0 / 0</span>
+          <button id="timeline-zoom-out" class="icon-btn small" aria-label="缩小胶片条">−</button>
+          <button id="timeline-zoom-in" class="icon-btn small" aria-label="放大胶片条">＋</button>
+        </div>
+      </div>
+      <div id="filmstrip" class="filmstrip" role="group" aria-label="历史阶段胶片条"></div>
+      <div id="filmstrip-ruler" class="filmstrip-ruler" aria-hidden="true"></div>
+      <button id="lanes-toggle" class="lanes-toggle" aria-expanded="false" aria-controls="timeline-lanes-panel">
+        <span class="lanes-toggle-title">并行政权全图 · 看同时存在的政权</span>
+        <span id="lanes-count" class="lanes-toggle-count"></span>
+        <span class="lanes-toggle-caret" aria-hidden="true">▾</span>
+      </button>
+      <div id="timeline-lanes-panel" class="lanes-panel" hidden>
+        <div id="timeline-lanes" class="lanes-board"></div>
+        <div id="lanes-legend" class="lanes-legend"></div>
+        <p class="timeline-caption">横轴：公元前 7000 年 — 公元 2026 年。每一行是一个政权，色块长度表示它在时间轴上的存续区间；同一时期上下重叠的色块就是并存的政权。点击色块或政权名可选中该阶段。</p>
+      </div>
+    </div>
+
+    <div class="timeline-layout">
+      <div id="period-directory-wrap" class="directory-wrap">
+        <button id="directory-toggle" class="directory-toggle" aria-expanded="false" aria-controls="period-directory">朝代目录 · 展开选择</button>
+        <aside id="period-directory" class="period-directory" aria-label="历史阶段目录"></aside>
+      </div>
+      <section id="period-stage" class="period-stage" aria-live="polite" aria-label="朝代舞台"></section>
+    </div>
+  </section>
+
+  <section id="view-map" class="view">
+    <div class="section-head">
+      <h2>历史地图</h2>
+      <p class="muted">选择一个时代，看看资料中有哪些地点。</p>
+      <p id="map-year" class="muted"></p>
+      <p id="map-source" class="muted"></p>
+    </div>
+    <div id="map-picker" class="chip-row"></div>
+    <div class="map-mode-row">
+      <div id="map-mode-switch" class="chip-row map-mode-switch" role="group" aria-label="地图类型切换">
+        <button class="chip" data-map-mode="real">真实疆域图</button>
+        <button class="chip" data-map-mode="schematic">地点关系示意</button>
+      </div>
+      <p id="map-mode-note" class="muted"></p>
+    </div>
+    <div class="map-layout">
+      <div id="map-stage" class="map-stage"></div>
+      <aside id="map-info" class="info-card"></aside>
+    </div>
+    <section id="map-reference" class="info-card map-reference" aria-label="真实疆域图信息" hidden></section>
+    <dialog id="map-image-dialog" aria-labelledby="map-image-title">
+      <div class="map-image-toolbar">
+        <h3 id="map-image-title">参考图查看</h3>
+        <button id="map-image-zoom" class="ghost-btn" type="button" aria-pressed="false">放大图片</button>
+        <button id="map-image-reset" class="ghost-btn" type="button">复位</button>
+        <button id="map-image-close" class="primary-btn" type="button">关闭</button>
+      </div>
+      <div id="map-image-metadata"></div>
+      <div id="map-image-scroll" class="map-image-scroll" tabindex="0" aria-label="参考图，可滚动查看；滚轮缩放，双击复位"><img id="map-image-large" alt="" style="display:none"></div>
+      <p class="muted map-image-hint">滚轮缩放 · 双击复位</p>
+    </dialog>
+  </section>
+
+  <section id="view-people" class="view">
+    <div id="people-banner" class="view-banner"></div>
+    <p id="people-portrait-note" class="view-note"></p>
+    <div id="people-filter" class="chip-row"></div>
+    <div id="people-grid" class="card-grid"></div>
+  </section>
+
+  <section id="view-life" class="view">
+    <div class="section-head"><h2>古人生活</h2></div>
+    <div id="life-picker" class="chip-row"></div>
+    <div class="life-layout">
+      <div id="life-stage" class="life-stage"></div>
+      <aside id="life-info" class="info-card"></aside>
+    </div>
+    <dialog id="life-image-dialog" aria-labelledby="life-image-title">
+      <div class="life-image-heading"><h3 id="life-image-title"></h3><button id="life-image-close" class="ghost-btn" type="button" aria-label="关闭生活图像大图">关闭 ✕</button></div>
+      <div id="life-image-detail"></div>
+    </dialog>
+  </section>
+
+  <section id="view-invention" class="view">
+    <div id="invention-banner" class="view-banner"></div>
+    <p id="invention-photo-note" class="view-note invention-note"></p>
+    <div id="invention-grid" class="card-grid"></div>
+    <h3>文物馆</h3>
+    <div id="relic-picker" class="chip-row"></div>
+    <div class="relic-layout">
+      <div id="relic-stage" class="relic-stage"><div id="relic-backdrop" class="relic-backdrop" aria-hidden="true"></div><div id="relic-object"><img id="relic-img" alt="文物示意图"></div></div>
+      <aside id="relic-info" class="info-card"></aside>
+    </div>
+    <div class="relic-controls">
+      <button id="relic-spin" class="ghost-btn">开始旋转</button>
+      <button id="relic-zoom-in" class="ghost-btn">放大</button>
+      <button id="relic-zoom-out" class="ghost-btn">缩小</button>
+      <button id="relic-reset" class="ghost-btn">复位</button>
+      <button id="relic-details" class="ghost-btn">切换细节</button>
+    </div>
+    <p id="relic-rotate-hint" class="relic-rotate-hint"></p>
+  </section>
+
+  <section id="view-quiz" class="view">
+    <div id="quiz-banner" class="view-banner"></div>
+    <div id="quiz-picker" class="chip-row"></div>
+    <div id="quiz-stage"></div>
+    <div class="badge-panel"><h3>我的徽章</h3><div id="badge-grid"></div></div>
+  </section>
+</main>
+
+<div id="person-modal" class="modal" hidden><div class="modal-inner"><button class="close-btn" aria-label="关闭">✕</button><div id="person-detail"></div></div></div>
+
+<footer id="site-footer">
+  <p id="footer-note">地图与文物的图片来源、许可与署名见各模块内的说明栏；原创示意图与生成插画均已标注，不冒充历史照片或精确疆域。</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
