@@ -92,14 +92,12 @@ export default function Home() {
               }}
             />
             <FeatureCard
-              title="学习地图"
-              description="从知识之间的联系出发，探索适合家庭使用的互动学习路径"
+              title="小学数学知识地图"
+              description="按主题探索小学数学，查找知识点和它们之间的联系"
               icon="🗺️"
-              href="/learning-maps"
-              stats={{
-                label: "当前已上线",
-                value: "小学数学"
-              }}
+              href="/map"
+              fullPage
+              actionLabel="打开数学地图"
             />
           </div>
         </div>
