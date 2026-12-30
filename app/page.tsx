@@ -99,6 +99,18 @@ export default function Home() {
               fullPage
               actionLabel="打开数学地图"
             />
+            <FeatureCard
+              title="魔法物理实验书"
+              description="初中物理 3D 互动实验室，亲手操作立体实验，探索看不见的物理世界"
+              icon="⚡"
+              href="/physics"
+              fullPage
+              actionLabel="翻开实验书"
+              stats={{
+                label: "3D 互动实验",
+                value: "33个已上线"
+              }}
+            />
           </div>
         </div>
       </section>
