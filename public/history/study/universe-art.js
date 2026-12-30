@@ -150,12 +150,8 @@ export function createEventSpace(svg, map, period) {
 export function tangContext(event) {
   const entry = info(event.id);
   if (!entry) return [];
-  const illustration = entry.portrait;
   return h("section", { class: "universe-event-context" },
     h("h3", {}, "关联人物"), p(entry.people),
-    illustration && h("figure", { class: "universe-portrait" },
-      h("img", { "data-portrait": "../assets/people/portraits/" + illustration[0] + ".webp", alt: illustration[1] + "的艺术形象", decoding: "async" }),
-      h("figcaption", {}, illustration[1] + " · 馆内 AI 艺术形象")),
     h("h3", {}, "馆内互动"),
     entry.interaction ? link(entry.interaction[0], "../#" + entry.interaction[1], "period-source") :
       p("暂无对应的馆内互动入口。可查看相关事件与出处。", "atlas-note"));

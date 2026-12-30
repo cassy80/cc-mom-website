@@ -1,10 +1,18 @@
 {
   "schemaVersion": 1,
   "edition": "rj-g7a-2024",
-  "channel": "private-loopback",
-  "publicReleaseAllowed": false,
+  "channel": "public",
+  "publicReleaseAllowed": true,
   "defaultShard": "cn-qin",
   "shards": [
-    {"id": "cn-qin", "region": "cn", "unit": "u03", "title": "秦朝", "lessons": ["l9", "l10"], "file": "cn-qin.json"}
-  ]
+    {
+      "id": "cn-qin",
+      "region": "cn",
+      "unit": "u03",
+      "title": "秦朝",
+      "lessons": [],
+      "file": "cn-qin.json"
+    }
+  ],
+  "releaseId": "history-public-20261230-1"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "channel": "private-loopback",
-  "publicReleaseAllowed": false,
+  "channel": "public",
+  "publicReleaseAllowed": true,
   "periods": [
     {
       "id": "pre-qin",
@@ -190,5 +190,6 @@
       "events": 8,
       "relations": 6
     }
-  ]
+  ],
+  "releaseId": "history-public-20261230-1"
 }

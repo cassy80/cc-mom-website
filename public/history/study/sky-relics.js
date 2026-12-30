@@ -26,8 +26,7 @@ export function relicIcon(id, fallback) {
       const image = h("img", { width: "40", height: "40", alt: "", decoding: "async" });
       image.addEventListener("load", () => node.classList.add("has-relic"), { once: true });
       image.addEventListener("error", () => image.remove(), { once: true });
-      image.srcset = src + "-40.webp 1x, " + src + "-80.webp 2x";
-      image.src = src + "-40.webp";
+      image.src = src + ".svg";
       node.append(image);
     }
   };

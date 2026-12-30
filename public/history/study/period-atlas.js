@@ -214,8 +214,8 @@ export function overview(context, graph) {
     host.setAttribute("aria-busy", "true");
     try {
       const index = await read("periods");
-      if (index.schemaVersion !== 1 || index.channel !== "private-loopback" ||
-          index.publicReleaseAllowed !== false || !Array.isArray(index.periods)) throw new Error("时期清单格式");
+      if (index.schemaVersion !== 1 || index.channel !== "public" ||
+          index.publicReleaseAllowed !== true || !Array.isArray(index.periods)) throw new Error("时期清单格式");
       if (context.signal.aborted) return;
       periods = index.periods;
       sky = createSky(periods, periodRoute, context.signal);

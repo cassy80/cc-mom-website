@@ -1,0 +1,45 @@
+展图权利说明
+开放图像的许可适用于所列文件及其派生用途。
+
+study/media/civilizations/coin-augustus-aureus.webp
+署名：Friedenstein Stiftung Gotha
+来源：https://commons.wikimedia.org/wiki/File:Römisches_Reich,_Augustus,_13-14_n._Chr._Inventarnummer_1._Co14675.jpg
+图像许可：CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+改动：币面取景并转 WebP
+
+study/media/civilizations/coin-qin.webp
+署名：Gary Lee Todd
+来源：https://commons.wikimedia.org/wiki/File:026_S-83_Qin_Ban_Liang,_221-208_BC,_30mm.jpg
+图像许可：CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+改动：币面取景并转 WebP
+
+study/media/civilizations/coin-quadrigatus.webp
+署名：Jona Lendering
+来源：https://www.livius.org/pictures/a/roman-coins/coin-of-janus
+图像许可：CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+改动：缩放并转 WebP
+
+study/media/civilizations/coin-west-han.webp
+署名：Gary Lee Todd
+来源：https://commons.wikimedia.org/wiki/File:Western_Han_Wuzhu_Coins.jpg
+图像许可：CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+改动：币面取景并转 WebP
+
+study/media/civilizations/nara/small-wild-goose.webp
+署名：KQuhen
+来源：https://commons.wikimedia.org/wiki/File:Xian_Small_Wild_Goose_Pagoda_01.jpg
+图像许可：CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+改动：等比缩放并转 WebP
+
+study/media/civilizations/nara/yakushiji-east.webp
+署名：Tokumeigakarinoaoshima
+来源：https://commons.wikimedia.org/wiki/File:Yakushiji_Temple_East-Pagoda.jpg
+图像许可：CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+改动：等比缩放并转 WebP
+
+study/media/civilizations/quadrigatus.webp
+署名：Jona Lendering
+来源：https://www.livius.org/pictures/a/roman-coins/coin-of-janus
+图像许可：CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+改动：缩放并转 WebP
+

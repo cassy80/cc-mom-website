@@ -31,13 +31,18 @@ const scenes = {
     "Gary Todd／中国国家博物馆", collection + "Eastern_Han_Pottery_Cart_%26_Horse.jpg", "CC0", cc + "publicdomain/zero/1.0/"),
   hanWork: artifact(life + "han-work.webp", "东汉纺织题材画像石", "公元25—220年 · 东汉",
     "Augustohai／徐州汉画像石艺术馆", collection + "%E7%BA%BA%E7%BB%8700235.jpg", "CC BY-SA 4.0", cc + "licenses/by-sa/4.0/"),
-  xinHuoQuan: artifact(local("xin-huoquan-78-00928"), "新莽货泉",
-    "货泉币种始于公元14年 · 此件具体铸年未载", "国立历史博物馆藏品 78-00928",
-    "https://collections.culture.tw/Object?RNO=NzgtMDA5Mjg%3D&SYSUID=14",
-    "CC BY", "https://collections.culture.tw/GALApplyDesc", "馆方原有标记及比例尺保留，转 WebP"),
+  xinHuoQuan: {
+    path: "./media/civilizations/xin-huoquan-catalog.svg",
+    title: "新莽货泉",
+    date: "货泉币种始于公元14年 · 此件具体铸年未载",
+    credit: "国立历史博物馆藏品 78-00928",
+    url: "https://collections.culture.tw/Object?RNO=NzgtMDA5Mjg%3D&SYSUID=14",
+    kind: "馆藏文字卡",
+    fit: "contain"
+  },
   quadrigatus: artifact(local("quadrigatus"), "罗马共和国四马车银币", "约公元前225—212年 · 铸造断代",
     "Jona Lendering／维也纳艺术史博物馆", "https://www.livius.org/pictures/a/roman-coins/coin-of-janus",
-    "CC0", cc + "publicdomain/zero/1.0/"),
+    "CC0", cc + "publicdomain/zero/1.0/", "缩放并转 WebP"),
   denarius: artifact(local("denarius"), "罗马共和国第纳尔银币", "约公元前211—150年 · 铸造断代",
     "Stuart Noon／Portable Antiquities Scheme", collection + "Roman_Republican_silver_denarius._(FindID_274385).jpg",
     "CC BY-SA 2.0", cc + "licenses/by-sa/2.0/", "裁去照片外缘量尺并转 WebP"),
@@ -195,11 +200,10 @@ const cash = {
   eastHan: coin("east-han", "东汉五铢", "东汉（公元25—220年） · 邯郸博物馆展陈断代", todd + "／邯郸博物馆",
     collection + "Eastern_Han_Ancient_Chinese_Wuzhu_Coins_(15440331863).jpg", "CC0", "publicdomain/zero/1.0/",
     "取馆展五铢一枚，作为东汉币类背景。具体铸年未载。"),
-  xin: coin("xin", scenes.xinHuoQuan.title, scenes.xinHuoQuan.date, scenes.xinHuoQuan.credit, scenes.xinHuoQuan.url,
-    scenes.xinHuoQuan.license, scenes.xinHuoQuan.licenseUrl),
-  xinContinued: coin("xin", "东汉初沿用的货泉", scenes.xinHuoQuan.date, scenes.xinHuoQuan.credit, scenes.xinHuoQuan.url,
-    scenes.xinHuoQuan.license, scenes.xinHuoQuan.licenseUrl, "东汉初货泉仍与旧钱混合流通。",
-    "https://collections.culture.tw/ncku_collectionsweb/Collection?GID=MYMGMNM4"),
+  xin: scenes.xinHuoQuan,
+  xinContinued: { ...scenes.xinHuoQuan, title: "东汉初沿用的货泉",
+    note: "东汉初货泉仍与旧钱混合流通。",
+    contextUrl: "https://collections.culture.tw/ncku_collectionsweb/Collection?GID=MYMGMNM4" },
   quadrigatus: { ...scenes.quadrigatus, path: local("coin-quadrigatus"), edit: "币面缩放并转 WebP" },
   republic: { ...scenes.denarius, path: local("coin-republic"), edit: "取正面特写并转 WebP" },
   sergianus: coin("sergianus", "塞尔吉亚努斯第纳尔", "公元前118—107年 · 发行断代", cng,
@@ -274,9 +278,51 @@ const scenePairs = {
 
 export const themeFor = stop => scenePairs[stop]?.theme || (stop === "b202" ? "市集" : "钱币");
 
+const schematicPaths = {
+  "../assets/relics/photos/terracotta-warrior.jpg": "../assets/relics/terracotta-warrior.svg",
+  "./media/civilizations/coin-republic.webp": "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/denarius.webp": "./media/civilizations/schematic/denarius.svg",
+  "../assets/life/details/web/han-house.webp": "../assets/icons/gate.svg",
+  "../assets/scenes/render/han-life.webp": "../assets/scenes/han.svg",
+  "../assets/scenes/render/han.webp": "../assets/scenes/han.svg",
+  "../assets/life/details/web/han-market.webp": "./media/civilizations/schematic/cash.svg",
+  "./media/civilizations/coin-sergianus.webp": "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/coin-san-guan.webp": "./media/civilizations/schematic/cash.svg",
+  "./media/civilizations/octavian.webp": "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/coin-octavian.webp": "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/augustan-villa.webp": "./media/civilizations/schematic/architecture.svg",
+  "./media/civilizations/coin-augustus-lyon.webp": "./media/civilizations/schematic/denarius.svg",
+  "../assets/life/details/web/han-travel.webp": "../assets/icons/wheel.svg",
+  "../assets/life/details/web/han-transport.webp": "../assets/icons/wheel.svg",
+  "./media/civilizations/coin-tiberius.webp": "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/coin-east-han.webp": "./media/civilizations/schematic/cash.svg",
+  "./media/civilizations/pompeii-forum.webp": "./media/civilizations/schematic/architecture.svg",
+  "./media/civilizations/coin-titus.webp": "./media/civilizations/schematic/denarius.svg",
+  "../assets/life/details/web/han-work.webp": "./media/civilizations/schematic/textile.svg",
+  "./media/civilizations/colosseum.webp": "./media/civilizations/schematic/architecture.svg",
+  "./media/civilizations/coin-trajan.webp": "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/porta-nigra.webp": "./media/civilizations/schematic/architecture.svg",
+  "./media/civilizations/coin-commodus.webp": "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/han-woven-silk.webp": "./media/civilizations/schematic/textile.svg",
+  "./media/civilizations/roman-egypt-wool-linen.webp": "./media/civilizations/schematic/pile-textile.svg",
+  "./media/civilizations/coin-paula.webp": "./media/civilizations/schematic/denarius.svg"
+};
+
+function publicScene(scene) {
+  const path = schematicPaths[scene?.path];
+  if (!path) return scene;
+  return {
+    path, title: scene.title, date: scene.date,
+    kind: "馆方原创示意", credit: "中国历史时空博物馆",
+    reference: scene.contextUrl || scene.url,
+    note: "示意图用于理解器型、结构或主题。原始资料可从展签打开。",
+    fit: "contain"
+  };
+}
+
 export function sceneFor(stop, lane) {
   const pair = scenePairs[stop]?.panels || coinAndMarketPairs[stop];
-  return pair?.[lane === "cn" ? 0 : 1];
+  return publicScene(pair?.[lane === "cn" ? 0 : 1]);
 }
 
 export function previousScenesFor(stop, lane) {
@@ -292,5 +338,5 @@ export function previousScenesFor(stop, lane) {
     path: life + "han-market.webp", title: "西汉五铢原馆展全图", date: cash.westHan.date, credit: cash.westHan.credit,
     url: cash.westHan.url, license: cash.westHan.license, licenseUrl: cash.westHan.licenseUrl
   });
-  return prior;
+  return prior.map(publicScene).filter(scene => scene.path !== primary?.path);
 }

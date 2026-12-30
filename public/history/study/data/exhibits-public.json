@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "id": "rj-g7a-2024"
+  },
+  "points": {},
+  "sources": {
+    "qin": {
+      "title": "《史记·秦始皇本纪》",
+      "locator": "秦王政二十六年及秦末纪事",
+      "url": "https://zh.wikisource.org/wiki/史記/卷006"
+    },
+    "age": {
+      "title": "大都会艺术博物馆《秦汉帝国时代》",
+      "locator": "展览图录导言及秦始皇陵陶俑主题",
+      "url": "https://www.metmuseum.org/met-publications/age-of-empires-art-of-the-qin-and-han-dynasties"
+    },
+    "roman": {
+      "title": "大都会艺术博物馆《北非西部年表》",
+      "locator": "公元前218年汉尼拔进军意大利；前202年扎马之战",
+      "url": "https://www.metmuseum.org/toah/ht/04/afw"
+    },
+    "chen": {
+      "title": "《史记·陈涉世家》",
+      "locator": "赴戍途中遇雨、起事及张楚叙事；对秦法的描述采用该书叙事口径",
+      "url": "https://zh.wikisource.org/wiki/史記/卷048"
+    },
+    "han": {
+      "title": "大都会艺术博物馆《汉代》",
+      "locator": "西汉、东汉分期；馆方以汉王受封为西汉起点",
+      "url": "https://www.metmuseum.org/essays/han-dynasty-206-b-c-220-a-d"
+    },
+    "gao": {
+      "title": "《史记·高祖本纪》",
+      "locator": "汉王受封及高祖五年称帝",
+      "url": "https://zh.wikisource.org/wiki/史記/卷008"
+    },
+    "silk": {
+      "title": "联合国教科文组织《丝绸之路概述》",
+      "locator": "张骞外交使命及道路网络；出使起年与其他资料有差异，本站保留世纪精度",
+      "url": "https://www.unesco.org/en/silk-roads/about-silk-roads"
+    },
+    "augustus": {
+      "title": "大都会艺术博物馆《罗马帝国》",
+      "locator": "奥古斯都获称号及统治区间",
+      "url": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d"
+    },
+    "paper": {
+      "title": "《后汉书·宦者列传·蔡伦》",
+      "locator": "树皮、麻头、旧布和渔网制纸，元兴元年进呈",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷78"
+    },
+    "yellow": {
+      "title": "袁宏《后汉纪》卷二十四",
+      "locator": "中平元年张角起事及汉廷应对",
+      "url": "https://zh.wikisource.org/wiki/後漢紀_(維基文庫點校本)/卷24"
+    },
+    "pompeii": {
+      "title": "庞贝考古公园《庞贝历史与发掘》",
+      "locator": "公元79年维苏威火山喷发；月日有不同解释，本站保留年份",
+      "url": "https://pompeiisites.org/en/archaeological-park-of-pompeii/press-kit/"
+    }
+  },
+  "timeline": [
+    {
+      "id": "t1",
+      "pair": "qin-republic",
+      "lane": "cn",
+      "title": "秦完成统一",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 221
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "qin",
+        "age"
+      ]
+    },
+    {
+      "id": "t2",
+      "pair": "qin-republic",
+      "lane": "world",
+      "title": "汉尼拔进军意大利",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 218
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "roman"
+      ]
+    },
+    {
+      "id": "t3",
+      "pair": "qin-republic",
+      "lane": "cn",
+      "title": "大泽乡起事",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 209
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "chen",
+        "qin"
+      ]
+    },
+    {
+      "id": "t4",
+      "pair": "han-rome",
+      "lane": "cn",
+      "title": "西汉（汉王受封为起点）",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 206
+        },
+        "end": {
+          "era": "CE",
+          "year": 9
+        },
+        "precision": "range",
+        "qualifier": "馆方分期口径"
+      },
+      "sourceRefs": [
+        "han"
+      ]
+    },
+    {
+      "id": "t5",
+      "pair": "han-rome",
+      "lane": "cn",
+      "title": "刘邦称帝",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 202
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "gao"
+      ]
+    },
+    {
+      "id": "t6",
+      "pair": "han-rome",
+      "lane": "world",
+      "title": "扎马之战",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 202
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "roman"
+      ]
+    },
+    {
+      "id": "t7",
+      "pair": "han-rome",
+      "lane": "cn",
+      "title": "张骞第一次出使西域",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 200
+        },
+        "end": {
+          "era": "BCE",
+          "year": 101
+        },
+        "precision": "century",
+        "qualifier": "公元前2世纪；色带为精度范围"
+      },
+      "sourceRefs": [
+        "silk"
+      ]
+    },
+    {
+      "id": "t8",
+      "pair": "han-rome",
+      "lane": "world",
+      "title": "罗马帝国开端",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 27
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "augustus"
+      ]
+    },
+    {
+      "id": "t9",
+      "pair": "han-rome",
+      "lane": "world",
+      "title": "奥古斯都统治时期",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 27
+        },
+        "end": {
+          "era": "CE",
+          "year": 14
+        },
+        "precision": "range",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "augustus"
+      ]
+    },
+    {
+      "id": "t10",
+      "pair": "han-rome",
+      "lane": "cn",
+      "title": "东汉",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 25
+        },
+        "end": {
+          "era": "CE",
+          "year": 220
+        },
+        "precision": "range",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "han"
+      ]
+    },
+    {
+      "id": "t11",
+      "pair": "han-rome",
+      "lane": "cn",
+      "title": "蔡伦进呈造纸工艺",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 105
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "paper"
+      ]
+    },
+    {
+      "id": "t12",
+      "pair": "han-rome",
+      "lane": "cn",
+      "title": "黄巾起义",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 184
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": ""
+      },
+      "sourceRefs": [
+        "yellow"
+      ]
+    },
+    {
+      "id": "t13",
+      "pair": "han-rome",
+      "lane": "cn",
+      "title": "丝路网络形成",
+      "date": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "qualifier": "长期形成，单一年份不适用"
+      },
+      "sourceRefs": [
+        "silk"
+      ]
+    },
+    {
+      "id": "t14",
+      "pair": "han-rome",
+      "lane": "world",
+      "title": "维苏威火山喷发，庞贝被掩埋",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 79
+        },
+        "end": null,
+        "precision": "year",
+        "qualifier": "保留年份，月日有不同解释"
+      },
+      "sourceRefs": [
+        "pompeii"
+      ]
+    }
+  ],
+  "assets": {
+    "ink": {
+      "path": "media/ink-434e882e3375.svg"
+    }
+  }
+}

@@ -29,7 +29,7 @@ async function loadQin(edition, requested, lesson) {
   });
   const manifest = await manifestRequest;
   if (manifest.schemaVersion !== 1 || manifest.edition !== edition ||
-      manifest.channel !== "private-loopback" || manifest.publicReleaseAllowed !== false) {
+      manifest.channel !== "public" || manifest.publicReleaseAllowed !== true) {
     throw new Error("星图发行版本不匹配");
   }
   const entry = requested
@@ -149,8 +149,8 @@ function buildAtlas({ data, lesson, point, graphParams, signal, route, mount, un
     adjacent.get(edge.from).push(edge);
     adjacent.get(edge.to).push(edge);
   }
-  const linkedPoint = point && shard.events.find(event => event.curriculum.points.includes(point.id));
-  const linkedLesson = lesson && shard.events.find(event => event.curriculum.lesson === lesson.id);
+  const linkedPoint = point && shard.events.find(event => event.curriculum?.points.includes(point.id));
+  const linkedLesson = lesson && shard.events.find(event => event.curriculum?.lesson === lesson.id);
   function selection(params) {
     const id = params.get("event") || params.get("edge") || params.get("cross");
     const valid = params.has("event") ? events.has(id) : params.has("edge") ? edges.has(id) : cross.has(id);
@@ -262,8 +262,7 @@ function buildAtlas({ data, lesson, point, graphParams, signal, route, mount, un
     cross.size > 0 && routeStrip(),
     h("div", { class: "atlas-grid" },
       h("section", { class: "atlas-chart", "aria-label": shard.entry.title + "星图控制" },
-        h("div", { class: "atlas-map-header" }, h("strong", {}, period ? period.name : shard.entry.title + " · 第 " +
-          shard.entry.lessons.map(id => data.lessons[id].number).join("、") + " 课"), readout),
+        h("div", { class: "atlas-map-header" }, h("strong", {}, period ? period.name : shard.entry.title), readout),
         !mount && stage, !universe && toolbar,
         h("div", { class: "atlas-legend" },
           h("span", {}, h("i", { class: "legend-event" }), "历史事件"),
@@ -413,7 +412,7 @@ function buildAtlas({ data, lesson, point, graphParams, signal, route, mount, un
       h("div", { class: "atlas-endpoints" }, choice(edge.from, events.get(edge.from).title, "entry"),
         h("span", universe ? {} : { "aria-hidden": "true" }, universe ? TYPE[edge.type] :
           edge.type === "coexistence" ? "↔" : "↓"), choice(edge.to, events.get(edge.to).title, "entry")),
-      edge.timing ? p(dateText(edge.timing) + " · " + edge.timing.qualifier, "atlas-note") : ""
+      edge.timing ? p(dateText(edge.timing), "atlas-note") : ""
     ];
   }
 
@@ -436,21 +435,12 @@ function buildAtlas({ data, lesson, point, graphParams, signal, route, mount, un
       })),
       [...cross.values()].filter(bridge => here(bridge).event === event.id).map(bridge =>
         choice(bridge.id, "查看跨期关系 · " + elsewhere(bridge).title, "button route-choice")),
-      h("details", { class: "atlas-course", open: universe ? true : null }, h("summary", {}, "教材定位 · " +
-        (event.curriculum.caption || "第 " + data.lessons[event.curriculum.lesson].number + " 课")),
-        universe && event.sourceRefs.map(key => shard.sources[key].locator)
-          .filter(locator => locator.includes("印第")).map(locator => p(locator, "atlas-note")),
-        event.curriculum.points.map(id => Object.hasOwn(data.points, id)
-          ? pointLink(data, id, "curriculum", "entry") : h("code", { class: "entry" }, id)),
-        universe && !event.curriculum.points.some(id => Object.hasOwn(data.points, id)) &&
-          p("本地教材展厅提供七上秦汉内容。七下可按这里的课次、印页和知识点编号查阅。", "atlas-note"))
     ];
   }
 
   function matchedEvents() {
     const query = filter.value.trim().toLowerCase().replace(/\s/g, "");
-    return shard.events.filter(event => [event.title, event.label, event.id, dateText(event.date),
-      ...event.curriculum.points].join(" ").toLowerCase().replace(/\s/g, "").includes(query));
+    return shard.events.filter(event => [event.title, event.label, event.id, dateText(event.date)].join(" ").toLowerCase().replace(/\s/g, "").includes(query));
   }
 
   function renderList() {

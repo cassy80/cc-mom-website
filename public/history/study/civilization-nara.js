@@ -70,19 +70,8 @@ const sources = {
   }
 };
 
-function plan(file, title, note, ref) {
-  return {
-    path: media + file + ".webp", title, note, fit: "contain",
-    date: "现代绘制 · 约公元710年都城格局", kind: "考古资料示意图",
-    credit: "本展绘制", edit: "本地 WebP 展图", contextUrl: sources[ref].url
-  };
-}
-
-function capital(id, title, note, ref, planScene) {
-  return {
-    ...newScene(id, title, "约公元710年 · 都城格局", note, sources[ref].url),
-    plan: planScene
-  };
+function capital(id, title, note, ref) {
+  return newScene(id, title, "约公元710年 · 都城格局", note, sources[ref].url);
 }
 
 function photo(file, title, date, note, author, original, ref) {
@@ -113,16 +102,14 @@ export const naraRoute = {
       cn: {
         region: "唐 · 长安", title: "唐长安城",
         scene: capital("capital-tang", "唐长安城 · 斜俯瞰全景",
-          "从城南朝北看。可据朱雀大街、棋盘街坊与外郭城墙读图，建筑外形、城门细节与密度为示意。查看同尺度平面图可比较两都的实际尺度。", "changan",
-          plan("changan-plan", "唐长安城 · 都城总平面", "取北向俯视，与右图同尺度。突出太极宫、皇城与朱雀大街。街坊线条为概示。", "changan")),
+          "从城南朝北看。可据朱雀大街、棋盘街坊与外郭城墙读图，建筑外形、城门细节与密度为示意。都城规模可参看考古资料。", "changan"),
         records: [["沿用隋大兴城，发展为唐都长安", "公元710年前后的都城格局 · 时期背景"]],
         refs: ["changan", "comparison"]
       },
       world: {
         region: "日本 · 平城京", title: "平城京迁都",
         scene: capital("capital-heijo", "平城京 · 斜俯瞰全景",
-          "从京域南部向北看，朱雀大路通向平城宫。街区在迁都后继续营建，房屋形式与分布为示意，画面尺度请以同尺度平面图校对。", "heijo",
-          plan("heijo-plan", "平城京 · 都城总平面", "北端宫区接朱雀大路，东侧为外京。虚线表示京域概略边缘。城区在迁都后继续营建。", "heijo")),
+          "从京域南部向北看，朱雀大路通向平城宫。街区在迁都后继续营建，房屋形式与分布为示意，都城规模可参看考古资料。", "heijo"),
         records: [["由藤原京迁都平城京", "公元710年 · 和铜三年"]],
         refs: ["heijo", "comparison", "naraPeriod"]
       }

@@ -27,7 +27,7 @@
   </div>
   <nav aria-label="主导航">
     <button class="nav-btn active" data-view="home" aria-current="page">首页</button>
-    <a class="nav-btn study-entry" href="study/">教材同步</a>
+    <a class="nav-btn study-entry" href="study/">互动展厅</a>
     <button class="nav-btn" data-view="timeline">朝代穿越</button>
     <button class="nav-btn" data-view="map">历史地图</button>
     <button class="nav-btn" data-view="people">历史人物</button>
@@ -52,10 +52,7 @@
 
   <section id="view-home" class="view active">
     <div class="hero">
-      <picture class="cinematic-picture">
-        <source type="image/webp" srcset="assets/scenes/render/home.webp">
-        <img class="hero-image" id="hero-image" src="assets/scenes/render/home.jpg" data-fallback="assets/scenes/home.svg" alt="" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async" width="1920" height="960">
-      </picture>
+      <img class="hero-image" id="hero-image" src="assets/scenes/home.svg" data-fallback="assets/scenes/home.svg" alt="" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async" width="1920" height="960">
       <div id="hero-dust" class="hero-dust" aria-hidden="true"></div>
       <div class="hero-art" aria-hidden="true"></div>
       <div class="hero-content">
@@ -65,7 +62,7 @@
         <div class="hero-actions">
           <button class="primary-btn" data-goto="timeline">开始朝代穿越</button>
           <button class="ghost-btn" id="auto-tour-btn">自动穿越</button>
-          <a class="ghost-btn study-entry" href="study/">教材同步</a>
+          <a class="ghost-btn study-entry" href="study/">互动展厅</a>
         </div>
       </div>
     </div>

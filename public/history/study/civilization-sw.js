@@ -1,22 +1,70 @@
-const shellName = "history-civilizations-shell-v17";
-const sceneName = "history-civilizations-images-v6";
+const shellName = "history-civilizations-shell-v22";
+const sceneName = "history-civilizations-images-v11";
 const base = new URL("./", self.location.href);
 const entry = new URL("index.html", base);
 const manifest = new URL("data/manifest.json", base);
 const staticPaths = new Set([
   "index.html", "museum.css", "../history-links.css", "event-atlas.css", "period-atlas.css",
-  "media/civilizations/coin-augustus-catalog.svg", "civilizations.css", "museum.js", "ui.js", "exhibits.js", "civilizations.js", "civilization-scenes.js",
+  "media/civilizations/coin-augustus-catalog.svg", "media/civilizations/xin-huoquan-catalog.svg", "civilizations.css", "museum.js", "ui.js", "exhibits.js", "civilizations.js", "civilization-scenes.js",
   "civilization-nara.js", "civilization-nara-life.js",
   "event-atlas.js", "period-atlas.js", "sky-scene.js", "sky-relics.js", "sky-relic-credits.js",
   "universe-art.js", "universe.js", "data/manifest.json",
-  ...["changan-plan", "heijo-plan", "small-wild-goose", "yakushiji-east"]
+  "../assets/icons/gate.svg",
+  "../assets/icons/wheel.svg",
+  "../assets/relics/terracotta-warrior.svg",
+  "../assets/scenes/han.svg",
+  "./media/civilizations/schematic/architecture.svg",
+  "./media/civilizations/schematic/cash.svg",
+  "./media/civilizations/schematic/denarius.svg",
+  "./media/civilizations/schematic/textile.svg",
+  "./media/civilizations/schematic/pile-textile.svg",
+  "media/sky-relics/five-dynasties.svg",
+  "media/sky-relics/han.svg",
+  "media/sky-relics/ming.svg",
+  "media/sky-relics/pre-qin.svg",
+  "media/sky-relics/qin.svg",
+  "media/sky-relics/qing.svg",
+  "media/sky-relics/song.svg",
+  "media/sky-relics/sui-tang.svg",
+  "media/sky-relics/wei-jin.svg",
+  "media/sky-relics/yuan.svg",
+
+  ...["small-wild-goose", "yakushiji-east"]
     .map(name => "media/civilizations/nara/" + name + ".webp"),
   "media/civilizations/nara/voyage-departure.svg", "media/civilizations/nara/voyage-arrival.svg"
 ].map(path => new URL(path, base).pathname));
-const scenePaths = /^(?:\/history\/study\/media\/civilizations\/(?:coin-(?:qin|west-han|san-guan|east-han|xin|quadrigatus|republic|sergianus|octavian|augustus-lyon|augustus-aureus|tiberius|titus|trajan|commodus|paula)|quadrigatus|denarius|octavian|augustan-villa|pompeii-forum|colosseum|xin-huoquan-78-00928|roman-republic-life-202bce|augustan-italy-life|western-han-changan-panorama|han-xin-residential-court|eastern-han-luoyang-gate|porta-nigra|han-woven-silk|roman-egypt-wool-linen|rome-augustan-panorama|early-roman-road-cart|eastern-han-luoyang-market|pompeii-before-eruption-79ce)\.webp|\/history\/assets\/(?:relics\/photos\/terracotta-warrior\.jpg|scenes\/render\/(?:han|han-life)\.(?:webp|jpg)|life\/details\/web\/(?:han-house|han-transport|han-work|han-market|han-travel)\.webp|life\/details\/web\/han-travel\.jpg))$/;
-const packPath = /^\/history\/study\/data\/qinhan-[a-f0-9]{12}\.json$/;
-const naraScenePath = /^\/history\/study\/media\/civilizations\/nara\/scenes\/(?:capital-(?:tang|heijo)|(?:market|meal|dress|court|textile)-(?:tang|nara))\.webp$/;
-const isScene = pathname => scenePaths.test(pathname) || naraScenePath.test(pathname);
+const scenePaths = new Set([
+  "/history/study/media/civilizations/augustan-italy-life.webp",
+  "/history/study/media/civilizations/coin-augustus-aureus.webp",
+  "/history/study/media/civilizations/coin-qin.webp",
+  "/history/study/media/civilizations/coin-quadrigatus.webp",
+  "/history/study/media/civilizations/coin-west-han.webp",
+  "/history/study/media/civilizations/early-roman-road-cart.webp",
+  "/history/study/media/civilizations/eastern-han-luoyang-gate.webp",
+  "/history/study/media/civilizations/eastern-han-luoyang-market.webp",
+  "/history/study/media/civilizations/han-xin-residential-court.webp",
+  "/history/study/media/civilizations/nara/scenes/capital-heijo.webp",
+  "/history/study/media/civilizations/nara/scenes/capital-tang.webp",
+  "/history/study/media/civilizations/nara/scenes/court-nara.webp",
+  "/history/study/media/civilizations/nara/scenes/court-tang.webp",
+  "/history/study/media/civilizations/nara/scenes/dress-nara.webp",
+  "/history/study/media/civilizations/nara/scenes/dress-tang.webp",
+  "/history/study/media/civilizations/nara/scenes/market-nara.webp",
+  "/history/study/media/civilizations/nara/scenes/market-tang.webp",
+  "/history/study/media/civilizations/nara/scenes/meal-nara.webp",
+  "/history/study/media/civilizations/nara/scenes/meal-tang.webp",
+  "/history/study/media/civilizations/nara/scenes/textile-nara.webp",
+  "/history/study/media/civilizations/nara/scenes/textile-tang.webp",
+  "/history/study/media/civilizations/nara/small-wild-goose.webp",
+  "/history/study/media/civilizations/nara/yakushiji-east.webp",
+  "/history/study/media/civilizations/pompeii-before-eruption-79ce.webp",
+  "/history/study/media/civilizations/quadrigatus.webp",
+  "/history/study/media/civilizations/roman-republic-life-202bce.webp",
+  "/history/study/media/civilizations/rome-augustan-panorama.webp",
+  "/history/study/media/civilizations/western-han-changan-panorama.webp"
+]);
+const packPath = /^\/history\/study\/data\/exhibits-public\.json$/;
+const isScene = pathname => scenePaths.has(pathname);
 
 self.addEventListener("install", event => {
   event.waitUntil((async () => {

@@ -10,60 +10,13 @@
     "cn-han-eastern-han",
     "cn-han-yellow-turbans"
   ],
-  "sources": {
-    "sA11-63": {
-      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
-      "locator": "第11课 西汉建立和“文景之治” · 印第 63 页（原件 p068）"
-    },
-    "sA11-64": {
-      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
-      "locator": "第11课 西汉建立和“文景之治” · 印第 64 页（原件 p069）"
-    },
-    "sA14-78": {
-      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
-      "locator": "第14课 丝绸之路的开通与经营西域 · 印第 78–79 页（原件 p083–p084）"
-    },
-    "sA12-67": {
-      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
-      "locator": "第12课 大一统王朝的巩固 · 印第 67–68 页（原件 p072–p073）"
-    },
-    "sA14-82": {
-      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
-      "locator": "第14课 丝绸之路的开通与经营西域 · 印第 82 页（原件 p087）"
-    },
-    "sA13-73": {
-      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
-      "locator": "第13课 东汉的兴衰 · 印第 73–74 页（原件 p078–p079）"
-    },
-    "sA13-76": {
-      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
-      "locator": "第13课 东汉的兴衰 · 印第 76–77 页（原件 p081–p082）"
-    }
-  },
+  "sources": {},
   "events": [
     {
       "id": "cn-han-founding",
       "title": "刘邦称帝，西汉建立",
       "label": "西汉建立",
       "kind": "turning-point",
-      "date": {
-        "start": {
-          "era": "BCE",
-          "year": 202
-        },
-        "precision": "year"
-      },
-      "summary": "刘邦在楚汉之争获胜后称帝，建立西汉，后来定都长安。",
-      "curriculum": {
-        "lesson": "l11",
-        "points": [
-          "RJ-HIS-J-G7A-U03-K024"
-        ],
-        "caption": "七年级上册 · 第11课 西汉建立和“文景之治”"
-      },
-      "sourceRefs": [
-        "sA11-63"
-      ],
       "layout": {
         "wide": [
           135,
@@ -73,37 +26,22 @@
           60,
           42
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 202
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-wen-jing",
       "title": "文帝、景帝延续休养生息",
       "label": "文景之治",
       "kind": "policy",
-      "date": {
-        "start": {
-          "era": "BCE",
-          "year": 180
-        },
-        "precision": "range",
-        "end": {
-          "era": "BCE",
-          "year": 141
-        },
-        "qualifier": "按两帝在位时期概括政策阶段。"
-      },
-      "summary": "汉文帝、景帝减轻赋役和刑罚，推动农业恢复与社会安定。这段局面称为文景之治。",
-      "curriculum": {
-        "lesson": "l11",
-        "points": [
-          "RJ-HIS-J-G7A-U03-K027",
-          "RJ-HIS-J-G7A-U03-K028"
-        ],
-        "caption": "七年级上册 · 第11课 西汉建立和“文景之治”"
-      },
-      "sourceRefs": [
-        "sA11-64"
-      ],
       "layout": {
         "wide": [
           372,
@@ -113,32 +51,26 @@
           174,
           45
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 180
+        },
+        "end": {
+          "era": "BCE",
+          "year": 141
+        },
+        "precision": "range"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-zhang-qian",
       "title": "张骞首次出使西域",
       "label": "张骞出使",
       "kind": "episode",
-      "date": {
-        "start": {
-          "era": "BCE",
-          "year": 138
-        },
-        "precision": "year",
-        "qualifier": "年份指首次启程。"
-      },
-      "summary": "汉武帝派张骞出使，寻求与大月氏合作。张骞归来后，向汉廷报告西域的情况。",
-      "curriculum": {
-        "lesson": "l14",
-        "points": [
-          "RJ-HIS-J-G7A-U03-K054"
-        ],
-        "caption": "七年级上册 · 第14课 丝绸之路的开通与经营西域"
-      },
-      "sourceRefs": [
-        "sA14-78"
-      ],
       "layout": {
         "wide": [
           385,
@@ -148,36 +80,22 @@
           180,
           136
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 138
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-enfeoffment",
       "title": "汉武帝推行推恩令",
       "label": "推恩令",
       "kind": "policy",
-      "date": {
-        "start": {
-          "era": "BCE",
-          "year": 141
-        },
-        "precision": "range",
-        "end": {
-          "era": "BCE",
-          "year": 87
-        },
-        "qualifier": "按汉武帝在位期标示政策范围。"
-      },
-      "summary": "朝廷允许诸侯王为子弟分封侯国，由中央掌握封爵等权力，逐步削弱诸侯王国的力量。",
-      "curriculum": {
-        "lesson": "l12",
-        "points": [
-          "RJ-HIS-J-G7A-U03-K031"
-        ],
-        "caption": "七年级上册 · 第12课 大一统王朝的巩固"
-      },
-      "sourceRefs": [
-        "sA12-67"
-      ],
       "layout": {
         "wide": [
           610,
@@ -187,31 +105,26 @@
           291,
           48
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 141
+        },
+        "end": {
+          "era": "BCE",
+          "year": 87
+        },
+        "precision": "range"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-protectorate",
       "title": "西汉设置西域都护府",
       "label": "西域都护府",
       "kind": "turning-point",
-      "date": {
-        "start": {
-          "era": "BCE",
-          "year": 60
-        },
-        "precision": "year"
-      },
-      "summary": "西汉在乌垒城设置西域都护府，加强对西域事务的管理。",
-      "curriculum": {
-        "lesson": "l14",
-        "points": [
-          "RJ-HIS-J-G7A-U03-K061"
-        ],
-        "caption": "七年级上册 · 第14课 丝绸之路的开通与经营西域"
-      },
-      "sourceRefs": [
-        "sA14-82"
-      ],
       "layout": {
         "wide": [
           617,
@@ -221,31 +134,22 @@
           291,
           138
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 60
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-eastern-han",
       "title": "刘秀称帝，东汉建立",
       "label": "东汉建立",
       "kind": "turning-point",
-      "date": {
-        "start": {
-          "era": "CE",
-          "year": 25
-        },
-        "precision": "year"
-      },
-      "summary": "刘秀建立东汉，定都洛阳。西汉结束后，期间还有王莽的新朝和动乱。",
-      "curriculum": {
-        "lesson": "l13",
-        "points": [
-          "RJ-HIS-J-G7A-U03-K043"
-        ],
-        "caption": "七年级上册 · 第13课 东汉的兴衰"
-      },
-      "sourceRefs": [
-        "sA13-73"
-      ],
       "layout": {
         "wide": [
           145,
@@ -255,32 +159,22 @@
           62,
           145
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 25
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-yellow-turbans",
       "title": "张角发动黄巾起义",
       "label": "黄巾起义",
       "kind": "episode",
-      "date": {
-        "start": {
-          "era": "CE",
-          "year": 184
-        },
-        "precision": "year"
-      },
-      "summary": "东汉后期，张角组织大规模起义。朝廷及地方武装镇压起义，地方力量进一步坐大。",
-      "curriculum": {
-        "lesson": "l13",
-        "points": [
-          "RJ-HIS-J-G7A-U03-K049",
-          "RJ-HIS-J-G7A-U03-K050"
-        ],
-        "caption": "七年级上册 · 第13课 东汉的兴衰"
-      },
-      "sourceRefs": [
-        "sA13-76"
-      ],
       "layout": {
         "wide": [
           263,
@@ -290,75 +184,66 @@
           114,
           235
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 184
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     }
   ],
   "edges": [
     {
       "id": "cn-han-founding-to-wen-jing",
+      "type": "institution",
       "from": "cn-han-founding",
       "to": "cn-han-wen-jing",
-      "type": "institution",
-      "summary": "文帝、景帝延续汉初休养生息的取向，继续减轻赋役。",
-      "sourceRefs": [
-        "sA11-63",
-        "sA11-64"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-wen-jing-to-zhang-qian",
+      "type": "sequence",
       "from": "cn-han-wen-jing",
       "to": "cn-han-zhang-qian",
-      "type": "sequence",
-      "summary": "文景时期结束后，汉武帝即位，随后派张骞出使西域。",
-      "sourceRefs": [
-        "sA11-64",
-        "sA14-78"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-wen-jing-to-enfeoffment",
+      "type": "sequence",
       "from": "cn-han-wen-jing",
       "to": "cn-han-enfeoffment",
-      "type": "sequence",
-      "summary": "文景时期稳定了西汉政局。到汉武帝时期，朝廷通过推恩等办法调整中央与诸侯的关系。",
-      "sourceRefs": [
-        "sA11-64",
-        "sA12-67"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-zhang-qian-to-protectorate",
+      "type": "development",
       "from": "cn-han-zhang-qian",
       "to": "cn-han-protectorate",
-      "type": "development",
-      "summary": "张骞出使拓展了汉廷对西域的了解。此后西汉加强经营，数十年后设西域都护府。",
-      "sourceRefs": [
-        "sA14-78",
-        "sA14-82"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-protectorate-to-eastern-han",
+      "type": "sequence",
       "from": "cn-han-protectorate",
       "to": "cn-han-eastern-han",
-      "type": "sequence",
-      "summary": "西域都护府由西汉设置。其后经历新朝和动乱，刘秀于25年重建汉政权。",
-      "sourceRefs": [
-        "sA14-82",
-        "sA13-73"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-han-eastern-han-to-yellow-turbans",
+      "type": "sequence",
       "from": "cn-han-eastern-han",
       "to": "cn-han-yellow-turbans",
-      "type": "sequence",
-      "summary": "黄巾起义发生在东汉后期，距刘秀建国已逾一个半世纪。",
-      "sourceRefs": [
-        "sA13-73",
-        "sA13-76"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     }
   ]
 }

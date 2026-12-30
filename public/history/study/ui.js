@@ -49,7 +49,7 @@ export function evidence(data, keys, note) {
 
 export function pointLink(data, id, mode = "curriculum", css = "button", detail) {
   const target = data.points[id];
-  return link(target.title, href(mode, target.lesson, target, detail), css);
+  return target ? link(target.title, href(mode, target.lesson, target, detail), css) : null;
 }
 
 export function routeStrip(data) {

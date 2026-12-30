@@ -3,7 +3,6 @@ const LIFE_URL = "data/life.json";
 const COLLECTION_URL = "data/collection.json";
 const QUIZ_URL = "data/quiz-bank.json";
 const MAP_MANIFEST_URL = "data/maps/manifest.json";
-const PORTRAITS_URL = "data/people-portraits.json";
 const BADGE_KEY = "museum-badges";
 
 /* ------------------------------------------------------------------
@@ -96,10 +95,8 @@ const DERIVED_REGIMES = {
     { name: "战国七雄", startYear: -475, endYear: -221, family: "central", derived: true }
   ]
 };
-function cinematicAsset(key, svg, width, height) {
+function cinematicAsset(svg, width, height) {
   return {
-    webp: `assets/scenes/render/${key}.webp`,
-    jpg: `assets/scenes/render/${key}.jpg`,
     svg,
     width,
     height
@@ -107,26 +104,26 @@ function cinematicAsset(key, svg, width, height) {
 }
 
 const CINEMATIC_ASSETS = {
-  home: cinematicAsset("home", "assets/scenes/home.svg", 1920, 960),
-  prehistory: cinematicAsset("prehistory", "assets/scenes/prehistory.svg", 1920, 1081),
-  "xia-shang-zhou": cinematicAsset("xia-shang-zhou", "assets/scenes/xia-shang-zhou.svg", 1920, 1081),
-  "spring-autumn": cinematicAsset("spring-autumn", "assets/scenes/spring-autumn.svg", 1920, 1081),
-  qin: cinematicAsset("qin", "assets/scenes/qin.svg", 1920, 1081),
-  han: cinematicAsset("han", "assets/scenes/han.svg", 1920, 1066),
-  "three-kingdoms": cinematicAsset("three-kingdoms", "assets/scenes/three-kingdoms.svg", 1920, 1081),
-  "sui-tang": cinematicAsset("sui-tang", "assets/scenes/sui-tang.svg", 1920, 640),
-  "five-dynasties": cinematicAsset("five-dynasties", "assets/scenes/five-dynasties.svg", 1920, 1081),
-  song: cinematicAsset("song", "assets/scenes/song-liao-xia-jin.svg", 1920, 640),
-  yuan: cinematicAsset("yuan", "assets/scenes/yuan.svg", 1920, 1081),
-  ming: cinematicAsset("ming", "assets/scenes/ming.svg", 1920, 1081),
-  qing: cinematicAsset("qing", "assets/scenes/qing.svg", 1920, 1081),
-  modern: cinematicAsset("modern", "assets/scenes/modern.svg", 1920, 1081),
-  "tang-life": cinematicAsset("tang-life", "assets/scenes/tang-life.svg", 1920, 1065),
-  "song-market": cinematicAsset("song-market", "assets/scenes/song-market.svg", 1920, 640),
-  "map-bg": cinematicAsset("map-bg", "assets/textures/paper.svg", 1920, 1081),
-  "people-bg": cinematicAsset("people-bg", "assets/textures/ink-mountain.svg", 1920, 1081),
-  "relic-bg": cinematicAsset("relic-bg", "assets/textures/ink-mountain.svg", 1920, 1081),
-  "quiz-bg": cinematicAsset("quiz-bg", "assets/textures/ink-mountain.svg", 1920, 1081)
+  home: cinematicAsset("assets/scenes/home.svg", 1920, 960),
+  prehistory: cinematicAsset("assets/scenes/prehistory.svg", 1920, 1081),
+  "xia-shang-zhou": cinematicAsset("assets/scenes/xia-shang-zhou.svg", 1920, 1081),
+  "spring-autumn": cinematicAsset("assets/scenes/spring-autumn.svg", 1920, 1081),
+  qin: cinematicAsset("assets/scenes/qin.svg", 1920, 1081),
+  han: cinematicAsset("assets/scenes/han.svg", 1920, 1066),
+  "three-kingdoms": cinematicAsset("assets/scenes/three-kingdoms.svg", 1920, 1081),
+  "sui-tang": cinematicAsset("assets/scenes/sui-tang.svg", 1920, 640),
+  "five-dynasties": cinematicAsset("assets/scenes/five-dynasties.svg", 1920, 1081),
+  song: cinematicAsset("assets/scenes/song-liao-xia-jin.svg", 1920, 640),
+  yuan: cinematicAsset("assets/scenes/yuan.svg", 1920, 1081),
+  ming: cinematicAsset("assets/scenes/ming.svg", 1920, 1081),
+  qing: cinematicAsset("assets/scenes/qing.svg", 1920, 1081),
+  modern: cinematicAsset("assets/scenes/modern.svg", 1920, 1081),
+  "tang-life": cinematicAsset("assets/scenes/tang-life.svg", 1920, 1065),
+  "song-market": cinematicAsset("assets/scenes/song-market.svg", 1920, 640),
+  "map-bg": cinematicAsset("assets/textures/paper.svg", 1920, 1081),
+  "people-bg": cinematicAsset("assets/textures/ink-mountain.svg", 1920, 1081),
+  "relic-bg": cinematicAsset("assets/textures/ink-mountain.svg", 1920, 1081),
+  "quiz-bg": cinematicAsset("assets/textures/ink-mountain.svg", 1920, 1081)
 };
 
 const PERIOD_CINEMATIC = {
@@ -240,7 +237,7 @@ async function loadJson(url) {
   return response.json();
 }
 
-// 可选数据：data/maps/manifest.json 与 data/people-portraits.json 缺失、
+// 可选数据：data/maps/manifest.json 缺失、
 // 解析失败或网络不可用时都静默降级为 null，绝不阻塞站点渲染。
 async function loadOptionalJson(url) {
   try {
@@ -254,15 +251,14 @@ async function loadOptionalJson(url) {
 
 async function loadAll() {
   try {
-    const [history, life, collection, quizBank, portraits, mapManifest] = await Promise.all([
+    const [history, life, collection, quizBank, mapManifest] = await Promise.all([
       loadJson(HISTORY_URL),
       loadJson(LIFE_URL),
       loadJson(COLLECTION_URL),
       loadJson(QUIZ_URL),
-      loadOptionalJson(PORTRAITS_URL),
       loadOptionalJson(MAP_MANIFEST_URL)
     ]);
-    Object.assign(state, { history, life, collection, quizBank, portraits, mapManifest });
+    Object.assign(state, { history, life, collection, quizBank, mapManifest });
     initializeData();
     $("#loading-state").hidden = true;
     $("#global-state").hidden = true;
@@ -1422,9 +1418,8 @@ function lifeImageMarkup(spot) {
   if (!image || image !== spot.image) {
     return '<p class="life-image-unavailable">该条目暂无可公开使用的图像。</p>';
   }
-  const optimized = /^(assets\/life\/details\/web\/[\w-]+)\.jpg$/i.exec(image);
-  const asset = optimized ? { webp: `${optimized[1]}.webp`, jpg: image } : { jpg: image };
-  const creditMarkup = spot.imageKind === "AI 艺术示意图"
+  const asset = { svg: image };
+  const creditMarkup = spot.imageKind === "项目原创示意图"
     ? `<p class="life-image-credit">${escapeMarkup(spot.imageCredit)}</p>`
     : `<p class="life-image-credit">${sourceLink({ title: spot.imageCredit, url: spot.imageSource?.url })} · ${sourceLink({ title: spot.imageLicense?.label, url: spot.imageLicense?.url })}</p>`;
   return `<figure class="life-image-block">
@@ -1506,7 +1501,7 @@ function renderInventionPhotoNote() {
   if (withPhoto === relics.length) {
     note.textContent = "本页文物均为实物照片（开放许可，来源见下方署名）。实物照片不支持 3D 旋转，可缩放查看细节。";
   } else if (withPhoto > 0) {
-    note.textContent = `本页 ${withPhoto} 件文物为实物照片（开放许可，来源见下方署名），其余 ${relics.length - withPhoto} 件暂无开放许可的实物照片，暂用原创示意图。`;
+    note.textContent = `本页 ${withPhoto} 件文物为实物照片（开放许可，来源见下方署名），其余 ${relics.length - withPhoto} 件展品以原创示意图呈现。`;
   } else {
     note.textContent = "暂无开放许可的实物照片，暂用原创示意图。";
   }

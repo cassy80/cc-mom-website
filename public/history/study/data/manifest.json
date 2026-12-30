@@ -1,1 +1,8 @@
-{"releaseId":"qinhan-preview-315a3b0a8d92","schemaVersion":1,"previousRelease":"1.0","pack":"data/qinhan-315a3b0a8d92.json","sha256":"315a3b0a8d9265f24e1e1f4f00d07429e349503e75b1f41373d54d781f2b7acf","channel":"private-loopback","publicReleaseAllowed":false}
+{
+  "schemaVersion": 1,
+  "channel": "public",
+  "publicReleaseAllowed": true,
+  "pack": "data/exhibits-public.json",
+  "sha256": "9a0144c819c8acaa967dd16e9d861346e72fbf41c8a03d0f74053daf7f884611",
+  "releaseId": "history-public-20261230-1"
+}

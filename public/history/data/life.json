@@ -18,21 +18,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/web/tang-clothes.jpg",
-          "imageAlt": "唐代彩绘仕女俑，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "唐代彩绘仕女俑",
-          "imageSource": {
-            "title": "Tang Painted Pottery Lady.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Tang_Painted_Pottery_Lady.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Gary Todd / 上海博物馆",
-          "imageYearLabel": "唐代（618—907年）",
-          "imageNote": "唐代（618—907年）。陶俑服饰可供观察唐代裙装；陪葬人物造型不代表所有阶层的日常穿着。"
+          "image": "assets/icons/silk.svg",
+          "imageAlt": "衣类生活图标",
+          "imageCaption": "穿什么",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "tang-food",
@@ -45,14 +36,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "imageMissingReason": "未检得断代与用途均可核实的唐代胡饼、饼模开放图像；现代胡饼照片不能替代唐代文物。",
-          "image": "assets/life/details/web/tang-food.jpg",
-          "imageAlt": "唐代长安街头胡饼摊的 AI 艺术示意图",
-          "imageKind": "AI 艺术示意图",
-          "imageCaption": "长安街头胡饼摊（AI 艺术示意图）",
-          "imageCredit": "AI 生成的艺术形象，非历史照片",
-          "imageYearLabel": "唐代（618—907年）",
-          "imageNote": "本图为 AI 生成的艺术示意图，用于呈现场景氛围；胡饼、蒸饼、汤饼的记载见唐代文献，具体摊位样貌为艺术想象。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "吃什么",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "tang-house",
@@ -65,14 +54,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "imageMissingReason": "已核查的唐代佛塔照片属于宗教建筑，不能说明该热点的坊内民居；尚未找到合适的开放许可住宅史料。",
-          "image": "assets/life/details/web/tang-house.jpg",
-          "imageAlt": "唐代坊内宅院的 AI 艺术示意图",
-          "imageKind": "AI 艺术示意图",
-          "imageCaption": "唐代坊内宅院（AI 艺术示意图）",
-          "imageCredit": "AI 生成的艺术形象，非历史照片",
-          "imageYearLabel": "唐代（618—907年）",
-          "imageNote": "本图为 AI 生成的艺术示意图；坊墙与大宅的布局依据唐代文献记载，具体细节为艺术想象。"
+          "image": "assets/icons/gate.svg",
+          "imageAlt": "住类生活图标",
+          "imageCaption": "住在哪",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "tang-transport",
@@ -85,21 +72,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/web/tang-transport.jpg",
-          "imageAlt": "唐代三彩骆驼，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "唐代三彩骆驼",
-          "imageSource": {
-            "title": "Tang Sancai Camel.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Camel.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Gary Todd / 中国国家博物馆",
-          "imageYearLabel": "唐代（723年）",
-          "imageNote": "唐代（723年）。骆驼明器呈现唐代运输动物形象；不是驼队现场照片。"
+          "image": "assets/icons/wheel.svg",
+          "imageAlt": "行类生活图标",
+          "imageCaption": "怎么出门",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "tang-market",
@@ -112,21 +90,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/web/tang-market.jpg",
-          "imageAlt": "唐代三彩骆驼与商旅俑，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "唐代三彩骆驼与商旅俑",
-          "imageSource": {
-            "title": "Tang sancai camel with persian merchant.JPG - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Tang_sancai_camel_with_persian_merchant.JPG"
-          },
-          "imageLicense": {
-            "label": "CC BY 2.0",
-            "url": "https://creativecommons.org/licenses/by/2.0"
-          },
-          "imageCredit": "Rosemania / 故宫博物院",
-          "imageYearLabel": "唐代（618—907年）",
-          "imageNote": "唐代（618—907年）。文件说明称商旅为粟特人，文件名作波斯商人；此处采用中性名称，不把它当作东市西市的现场记录。"
+          "image": "assets/icons/wheel.svg",
+          "imageAlt": "行类生活图标",
+          "imageCaption": "逛东市西市",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "tang-play",
@@ -139,21 +108,12 @@
             "title": "中国国家博物馆 · 藏品（三彩釉陶载乐骆驼）",
             "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247230.shtml"
           },
-          "image": "assets/life/details/web/tang-play.jpg",
-          "imageAlt": "唐代三彩载乐骆驼俑，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "唐代三彩载乐骆驼俑",
-          "imageSource": {
-            "title": "Tang Sancai Porcelain- Musicians on a Camel.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Porcelain-_Musicians_on_a_Camel.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Gary Todd / 中国国家博物馆",
-          "imageYearLabel": "唐代（723年）",
-          "imageNote": "唐代（723年）。展示乐舞人物组合；不据此断言吞剑、爬竿等节目。原文件名虽含 porcelain，器物在本页称三彩陶俑。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "看杂技",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "tang-tea",
@@ -166,21 +126,12 @@
             "title": "陕西历史博物馆 · 藏品",
             "url": "https://www.sxhm.com/collection/"
           },
-          "image": "assets/life/details/web/tang-tea.jpg",
-          "imageAlt": "法门寺地宫出土唐代茶碾，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "法门寺地宫出土唐代茶碾",
-          "imageSource": {
-            "title": "Tang Dynasty Tea Grind (茶碾子).jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Tang_Dynasty_Tea_Grind_(%E8%8C%B6%E7%A2%BE%E5%AD%90).jpg"
-          },
-          "imageLicense": {
-            "label": "CC BY-SA 4.0",
-            "url": "https://creativecommons.org/licenses/by-sa/4.0"
-          },
-          "imageCredit": "Xoesan / 法门寺博物馆",
-          "imageYearLabel": "唐代（9世纪，僖宗时期）",
-          "imageNote": "唐代（9世纪，僖宗时期）。茶碾用于研磨茶末；本图仅说明器具，不代表所有唐人都使用同一煮茶配方。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "喝茶",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "tang-wine",
@@ -193,21 +144,12 @@
             "title": "陕西历史博物馆 · 藏品",
             "url": "https://www.sxhm.com/collection/"
           },
-          "image": "assets/life/details/web/tang-wine.jpg",
-          "imageAlt": "唐代酒商与持酒囊童子俑，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "唐代酒商与持酒囊童子俑",
-          "imageSource": {
-            "title": "Tang Weinhändler und Knabe Museum Rietberg RCH 522 523.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Tang_Weinh%C3%A4ndler_und_Knabe_Museum_Rietberg_RCH_522_523.jpg"
-          },
-          "imageLicense": {
-            "label": "Public Domain",
-            "url": "https://creativecommons.org/publicdomain/mark/1.0/"
-          },
-          "imageCredit": "Photograph: Andreas Praefcke / 里特贝格博物馆",
-          "imageYearLabel": "唐代（8世纪初）",
-          "imageNote": "唐代（8世纪初）。三彩陶俑以酒商和酒囊为题材；不能据此确定囊中酒的具体原料。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "喝酒",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         }
       ],
       "sources": [
@@ -225,8 +167,7 @@
       "id": "han-changan",
       "title": "汉·长安一日",
       "periodId": "han",
-      "image": "assets/scenes/render/han-life.webp",
-      "imageFallback": "assets/scenes/render/han-life.jpg",
+      "image": "assets/scenes/han.svg",
       "intro": "晨钟响起，长安城的坊门次第打开。胡商牵着骆驼走进九市，织室里机声初动，士人负笈远行；到了傍晚，酒肆灯烛与街旁百戏又让坊巷热闹起来。",
       "hotspots": [
         {
@@ -240,21 +181,12 @@
             "title": "维基百科 · 汉服（汉代衣冠）",
             "url": "https://zh.wikipedia.org/wiki/漢服"
           },
-          "image": "assets/life/details/web/han-clothes.jpg",
-          "imageAlt": "西汉陶舞俑的长袖衣装，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "西汉陶舞俑的长袖衣装",
-          "imageSource": {
-            "title": "Western Han Pottery Dancer.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Western_Han_Pottery_Dancer.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Gary Todd / 中国国家博物馆",
-          "imageYearLabel": "西汉（公元前202—公元9年）",
-          "imageNote": "西汉（公元前202—公元9年）。楚王墓陶舞俑展示长袖衣装；礼仪舞衣不等同于所有长安居民的日常服饰。"
+          "image": "assets/icons/silk.svg",
+          "imageAlt": "衣类生活图标",
+          "imageCaption": "穿什么",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "han-food",
@@ -267,21 +199,12 @@
             "title": "维基百科 · 胡饼",
             "url": "https://zh.wikipedia.org/wiki/胡饼"
           },
-          "image": "assets/life/details/web/han-food.jpg",
-          "imageAlt": "西汉陶灶模型，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "西汉陶灶模型",
-          "imageSource": {
-            "title": "Western Han Pottery Stove.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Western_Han_Pottery_Stove.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Gary Todd / 巩义博物馆",
-          "imageYearLabel": "西汉（公元前202—公元9年）",
-          "imageNote": "西汉（公元前202—公元9年）。陪葬陶灶模型反映灶具形制；它不是出土食物，也不直接证明胡饼的制作方法。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "吃什么",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "han-house",
@@ -294,21 +217,12 @@
             "title": "维基百科 · 长安城",
             "url": "https://zh.wikipedia.org/wiki/长安城"
           },
-          "image": "assets/life/details/web/han-house.jpg",
-          "imageAlt": "汉代釉陶房屋模型，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "汉代釉陶房屋模型",
-          "imageSource": {
-            "title": "Model of a house, Han dynasty, earthenware with glaze, Honolulu Museum of Art.JPG - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Model_of_a_house,_Han_dynasty,_earthenware_with_glaze,_Honolulu_Museum_of_Art.JPG"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Hiart / 檀香山艺术博物馆",
-          "imageYearLabel": "汉代（公元前206—公元220年，按馆藏断代）",
-          "imageNote": "汉代（公元前206—公元220年，按馆藏断代）。墓葬中的建筑模型，可观察屋顶与墙体形制；不是长安民居的精确复原。"
+          "image": "assets/icons/gate.svg",
+          "imageAlt": "住类生活图标",
+          "imageCaption": "住在哪",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "han-transport",
@@ -321,21 +235,12 @@
             "title": "维基百科 · 驿传",
             "url": "https://zh.wikipedia.org/wiki/驿传"
           },
-          "image": "assets/life/details/web/han-transport.jpg",
-          "imageAlt": "东汉陶马与车，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "东汉陶马与车",
-          "imageSource": {
-            "title": "Eastern Han Pottery Cart & Horse.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Eastern_Han_Pottery_Cart_%26_Horse.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Gary Todd / 中国国家博物馆",
-          "imageYearLabel": "东汉（25—220年）",
-          "imageNote": "东汉（25—220年）。成都出土的陶车马明器用于比较汉代车马形制；地点和年代不等同于西汉长安。"
+          "image": "assets/icons/wheel.svg",
+          "imageAlt": "行类生活图标",
+          "imageCaption": "怎么出门",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "han-market",
@@ -348,21 +253,12 @@
             "title": "维基百科 · 长安城",
             "url": "https://zh.wikipedia.org/wiki/长安城"
           },
-          "image": "assets/life/details/web/han-market.jpg",
-          "imageAlt": "西汉五铢钱，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "西汉五铢钱",
-          "imageSource": {
-            "title": "Western Han Wuzhu Coins.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Western_Han_Wuzhu_Coins.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Gary Lee Todd, Ph.D. / 上海博物馆",
-          "imageYearLabel": "西汉（五铢钱自公元前118年起铸）",
-          "imageNote": "西汉（五铢钱自公元前118年起铸）。以交易用钱补充市集主题；不是长安九市的布局图或市场现场。"
+          "image": "assets/icons/life.svg",
+          "imageAlt": "市类生活图标",
+          "imageCaption": "逛长安九市",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "han-travel",
@@ -375,14 +271,12 @@
             "title": "维基百科 · 张骞",
             "url": "https://zh.wikipedia.org/wiki/张骞"
           },
-          "imageMissingReason": "检得的张骞出使图为唐代追绘壁画，包含后世叙事；未找到可直接支持该热点的汉代开放图像，不把它冒充汉代现场史料。",
-          "image": "assets/life/details/web/han-travel.jpg",
-          "imageAlt": "汉代使者商旅西行的 AI 艺术示意图",
-          "imageKind": "AI 艺术示意图",
-          "imageCaption": "使者商旅西行（AI 艺术示意图）",
-          "imageCredit": "AI 生成的艺术形象，非历史照片",
-          "imageYearLabel": "汉代（公元前202—公元220年）",
-          "imageNote": "本图为 AI 生成的艺术示意图；张骞通西域后的交流路线与出行方式有文献依据，人物与场面为艺术想象。"
+          "image": "assets/icons/life.svg",
+          "imageAlt": "信类生活图标",
+          "imageCaption": "向西去",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "han-work",
@@ -395,21 +289,12 @@
             "title": "维基百科 · 盐铁官营",
             "url": "https://zh.wikipedia.org/wiki/盐铁官营"
           },
-          "image": "assets/life/details/web/han-work.jpg",
-          "imageAlt": "东汉纺织题材画像石，史料图像",
-          "imageKind": "史料图像",
-          "imageCaption": "东汉纺织题材画像石",
-          "imageSource": {
-            "title": "纺织00235.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:%E7%BA%BA%E7%BB%8700235.jpg"
-          },
-          "imageLicense": {
-            "label": "CC BY-SA 4.0",
-            "url": "https://creativecommons.org/licenses/by-sa/4.0"
-          },
-          "imageCredit": "Augustohai / 徐州汉画像石艺术馆",
-          "imageYearLabel": "东汉（25—220年）",
-          "imageNote": "东汉（25—220年）。新沂炮车乡出土画像石，上层刻织机和织女；完整展示来源照片，未裁切或拼接。"
+          "image": "assets/icons/life.svg",
+          "imageAlt": "工类生活图标",
+          "imageCaption": "百工与织室",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "han-music",
@@ -422,21 +307,12 @@
             "title": "维基百科 · 百戏",
             "url": "https://zh.wikipedia.org/wiki/百戏"
           },
-          "image": "assets/life/details/web/han-music.jpg",
-          "imageAlt": "打虎亭汉墓壁画中的舞者，史料图像",
-          "imageKind": "史料图像",
-          "imageCaption": "打虎亭汉墓壁画中的舞者",
-          "imageSource": {
-            "title": "Dahuting mural detail of a dancer, Eastern Han Dynasty.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Dahuting_mural_detail_of_a_dancer,_Eastern_Han_Dynasty.jpg"
-          },
-          "imageLicense": {
-            "label": "Public Domain",
-            "url": "https://creativecommons.org/publicdomain/mark/1.0/"
-          },
-          "imageCredit": "Ancient Chinese artists of the late Eastern Han period / 打虎亭汉墓",
-          "imageYearLabel": "东汉晚期（2世纪末—3世纪初）",
-          "imageNote": "东汉晚期（2世纪末—3世纪初）。使用来源文件已有的壁画局部；墓葬乐舞图像不是长安市井演出的写实照片。"
+          "image": "assets/icons/life.svg",
+          "imageAlt": "乐类生活图标",
+          "imageCaption": "听百戏",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         }
       ],
       "sources": [
@@ -488,21 +364,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/web/song-clothes.jpg",
-          "imageAlt": "传王居正《纺车图》中的人物衣装，史料图像",
-          "imageKind": "史料图像",
-          "imageCaption": "传王居正《纺车图》中的人物衣装",
-          "imageSource": {
-            "title": "Wang Juzheng's Spinning Wheel.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Wang_Juzheng%27s_Spinning_Wheel.jpg"
-          },
-          "imageLicense": {
-            "label": "Public Domain",
-            "url": "https://creativecommons.org/publicdomain/mark/1.0/"
-          },
-          "imageCredit": "Wang Juzheng / 故宫博物院",
-          "imageYearLabel": "北宋（960—1127年）",
-          "imageNote": "北宋（960—1127年）。画中劳作妇女的衣装可供比较；作者采用传统归属，不以此证明所有人的统一服制。"
+          "image": "assets/icons/silk.svg",
+          "imageAlt": "衣类生活图标",
+          "imageCaption": "穿什么",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "song-food",
@@ -515,14 +382,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "imageMissingReason": "检得的菜肴照片是现代制作；未确认能对应汴京食物条目的宋代文物或图像，避免用泛用器皿硬凑。",
-          "image": "assets/life/details/web/song-food.jpg",
-          "imageAlt": "宋代汴京街头食肆的 AI 艺术示意图",
-          "imageKind": "AI 艺术示意图",
-          "imageCaption": "汴京街头食肆（AI 艺术示意图）",
-          "imageCredit": "AI 生成的艺术形象，非历史照片",
-          "imageYearLabel": "宋代（960—1279年）",
-          "imageNote": "本图为 AI 生成的艺术示意图；灌汤包与《东京梦华录》所记小吃有文献依据，具体摊面为艺术想象。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "吃什么",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "song-house",
@@ -535,21 +400,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/web/song-house.jpg",
-          "imageAlt": "《清明上河图》建筑局部，史料图像",
-          "imageKind": "史料图像",
-          "imageCaption": "《清明上河图》建筑局部",
-          "imageSource": {
-            "title": "Qingming Festival Detail 1.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Qingming_Festival_Detail_1.jpg"
-          },
-          "imageLicense": {
-            "label": "Public Domain",
-            "url": "https://creativecommons.org/publicdomain/mark/1.0/"
-          },
-          "imageCredit": "Zhang Zeduan (1085–1145) / 故宫博物院",
-          "imageYearLabel": "宋代（12世纪，传统归北宋）",
-          "imageNote": "宋代（12世纪，传统归北宋）。使用张择端本的来源文件既有局部，未再次裁切；绘画不是城市全部住宅形态的统计记录。"
+          "image": "assets/icons/gate.svg",
+          "imageAlt": "住类生活图标",
+          "imageCaption": "住在哪",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "song-transport",
@@ -562,21 +418,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/web/song-transport.jpg",
-          "imageAlt": "《清明上河图》虹桥与舟船局部，史料图像",
-          "imageKind": "史料图像",
-          "imageCaption": "《清明上河图》虹桥与舟船局部",
-          "imageSource": {
-            "title": "Along the River During the Qingming Festival (detail of original).jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg"
-          },
-          "imageLicense": {
-            "label": "Public Domain",
-            "url": "https://creativecommons.org/publicdomain/mark/1.0/"
-          },
-          "imageCredit": "Zhang Zeduan / 故宫博物院",
-          "imageYearLabel": "宋代（12世纪，传统归北宋）",
-          "imageNote": "宋代（12世纪，传统归北宋）。使用张择端本既有局部，展示桥梁与舟船；未采用清院本，也未重新拼接。"
+          "image": "assets/icons/wheel.svg",
+          "imageAlt": "行类生活图标",
+          "imageCaption": "怎么出门",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "song-night-market",
@@ -589,14 +436,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "imageMissingReason": "已核实的《清明上河图》局部描绘白昼；未找到明确表现宋代夜市且许可可靠的图像，不将日景冒充夜景。",
-          "image": "assets/life/details/web/song-night-market.jpg",
-          "imageAlt": "宋代汴京州桥夜市的 AI 艺术示意图",
-          "imageKind": "AI 艺术示意图",
-          "imageCaption": "州桥夜市（AI 艺术示意图）",
-          "imageCredit": "AI 生成的艺术形象，非历史照片",
-          "imageYearLabel": "宋代（960—1279年）",
-          "imageNote": "本图为 AI 生成的艺术示意图；夜市营业时间与小吃名目依《东京梦华录》，灯影与人潮为艺术想象。"
+          "image": "assets/icons/wheel.svg",
+          "imageAlt": "行类生活图标",
+          "imageCaption": "逛夜市",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "song-theater",
@@ -609,21 +454,12 @@
             "title": "中国非物质文化遗产网",
             "url": "https://www.ihchina.cn/"
           },
-          "image": "assets/life/details/web/song-theater.jpg",
-          "imageAlt": "北宋杂剧人物砖雕，史料图像",
-          "imageKind": "史料图像",
-          "imageCaption": "北宋杂剧人物砖雕",
-          "imageSource": {
-            "title": "杂剧人物砖雕1385.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%82%E5%89%A7%E4%BA%BA%E7%89%A9%E7%A0%96%E9%9B%951385.jpg"
-          },
-          "imageLicense": {
-            "label": "CC BY-SA 4.0",
-            "url": "https://creativecommons.org/licenses/by-sa/4.0"
-          },
-          "imageCredit": "Cangminzho / 河南出土文物",
-          "imageYearLabel": "北宋（960—1127年）",
-          "imageNote": "北宋（960—1127年）。1990年温县西关出土；按人物图像史料标注，不以墓葬砖雕推定具体瓦子的票价或布局。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "看戏",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "song-tea",
@@ -636,21 +472,12 @@
             "title": "故宫博物院 · 藏品",
             "url": "https://www.dpm.org.cn/explore/collections.html"
           },
-          "image": "assets/life/details/web/song-tea.jpg",
-          "imageAlt": "北宋黑釉茶碗与盏托，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "北宋黑釉茶碗与盏托",
-          "imageSource": {
-            "title": "Tea bowl and stand. Northern Song. Victoria and Albert Museum.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Tea_bowl_and_stand._Northern_Song._Victoria_and_Albert_Museum.jpg"
-          },
-          "imageLicense": {
-            "label": "CC0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          },
-          "imageCredit": "Ismoon ( talk ) 11:47, 24 April 2012 (UTC) / 维多利亚与艾尔伯特博物馆",
-          "imageYearLabel": "北宋（1000—1100年）",
-          "imageNote": "北宋（1000—1100年）。来源说明为定窑茶碗与盏托；可观察茶器形制，图中没有茶筅。"
+          "image": "assets/icons/clay.svg",
+          "imageAlt": "食类生活图标",
+          "imageCaption": "喝茶",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         },
         {
           "id": "song-money",
@@ -663,21 +490,12 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/web/song-money.jpg",
-          "imageAlt": "北宋崇宁通宝铜钱，实物照片",
-          "imageKind": "实物照片",
-          "imageCaption": "北宋崇宁通宝铜钱",
-          "imageSource": {
-            "title": "20241025 \"Chongning Tongbao\" Coin, Northern Song Dynasty.jpg - Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:20241025_%22Chongning_Tongbao%22_Coin,_Northern_Song_Dynasty.jpg"
-          },
-          "imageLicense": {
-            "label": "CC BY-SA 4.0",
-            "url": "https://creativecommons.org/licenses/by-sa/4.0"
-          },
-          "imageCredit": "Windmemories",
-          "imageYearLabel": "北宋（崇宁年间，1102—1106年）",
-          "imageNote": "北宋（崇宁年间，1102—1106年）。展示铜钱本体；不是交子纸币，也不能证明交子在汴京街头普遍使用。"
+          "image": "assets/icons/wheel.svg",
+          "imageAlt": "行类生活图标",
+          "imageCaption": "怎么付钱",
+          "imageKind": "项目原创示意图",
+          "imageCredit": "中国历史时空博物馆",
+          "imageNote": "图标标识生活主题。相关史料见条目来源。"
         }
       ],
       "sources": [

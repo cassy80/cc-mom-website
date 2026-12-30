@@ -8,64 +8,13 @@
     "cn-five-dynasties-song-founded",
     "cn-five-dynasties-northern-han"
   ],
-  "sources": {
-    "sB4-22": {
-      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
-      "locator": "第4课 安史之乱与唐朝衰亡 · 印第 22 页（原件 p027）"
-    },
-    "sB4-24": {
-      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
-      "locator": "第4课 安史之乱与唐朝衰亡 · 印第 24 页（原件 p029）"
-    },
-    "west-lake": {
-      "title": "杭州市文广旅游局《临安钱王陵》",
-      "locator": "钱镠治水与在位时期",
-      "url": "https://stb.hangzhou.gov.cn/art/2020/7/23/art_1229052385_52354100.html"
-    },
-    "sB4-23": {
-      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
-      "locator": "第4课 安史之乱与唐朝衰亡 · 印第 23 页（原件 p028）"
-    },
-    "later-zhou": {
-      "title": "中共漯河市纪委监委《一次次“黄袍加身”后，他们去哪儿了？》",
-      "locator": "后周世宗继位、征伐与政权交接",
-      "url": "https://lh.rootinhenan.gov.cn/sitesources/lh/page_pc/tzwx/article35d7173ca2cc4598864cb89673ef1e49.html"
-    },
-    "sB8-44": {
-      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
-      "locator": "第8课 北宋的政治 · 印第 44 页（原件 p049）"
-    },
-    "museum-regimes": {
-      "title": "中国历史时空博物馆 · 朝代穿越",
-      "locator": "五代十国展区的政权年代，按年展示",
-      "url": "../#timeline"
-    }
-  },
+  "sources": {},
   "events": [
     {
       "id": "cn-five-dynasties-later-liang",
       "title": "朱温建后梁，唐朝灭亡",
       "label": "后梁建立",
       "kind": "turning-point",
-      "date": {
-        "start": {
-          "era": "CE",
-          "year": 907
-        },
-        "precision": "year"
-      },
-      "summary": "朱温建立后梁，中原进入五代更替时期。南方等地同时存在多个地方政权。",
-      "curriculum": {
-        "lesson": "g7b-l4",
-        "points": [
-          "RJ-HIS-J-G7B-U01-K035",
-          "RJ-HIS-J-G7B-U01-K036"
-        ],
-        "caption": "七年级下册 · 第4课 安史之乱与唐朝衰亡"
-      },
-      "sourceRefs": [
-        "sB4-22"
-      ],
       "layout": {
         "wide": [
           135,
@@ -75,37 +24,22 @@
           60,
           42
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 907
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-five-dynasties-west-lake",
       "title": "钱镠组织浚湖与筑海塘",
       "label": "吴越治西湖",
       "kind": "episode",
-      "date": {
-        "start": {
-          "era": "CE",
-          "year": 907
-        },
-        "precision": "range",
-        "end": {
-          "era": "CE",
-          "year": 978
-        },
-        "qualifier": "按吴越政权的存续时段展示治水背景，起讫年并非工程日期，钱镠在吴越前期主持浚湖。"
-      },
-      "summary": "杭州的吴越国主钱镠组织疏浚西湖、修筑塘堤，以改善当地水利条件。",
-      "curriculum": {
-        "lesson": "g7b-l4",
-        "points": [
-          "RJ-HIS-J-G7B-U01-K039"
-        ],
-        "caption": "七年级下册 · 第4课 安史之乱与唐朝衰亡"
-      },
-      "sourceRefs": [
-        "sB4-24",
-        "west-lake"
-      ],
       "layout": {
         "wide": [
           145,
@@ -115,37 +49,26 @@
           62,
           145
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 907
+        },
+        "end": {
+          "era": "CE",
+          "year": 978
+        },
+        "precision": "range"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-five-dynasties-later-zhou",
       "title": "后周世宗柴荣推行改革",
       "label": "后周改革",
       "kind": "policy",
-      "date": {
-        "start": {
-          "era": "CE",
-          "year": 954
-        },
-        "precision": "range",
-        "end": {
-          "era": "CE",
-          "year": 959
-        },
-        "qualifier": "按柴荣在位期标示。"
-      },
-      "summary": "柴荣力求整顿吏治、发展生产并增强军力，中原政局趋向整合。",
-      "curriculum": {
-        "lesson": "g7b-l4",
-        "points": [
-          "RJ-HIS-J-G7B-U01-K038"
-        ],
-        "caption": "七年级下册 · 第4课 安史之乱与唐朝衰亡"
-      },
-      "sourceRefs": [
-        "sB4-23",
-        "later-zhou"
-      ],
       "layout": {
         "wide": [
           372,
@@ -155,31 +78,26 @@
           174,
           45
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 954
+        },
+        "end": {
+          "era": "CE",
+          "year": 959
+        },
+        "precision": "range"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-five-dynasties-song-founded",
       "title": "赵匡胤代后周，建立北宋",
       "label": "陈桥兵变",
       "kind": "turning-point",
-      "date": {
-        "start": {
-          "era": "CE",
-          "year": 960
-        },
-        "precision": "year"
-      },
-      "summary": "掌握后周禁军的赵匡胤在陈桥兵变后称帝，建立北宋。",
-      "curriculum": {
-        "lesson": "g7b-l8",
-        "points": [
-          "RJ-HIS-J-G7B-U02-K001"
-        ],
-        "caption": "七年级下册 · 第8课 北宋的政治"
-      },
-      "sourceRefs": [
-        "sB8-44"
-      ],
       "layout": {
         "wide": [
           610,
@@ -189,32 +107,22 @@
           291,
           48
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 960
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-five-dynasties-northern-han",
       "title": "北宋灭北汉",
       "label": "北汉灭亡",
       "kind": "turning-point",
-      "date": {
-        "start": {
-          "era": "CE",
-          "year": 979
-        },
-        "precision": "year",
-        "qualifier": "辽等与北宋仍然并存。"
-      },
-      "summary": "宋太宗灭北汉。教材以此作为结束五代十国分裂局面的节点。",
-      "curriculum": {
-        "lesson": "g7b-l8",
-        "points": [
-          "RJ-HIS-J-G7B-U02-K001"
-        ],
-        "caption": "七年级下册 · 第8课 北宋的政治"
-      },
-      "sourceRefs": [
-        "sB8-44"
-      ],
       "layout": {
         "wide": [
           617,
@@ -224,68 +132,61 @@
           291,
           138
         ]
-      }
+      },
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 979
+        },
+        "precision": "year"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     }
   ],
   "edges": [
     {
       "id": "cn-five-dynasties-later-liang-to-west-lake",
+      "type": "coexistence",
       "from": "cn-five-dynasties-later-liang",
       "to": "cn-five-dynasties-west-lake",
-      "type": "coexistence",
-      "summary": "后梁和吴越曾经同时存在，分别位于中原和东南。",
-      "sourceRefs": [
-        "sB4-22",
-        "sB4-24",
-        "west-lake",
-        "museum-regimes"
-      ],
       "timing": {
         "start": {
           "era": "CE",
           "year": 907
         },
-        "precision": "range",
-        "qualifier": "后梁（907–923）与吴越（907–978）政权存续期间的交叠。浚湖活动的具体日期未定。",
         "end": {
           "era": "CE",
           "year": 923
-        }
-      }
+        },
+        "precision": "range"
+      },
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-five-dynasties-later-liang-to-later-zhou",
+      "type": "sequence",
       "from": "cn-five-dynasties-later-liang",
       "to": "cn-five-dynasties-later-zhou",
-      "type": "sequence",
-      "summary": "后梁是中原五代之首，后周是最后一代，中间经历后唐、后晋和后汉。",
-      "sourceRefs": [
-        "sB4-22",
-        "sB4-23",
-        "later-zhou"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-five-dynasties-later-zhou-to-song-founded",
+      "type": "development",
       "from": "cn-five-dynasties-later-zhou",
       "to": "cn-five-dynasties-song-founded",
-      "type": "development",
-      "summary": "教材将柴荣改革列为北宋结束五代十国分裂局面的历史基础之一。北宋建国发生在柴荣死后。",
-      "sourceRefs": [
-        "sB4-23",
-        "later-zhou",
-        "sB8-44"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     },
     {
       "id": "cn-five-dynasties-song-founded-to-northern-han",
+      "type": "development",
       "from": "cn-five-dynasties-song-founded",
       "to": "cn-five-dynasties-northern-han",
-      "type": "development",
-      "summary": "建立北宋后，宋廷陆续兼并若干割据政权，最后攻灭北汉。",
-      "sourceRefs": [
-        "sB8-44"
-      ]
+      "summary": "此展签的史料与文字正在复核。",
+      "sourceRefs": []
     }
   ]
 }

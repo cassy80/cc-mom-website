@@ -14,19 +14,9 @@
         "title": "“后母戊”青铜方鼎 — 中国国家博物馆",
         "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247255.shtml"
       },
-      "interactive": "点击部件",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/bronze-ding.jpg",
-      "photoAlt": "后母戊鼎正面局部特写，藏于中国国家博物馆",
-      "photoSource": {
-        "title": "File:HouMuWuDingFullView.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:HouMuWuDingFullView.jpg",
-        "author": "Mlogic",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "photoNote": "CC BY-SA 3.0，需署名"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "oracle-bone",
@@ -42,19 +32,9 @@
         "title": "大型牛骨刻辞 — 中国国家博物馆",
         "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_26026.shtml"
       },
-      "interactive": "点击部件",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/oracle-bone.jpg",
-      "photoAlt": "商代牛骨刻辞特写，正面可见甲骨文字",
-      "photoSource": {
-        "title": "File:Shang Inscribed Ox Bone (9830574766).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Shang_Inscribed_Ox_Bone_(9830574766).jpg",
-        "author": "Gary Lee Todd（Flickr）/ Orizan（Commons 上传）",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      "photoNote": "公有领域（CC0）"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "jade-bi",
@@ -70,19 +50,9 @@
         "title": "玉璧 — 中国国家博物馆",
         "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247251.shtml"
       },
-      "interactive": "切换光线",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/jade-bi.jpg",
-      "photoAlt": "良渚文化玉璧正面，藏于江苏南京博物院",
-      "photoSource": {
-        "title": "File:Liangzhu Culture Jade Bi Disc 09.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Bi_Disc_09.jpg",
-        "author": "Gary Lee Todd, Ph.D.",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      "photoNote": "公有领域（CC0）"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "jade-cong",
@@ -98,19 +68,9 @@
         "title": "人面纹玉琮 — 中国国家博物馆",
         "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202104/t20210415_249733.shtml"
       },
-      "interactive": "拖动旋转",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/jade-cong.jpg",
-      "photoAlt": "人面纹玉琮侧视，藏于上海博物馆",
-      "photoSource": {
-        "title": "File:Liangzhu Culture Jade Cong 08.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Cong_08.jpg",
-        "author": "Gary Lee Todd, Ph.D.",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      "photoNote": "公有领域（CC0）"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "bronze-owl-zun",
@@ -126,19 +86,9 @@
         "title": "“妇好”青铜鸮尊 — 中国国家博物馆",
         "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202107/t20210728_250872.shtml"
       },
-      "interactive": "拖动旋转",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/bronze-owl-zun.jpg",
-      "photoAlt": "妇好青铜鸮尊正面，藏于河南博物院",
-      "photoSource": {
-        "title": "File:Fuhao Owl Zun front.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Fuhao_Owl_Zun_front.jpg",
-        "author": "Cangminzho",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "photoNote": "CC BY-SA 4.0，需署名"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "terracotta-warrior",
@@ -154,19 +104,9 @@
         "title": "一号坑 — 秦始皇帝陵博物院",
         "url": "https://www.bmy.com.cn/pitone.html"
       },
-      "interactive": "拖动旋转",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/terracotta-warrior.jpg",
-      "photoAlt": "秦兵马俑一号坑军阵局部",
-      "photoSource": {
-        "title": "File:Terracotta warriors.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Terracotta_warriors.jpg",
-        "author": "TarnishedPath",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "photoNote": "CC BY-SA 4.0，需署名"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "tang-camel",
@@ -182,19 +122,9 @@
         "title": "三彩釉陶载乐骆驼 — 中国国家博物馆",
         "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247230.shtml"
       },
-      "interactive": "拖动旋转",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/tang-camel.jpg",
-      "photoAlt": "唐三彩载乐骆驼俑正面，藏于中国国家博物馆",
-      "photoSource": {
-        "title": "File:Tang Sancai Porcelain with Musicians on a Camel.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Porcelain_with_Musicians_on_a_Camel.jpg",
-        "author": "Gary Lee Todd, Ph.D.",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      "photoNote": "公有领域（CC0）"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "tang-gold-bowl",
@@ -210,10 +140,9 @@
         "title": "唐鸳鸯莲瓣纹金碗 — 陕西历史博物馆",
         "url": "https://www.sxhm.com/collections/detail/9975.html"
       },
-      "interactive": "切换光线",
+      "interactive": "旋转与缩放",
       "isIllustration": true,
-      "illustrationNote": "示意图，非文物照片",
-      "photoNote": "未找到开放许可的实物照片，暂用示意图"
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "song-vase",
@@ -229,19 +158,9 @@
         "title": "汝窑天青釉三足樽承盘 — 故宫博物院",
         "url": "https://www.dpm.org.cn/collection/ceramic/226762.html"
       },
-      "interactive": "切换光线",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/song-vase.jpg",
-      "photoAlt": "汝窑天青釉弦纹尊正视，藏于故宫博物院",
-      "photoSource": {
-        "title": "File:Light-sky-blue Glazed Zun Container with Bowstring Patterns, Ru Ware, 2017-05-21.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Light-sky-blue_Glazed_Zun_Container_with_Bowstring_Patterns,_Ru_Ware,_2017-05-21.jpg",
-        "author": "Siyuwj",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "photoNote": "CC BY-SA 4.0，需署名。该照片与三足樽承盘同为故宫汝窑藏器，但为弦纹尊而非三足樽承盘。"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "ming-porcelain",
@@ -257,19 +176,9 @@
         "title": "青花缠枝花卉纹盘 — 中国国家博物馆",
         "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_28101.shtml"
       },
-      "interactive": "拖动旋转",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/ming-porcelain.jpg",
-      "photoAlt": "青花缠枝花卉纹盘正面（明宣德）",
-      "photoSource": {
-        "title": "File:青花缠枝花卉纹盘 ZNQ.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E8%8A%B1%E7%BC%A0%E6%9E%9D%E8%8A%B1%E5%8D%89%E7%BA%B9%E7%9B%98_ZNQ.jpg",
-        "author": "Cangminzho",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "photoNote": "CC BY-SA 4.0，需署名"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "qing-jade",
@@ -285,19 +194,9 @@
         "title": "玉石器 — 故宫博物院",
         "url": "https://www.dpm.org.cn/collection/jades/p/12.html"
       },
-      "interactive": "切换光线",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/qing-jade.jpg",
-      "photoAlt": "清代玉龙正面，藏于辽宁博物馆",
-      "photoSource": {
-        "title": "File:Qing Jade Dragon 01.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Qing_Jade_Dragon_01.jpg",
-        "author": "Gary Lee Todd, Ph.D.",
-        "license": "CC0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      "photoNote": "公有领域（CC0）"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     },
     {
       "id": "jiahu-flute",
@@ -313,19 +212,9 @@
         "title": "舞阳贾湖骨笛 — 河南博物院",
         "url": "https://www.chnmus.net/ch/collection/appraise/details.html?id=512152053903974657"
       },
-      "interactive": "拖动旋转",
-      "isIllustration": false,
-      "illustrationNote": "实物照片（非文物照片说明）",
-      "photo": "assets/relics/photos/jiahu-flute.jpg",
-      "photoAlt": "贾湖骨笛正视，藏于漯河市博物馆",
-      "photoSource": {
-        "title": "File:Jiahu Bone Flute.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Jiahu_Bone_Flute.jpg",
-        "author": "ASHillocks",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "photoNote": "CC BY-SA 4.0，需署名"
+      "interactive": "旋转与缩放",
+      "isIllustration": true,
+      "illustrationNote": "馆方原创示意"
     }
   ],
   "inventions": [

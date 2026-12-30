@@ -114,7 +114,8 @@ function credits(scene) {
   return h("small", { class: "civil-credit" },
     scene.url ? link(scene.credit, scene.url, "civil-source", attrs) : scene.credit,
     scene.license && [" · ", link(scene.license, scene.licenseUrl, "civil-source", attrs)],
-    scene.path.startsWith("./media/") && " · " + (scene.edit || "等比转 WebP"),
+    scene.edit && " · " + scene.edit,
+    scene.reference && [" · ", link("资料原页", scene.reference, "civil-source", attrs)],
     scene.contextUrl && [" · ", link("背景依据", scene.contextUrl, "civil-source", attrs)]);
 }
 
@@ -208,7 +209,7 @@ function makeWing(lane) {
         h("small", {}, eventLabel(event.date) + " · " + precision[event.date.precision]
           + (event.date.qualifier ? " · " + event.date.qualifier : ""))))) : null;
     const refs = [...context.refs, ...events.flatMap(event => event.sourceRefs)];
-    const pointIds = [...new Set(events.map(event => event.point))];
+    const pointIds = [...new Set(events.map(event => event.point).filter(Boolean))];
     const gap = stop.kind === "century" ? "本世纪档暂无收录的对应纪事。" :
       "现有资料包未收录可定位到本年的纪事。";
     details.replaceChildren(...[context.background && p(context.background, "civil-background"), eventList,
