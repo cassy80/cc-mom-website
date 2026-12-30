@@ -18,7 +18,7 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/tang-clothes.jpg",
+          "image": "assets/life/details/web/tang-clothes.jpg",
           "imageAlt": "唐代彩绘仕女俑，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "唐代彩绘仕女俑",
@@ -46,7 +46,7 @@
             "url": "https://www.chnmuseum.cn/zp/"
           },
           "imageMissingReason": "未检得断代与用途均可核实的唐代胡饼、饼模开放图像；现代胡饼照片不能替代唐代文物。",
-          "image": "assets/life/details/tang-food.jpg",
+          "image": "assets/life/details/web/tang-food.jpg",
           "imageAlt": "唐代长安街头胡饼摊的 AI 艺术示意图",
           "imageKind": "AI 艺术示意图",
           "imageCaption": "长安街头胡饼摊（AI 艺术示意图）",
@@ -66,7 +66,7 @@
             "url": "https://www.chnmuseum.cn/zp/"
           },
           "imageMissingReason": "已核查的唐代佛塔照片属于宗教建筑，不能说明该热点的坊内民居；尚未找到合适的开放许可住宅史料。",
-          "image": "assets/life/details/tang-house.jpg",
+          "image": "assets/life/details/web/tang-house.jpg",
           "imageAlt": "唐代坊内宅院的 AI 艺术示意图",
           "imageKind": "AI 艺术示意图",
           "imageCaption": "唐代坊内宅院（AI 艺术示意图）",
@@ -85,7 +85,7 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/tang-transport.jpg",
+          "image": "assets/life/details/web/tang-transport.jpg",
           "imageAlt": "唐代三彩骆驼，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "唐代三彩骆驼",
@@ -112,7 +112,7 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/tang-market.jpg",
+          "image": "assets/life/details/web/tang-market.jpg",
           "imageAlt": "唐代三彩骆驼与商旅俑，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "唐代三彩骆驼与商旅俑",
@@ -139,7 +139,7 @@
             "title": "中国国家博物馆 · 藏品（三彩釉陶载乐骆驼）",
             "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247230.shtml"
           },
-          "image": "assets/life/details/tang-play.jpg",
+          "image": "assets/life/details/web/tang-play.jpg",
           "imageAlt": "唐代三彩载乐骆驼俑，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "唐代三彩载乐骆驼俑",
@@ -166,7 +166,7 @@
             "title": "陕西历史博物馆 · 藏品",
             "url": "https://www.sxhm.com/collection/"
           },
-          "image": "assets/life/details/tang-tea.jpg",
+          "image": "assets/life/details/web/tang-tea.jpg",
           "imageAlt": "法门寺地宫出土唐代茶碾，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "法门寺地宫出土唐代茶碾",
@@ -193,7 +193,7 @@
             "title": "陕西历史博物馆 · 藏品",
             "url": "https://www.sxhm.com/collection/"
           },
-          "image": "assets/life/details/tang-wine.jpg",
+          "image": "assets/life/details/web/tang-wine.jpg",
           "imageAlt": "唐代酒商与持酒囊童子俑，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "唐代酒商与持酒囊童子俑",
@@ -240,7 +240,7 @@
             "title": "维基百科 · 汉服（汉代衣冠）",
             "url": "https://zh.wikipedia.org/wiki/漢服"
           },
-          "image": "assets/life/details/han-clothes.jpg",
+          "image": "assets/life/details/web/han-clothes.jpg",
           "imageAlt": "西汉陶舞俑的长袖衣装，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "西汉陶舞俑的长袖衣装",
@@ -267,7 +267,7 @@
             "title": "维基百科 · 胡饼",
             "url": "https://zh.wikipedia.org/wiki/胡饼"
           },
-          "image": "assets/life/details/han-food.jpg",
+          "image": "assets/life/details/web/han-food.jpg",
           "imageAlt": "西汉陶灶模型，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "西汉陶灶模型",
@@ -294,7 +294,7 @@
             "title": "维基百科 · 长安城",
             "url": "https://zh.wikipedia.org/wiki/长安城"
           },
-          "image": "assets/life/details/han-house.jpg",
+          "image": "assets/life/details/web/han-house.jpg",
           "imageAlt": "汉代釉陶房屋模型，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "汉代釉陶房屋模型",
@@ -321,7 +321,7 @@
             "title": "维基百科 · 驿传",
             "url": "https://zh.wikipedia.org/wiki/驿传"
           },
-          "image": "assets/life/details/han-transport.jpg",
+          "image": "assets/life/details/web/han-transport.jpg",
           "imageAlt": "东汉陶马与车，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "东汉陶马与车",
@@ -348,7 +348,7 @@
             "title": "维基百科 · 长安城",
             "url": "https://zh.wikipedia.org/wiki/长安城"
           },
-          "image": "assets/life/details/han-market.jpg",
+          "image": "assets/life/details/web/han-market.jpg",
           "imageAlt": "西汉五铢钱，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "西汉五铢钱",
@@ -376,7 +376,7 @@
             "url": "https://zh.wikipedia.org/wiki/张骞"
           },
           "imageMissingReason": "检得的张骞出使图为唐代追绘壁画，包含后世叙事；未找到可直接支持该热点的汉代开放图像，不把它冒充汉代现场史料。",
-          "image": "assets/life/details/han-travel.jpg",
+          "image": "assets/life/details/web/han-travel.jpg",
           "imageAlt": "汉代使者商旅西行的 AI 艺术示意图",
           "imageKind": "AI 艺术示意图",
           "imageCaption": "使者商旅西行（AI 艺术示意图）",
@@ -395,7 +395,7 @@
             "title": "维基百科 · 盐铁官营",
             "url": "https://zh.wikipedia.org/wiki/盐铁官营"
           },
-          "image": "assets/life/details/han-work.jpg",
+          "image": "assets/life/details/web/han-work.jpg",
           "imageAlt": "东汉纺织题材画像石，史料图像",
           "imageKind": "史料图像",
           "imageCaption": "东汉纺织题材画像石",
@@ -422,7 +422,7 @@
             "title": "维基百科 · 百戏",
             "url": "https://zh.wikipedia.org/wiki/百戏"
           },
-          "image": "assets/life/details/han-music.jpg",
+          "image": "assets/life/details/web/han-music.jpg",
           "imageAlt": "打虎亭汉墓壁画中的舞者，史料图像",
           "imageKind": "史料图像",
           "imageCaption": "打虎亭汉墓壁画中的舞者",
@@ -488,7 +488,7 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/song-clothes.jpg",
+          "image": "assets/life/details/web/song-clothes.jpg",
           "imageAlt": "传王居正《纺车图》中的人物衣装，史料图像",
           "imageKind": "史料图像",
           "imageCaption": "传王居正《纺车图》中的人物衣装",
@@ -516,7 +516,7 @@
             "url": "https://www.chnmuseum.cn/zp/"
           },
           "imageMissingReason": "检得的菜肴照片是现代制作；未确认能对应汴京食物条目的宋代文物或图像，避免用泛用器皿硬凑。",
-          "image": "assets/life/details/song-food.jpg",
+          "image": "assets/life/details/web/song-food.jpg",
           "imageAlt": "宋代汴京街头食肆的 AI 艺术示意图",
           "imageKind": "AI 艺术示意图",
           "imageCaption": "汴京街头食肆（AI 艺术示意图）",
@@ -535,7 +535,7 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/song-house.jpg",
+          "image": "assets/life/details/web/song-house.jpg",
           "imageAlt": "《清明上河图》建筑局部，史料图像",
           "imageKind": "史料图像",
           "imageCaption": "《清明上河图》建筑局部",
@@ -562,7 +562,7 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/song-transport.jpg",
+          "image": "assets/life/details/web/song-transport.jpg",
           "imageAlt": "《清明上河图》虹桥与舟船局部，史料图像",
           "imageKind": "史料图像",
           "imageCaption": "《清明上河图》虹桥与舟船局部",
@@ -590,7 +590,7 @@
             "url": "https://www.chnmuseum.cn/zp/"
           },
           "imageMissingReason": "已核实的《清明上河图》局部描绘白昼；未找到明确表现宋代夜市且许可可靠的图像，不将日景冒充夜景。",
-          "image": "assets/life/details/song-night-market.jpg",
+          "image": "assets/life/details/web/song-night-market.jpg",
           "imageAlt": "宋代汴京州桥夜市的 AI 艺术示意图",
           "imageKind": "AI 艺术示意图",
           "imageCaption": "州桥夜市（AI 艺术示意图）",
@@ -609,7 +609,7 @@
             "title": "中国非物质文化遗产网",
             "url": "https://www.ihchina.cn/"
           },
-          "image": "assets/life/details/song-theater.jpg",
+          "image": "assets/life/details/web/song-theater.jpg",
           "imageAlt": "北宋杂剧人物砖雕，史料图像",
           "imageKind": "史料图像",
           "imageCaption": "北宋杂剧人物砖雕",
@@ -636,7 +636,7 @@
             "title": "故宫博物院 · 藏品",
             "url": "https://www.dpm.org.cn/explore/collections.html"
           },
-          "image": "assets/life/details/song-tea.jpg",
+          "image": "assets/life/details/web/song-tea.jpg",
           "imageAlt": "北宋黑釉茶碗与盏托，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "北宋黑釉茶碗与盏托",
@@ -663,7 +663,7 @@
             "title": "中国国家博物馆 · 藏品",
             "url": "https://www.chnmuseum.cn/zp/"
           },
-          "image": "assets/life/details/song-money.jpg",
+          "image": "assets/life/details/web/song-money.jpg",
           "imageAlt": "北宋崇宁通宝铜钱，实物照片",
           "imageKind": "实物照片",
           "imageCaption": "北宋崇宁通宝铜钱",

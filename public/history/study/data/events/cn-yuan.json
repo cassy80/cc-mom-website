@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-yuan",
+  "initial": [
+    "cn-yuan-founded",
+    "cn-yuan-linan",
+    "cn-yuan-unified",
+    "cn-yuan-provinces",
+    "cn-yuan-xuanzheng",
+    "cn-yuan-canal"
+  ],
+  "sources": {
+    "sB11-59": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第11课 元朝的建立与统一 · 印第 59 页（原件 p064）"
+    },
+    "sB11-60": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第11课 元朝的建立与统一 · 印第 60 页（原件 p065）"
+    },
+    "sB11-61": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第11课 元朝的建立与统一 · 印第 61–62 页（原件 p066–p067）"
+    },
+    "sB12-65": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第12课 辽宋夏金元时期经济的繁荣 · 印第 65 页（原件 p070）"
+    }
+  },
+  "events": [
+    {
+      "id": "cn-yuan-founded",
+      "title": "忽必烈定国号为大元",
+      "label": "定国号大元",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "precision": "year"
+      },
+      "summary": "忽必烈定国号为大元，次年定都大都。此时南宋仍然存在。",
+      "curriculum": {
+        "lesson": "g7b-l11",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K031"
+        ],
+        "caption": "七年级下册 · 第11课 元朝的建立与统一"
+      },
+      "sourceRefs": [
+        "sB11-59"
+      ],
+      "layout": {
+        "wide": [
+          135,
+          67
+        ],
+        "compact": [
+          60,
+          42
+        ]
+      }
+    },
+    {
+      "id": "cn-yuan-linan",
+      "title": "元军进入南宋都城临安",
+      "label": "元军入临安",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1276
+        },
+        "precision": "year"
+      },
+      "summary": "元军进入临安，南宋朝廷失去都城。文天祥等继续抗元，部分宋宗室成员向南转移。",
+      "curriculum": {
+        "lesson": "g7b-l11",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K032",
+          "RJ-HIS-J-G7B-U02-K033"
+        ],
+        "caption": "七年级下册 · 第11课 元朝的建立与统一"
+      },
+      "sourceRefs": [
+        "sB11-60"
+      ],
+      "layout": {
+        "wide": [
+          372,
+          62
+        ],
+        "compact": [
+          174,
+          45
+        ]
+      }
+    },
+    {
+      "id": "cn-yuan-unified",
+      "title": "元灭南宋残部，完成统一",
+      "label": "元完成统一",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1279
+        },
+        "precision": "year",
+        "qualifier": "区分1276年临安失守与1279年南宋残部覆灭。"
+      },
+      "summary": "南宋残部覆灭，元朝完成全国统一。",
+      "curriculum": {
+        "lesson": "g7b-l11",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K032"
+        ],
+        "caption": "七年级下册 · 第11课 元朝的建立与统一"
+      },
+      "sourceRefs": [
+        "sB11-60"
+      ],
+      "layout": {
+        "wide": [
+          610,
+          78
+        ],
+        "compact": [
+          291,
+          48
+        ]
+      }
+    },
+    {
+      "id": "cn-yuan-provinces",
+      "title": "元朝实行行省制度",
+      "label": "元代行省",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 1368
+        },
+        "qualifier": "用元代范围表示制度形成与实行过程。"
+      },
+      "summary": "元朝在中央设中书省，并由行中书省承担多个地区的行政事务，发展出行省制度。",
+      "curriculum": {
+        "lesson": "g7b-l11",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K035",
+          "RJ-HIS-J-G7B-U02-K036"
+        ],
+        "caption": "七年级下册 · 第11课 元朝的建立与统一"
+      },
+      "sourceRefs": [
+        "sB11-61"
+      ],
+      "layout": {
+        "wide": [
+          617,
+          183
+        ],
+        "compact": [
+          291,
+          138
+        ]
+      }
+    },
+    {
+      "id": "cn-yuan-xuanzheng",
+      "title": "元朝设宣政院管理相关事务",
+      "label": "宣政院",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 1368
+        },
+        "qualifier": "用元代范围表示制度，该机构名称和职掌有演变。"
+      },
+      "summary": "宣政院处理全国佛教和西藏地区军政事务，反映元廷在不同地区采用有差别的治理安排。",
+      "curriculum": {
+        "lesson": "g7b-l11",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K038"
+        ],
+        "caption": "七年级下册 · 第11课 元朝的建立与统一"
+      },
+      "sourceRefs": [
+        "sB11-61"
+      ],
+      "layout": {
+        "wide": [
+          385,
+          182
+        ],
+        "compact": [
+          180,
+          136
+        ]
+      }
+    },
+    {
+      "id": "cn-yuan-canal",
+      "title": "元朝疏通南粮北运水路",
+      "label": "元朝修运河",
+      "kind": "episode",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 1368
+        },
+        "qualifier": "按元代标示，工程分段实施。"
+      },
+      "summary": "元廷开凿会通河和通惠河，并利用既有河道与海路向北方运输粮食。",
+      "curriculum": {
+        "lesson": "g7b-l12",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K043"
+        ],
+        "caption": "七年级下册 · 第12课 辽宋夏金元时期经济的繁荣"
+      },
+      "sourceRefs": [
+        "sB12-65"
+      ],
+      "layout": {
+        "wide": [
+          145,
+          197
+        ],
+        "compact": [
+          62,
+          145
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cn-yuan-founded-to-linan",
+      "from": "cn-yuan-founded",
+      "to": "cn-yuan-linan",
+      "type": "development",
+      "summary": "忽必烈定国号后继续推进对南宋的战争，1276年元军进入临安。",
+      "sourceRefs": [
+        "sB11-59",
+        "sB11-60"
+      ]
+    },
+    {
+      "id": "cn-yuan-linan-to-unified",
+      "from": "cn-yuan-linan",
+      "to": "cn-yuan-unified",
+      "type": "development",
+      "summary": "临安失守后仍有南宋残部继续抵抗，到1279年元朝完成统一。",
+      "sourceRefs": [
+        "sB11-60"
+      ]
+    },
+    {
+      "id": "cn-yuan-founded-to-provinces",
+      "from": "cn-yuan-founded",
+      "to": "cn-yuan-provinces",
+      "type": "development",
+      "summary": "元朝在开拓和治理广大辖区的过程中形成行省制度，具体设置随历史发展调整。",
+      "sourceRefs": [
+        "sB11-59",
+        "sB11-61"
+      ]
+    },
+    {
+      "id": "cn-yuan-provinces-to-xuanzheng",
+      "from": "cn-yuan-provinces",
+      "to": "cn-yuan-xuanzheng",
+      "type": "coexistence",
+      "summary": "行省与宣政院同在元代行政体系内运行，负责的职能和地区有所不同。",
+      "sourceRefs": [
+        "sB11-61"
+      ],
+      "timing": {
+        "start": {
+          "era": "CE",
+          "year": 1330
+        },
+        "precision": "year",
+        "qualifier": "教材印第61页的元朝形势图以1330年为断面，图上同时标有行省及宣政院辖地。"
+      }
+    },
+    {
+      "id": "cn-yuan-founded-to-canal",
+      "from": "cn-yuan-founded",
+      "to": "cn-yuan-canal",
+      "type": "development",
+      "summary": "忽必烈定国号、定都大都后，为便利南粮北运，元廷下令开凿会通河、通惠河。",
+      "sourceRefs": [
+        "sB11-59",
+        "sB12-65"
+      ]
+    }
+  ]
+}

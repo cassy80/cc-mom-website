@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
+  <title>奥古斯都塞斯特尔提乌斯馆藏文字卡</title>
+  <rect width="720" height="420" fill="#192023"/>
+  <rect x="28" y="28" width="664" height="364" rx="8" fill="none" stroke="#b09660"/>
+  <g fill="#f4e5c4" font-family="sans-serif" text-anchor="middle">
+    <text x="360" y="116" font-size="22">阿什莫林博物馆 · HCR21058</text>
+    <text x="360" y="211" font-size="38">奥古斯都塞斯特尔提乌斯</text>
+    <text x="360" y="274" font-size="27">公元9—14年</text>
+    <text x="360" y="335" font-size="19">馆藏文字卡</text>
+  </g>
+</svg>

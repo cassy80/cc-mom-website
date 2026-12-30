@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "additions": {
+    "sui-tang": [
+      {
+        "id": "cn-sui-tang-huang-chao-daqi",
+        "title": "黄巢入长安，建立大齐",
+        "label": "黄巢建大齐",
+        "kind": "turning-point",
+        "date": {
+          "start": {
+            "era": "CE",
+            "year": 881
+          },
+          "precision": "year",
+          "qualifier": "标注建国年份，沿用人教版教材纪年。"
+        },
+        "summary": "黄巢率起义军攻入长安并建立大齐，唐僖宗逃往成都。起义重创唐廷，唐廷随后借助多支军镇力量反攻，直到907年才亡。节点标记唐末政局的一个转折。",
+        "curriculum": {
+          "lesson": "g7b-l4",
+          "points": [
+            "RJ-HIS-J-G7B-U01-K034"
+          ],
+          "caption": "七年级下册 · 第4课 安史之乱与唐朝衰亡"
+        },
+        "sourceRefs": [
+          "route-textbook-4",
+          "route-tongjian-254"
+        ],
+        "layout": {
+          "wide": [
+            592,
+            264
+          ],
+          "compact": [
+            248,
+            228
+          ]
+        }
+      }
+    ]
+  },
+  "sources": {
+    "route-textbook-4": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第4课 安史之乱与唐朝衰亡 · 印第21–22页（原件 p026–p027）"
+    },
+    "route-textbook-8": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第8课 北宋的政治 · 印第44页（原件 p049）"
+    },
+    "route-textbook-9": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第9课 辽、西夏与北宋并立 · 印第50–51页（原件 p055–p056）"
+    },
+    "route-tongjian-254": {
+      "title": "司马光等《资治通鉴》卷254",
+      "locator": "唐纪七十 · 广明元年十二月，黄巢在长安称帝、建号大齐",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷254"
+    },
+    "route-tongjian-255": {
+      "title": "司马光等《资治通鉴》卷255",
+      "locator": "唐纪七十一 · 中和二年九月至十月，朱温降唐、受任、赐名全忠",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷255"
+    },
+    "route-tongjian-266": {
+      "title": "司马光等《资治通鉴》卷266",
+      "locator": "后梁纪一 · 开平元年四月，唐梁交替",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷266"
+    },
+    "route-songshi-1": {
+      "title": "脱脱等《宋史》卷1《太祖本纪一》",
+      "locator": "后周显德七年正月，陈桥与后周至宋的政权交接",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷001"
+    },
+    "route-songshi-7": {
+      "title": "脱脱等《宋史》卷7《真宗本纪二》",
+      "locator": "景德元年冬，澶州战事、使者往还与盟誓",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷007"
+    }
+  },
+  "edges": [
+    {
+      "id": "late-tang-to-later-liang",
+      "type": "人物经历与政局演变",
+      "summary": "朱温原是黄巢部将，882年降唐，随后成为掌握地方兵力的藩镇将领。唐末藩镇兼并、朝廷失势，朱温逐渐控制朝廷，907年建后梁。沿同一人物的经历，可以观察起义冲击、地方势力扩张和唐梁交替。教材还将宦官专权、沉重赋役和灾荒放在唐末衰亡的背景中。",
+      "from": {
+        "period": "sui-tang",
+        "event": "cn-sui-tang-huang-chao-daqi",
+        "title": "黄巢入长安，建立大齐",
+        "date": "881年",
+        "name": "隋唐 · 唐末"
+      },
+      "to": {
+        "period": "five-dynasties",
+        "event": "cn-five-dynasties-later-liang",
+        "title": "朱温建后梁，唐朝灭亡",
+        "date": "907年",
+        "name": "五代十国"
+      },
+      "sourceRefs": [
+        "route-textbook-4",
+        "route-tongjian-255",
+        "route-tongjian-266"
+      ]
+    },
+    {
+      "id": "song-founded-to-chanyuan",
+      "type": "事件先后 · 宋辽并立",
+      "summary": "960年赵匡胤代后周建立北宋，吴越、北汉等政权仍然存在。979年北宋灭北汉，此后北宋与辽仍然并立，并经历战争与交涉。教材以1004年为澶州战事、1005年为议和。这条线按照时间并列北宋建立与宋辽议和，直接议和背景见澶州战事。",
+      "from": {
+        "period": "five-dynasties",
+        "event": "cn-five-dynasties-song-founded",
+        "title": "赵匡胤代后周，建立北宋",
+        "date": "960年",
+        "name": "五代十国 · 后周至北宋"
+      },
+      "to": {
+        "period": "song",
+        "event": "cn-song-chanyuan",
+        "title": "北宋与辽达成澶渊之盟",
+        "date": "1005年",
+        "name": "宋辽夏金 · 北宋"
+      },
+      "sourceRefs": [
+        "route-textbook-8",
+        "route-textbook-9",
+        "route-songshi-1",
+        "route-songshi-7"
+      ]
+    }
+  ]
+}

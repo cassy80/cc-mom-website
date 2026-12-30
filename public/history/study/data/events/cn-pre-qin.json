@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-pre-qin",
+  "initial": [
+    "cn-pre-qin-xia",
+    "cn-pre-qin-shang",
+    "cn-pre-qin-zhou",
+    "cn-pre-qin-enfeoff",
+    "cn-pre-qin-east-zhou",
+    "cn-pre-qin-shang-yang",
+    "cn-pre-qin-dujiangyan"
+  ],
+  "sources": {
+    "sA4-22": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第4课 夏商西周王朝的更替 · 印第 22 页（原件 p027）"
+    },
+    "sA4-23": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第4课 夏商西周王朝的更替 · 印第 23 页（原件 p028）"
+    },
+    "sA4-24": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第4课 夏商西周王朝的更替 · 印第 24–25 页（原件 p029–p030）"
+    },
+    "sA4-25": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第4课 夏商西周王朝的更替 · 印第 25–26 页（原件 p030–p031）"
+    },
+    "sA5-28": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第5课 动荡变化中的春秋时期 · 印第 28 页（原件 p033）"
+    },
+    "sA6-35": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第6课 战国时期的社会变革 · 印第 35–36 页（原件 p040–p041）"
+    },
+    "sA6-37": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第6课 战国时期的社会变革 · 印第 37 页（原件 p042）"
+    },
+    "sA5-29": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第5课 动荡变化中的春秋时期 · 印第 29–30 页（原件 p034–p035）"
+    }
+  },
+  "events": [
+    {
+      "id": "cn-pre-qin-xia",
+      "title": "文献记载中的夏朝建立",
+      "label": "夏的建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 2070
+        },
+        "precision": "approximate",
+        "qualifier": "前2070年是教材采用的约年。夏的确切起讫和考古遗存的对应仍有讨论。"
+      },
+      "summary": "传统文献将禹视为夏朝的建立者。这个时间点用于了解夏商周的传统分期。",
+      "curriculum": {
+        "lesson": "g7a-l4",
+        "points": [
+          "RJ-HIS-J-G7A-U02-K001"
+        ],
+        "caption": "七年级上册 · 第4课 夏商西周王朝的更替"
+      },
+      "sourceRefs": [
+        "sA4-22"
+      ],
+      "layout": {
+        "wide": [
+          135,
+          67
+        ],
+        "compact": [
+          60,
+          42
+        ]
+      }
+    },
+    {
+      "id": "cn-pre-qin-shang",
+      "title": "商汤灭夏，商朝建立",
+      "label": "商的建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 1600
+        },
+        "precision": "approximate",
+        "qualifier": "约年，沿用教材分期。"
+      },
+      "summary": "商族首领汤联合其他力量击败夏，建立商朝。",
+      "curriculum": {
+        "lesson": "g7a-l4",
+        "points": [
+          "RJ-HIS-J-G7A-U02-K004"
+        ],
+        "caption": "七年级上册 · 第4课 夏商西周王朝的更替"
+      },
+      "sourceRefs": [
+        "sA4-23"
+      ],
+      "layout": {
+        "wide": [
+          372,
+          62
+        ],
+        "compact": [
+          174,
+          45
+        ]
+      }
+    },
+    {
+      "id": "cn-pre-qin-zhou",
+      "title": "牧野之战与西周建立",
+      "label": "西周建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 1046
+        },
+        "precision": "year",
+        "qualifier": "前1046年沿用教材采用的纪年。"
+      },
+      "summary": "周武王联同其他势力击败商军，随后建立周朝，定都镐京。",
+      "curriculum": {
+        "lesson": "g7a-l4",
+        "points": [
+          "RJ-HIS-J-G7A-U02-K007"
+        ],
+        "caption": "七年级上册 · 第4课 夏商西周王朝的更替"
+      },
+      "sourceRefs": [
+        "sA4-24"
+      ],
+      "layout": {
+        "wide": [
+          610,
+          78
+        ],
+        "compact": [
+          291,
+          48
+        ]
+      }
+    },
+    {
+      "id": "cn-pre-qin-enfeoff",
+      "title": "西周实行分封制",
+      "label": "西周分封",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 1046
+        },
+        "precision": "range",
+        "end": {
+          "era": "BCE",
+          "year": 771
+        },
+        "qualifier": "按西周时期展示，表示制度实行的历史阶段。"
+      },
+      "summary": "周王将土地和人民分封给诸侯。诸侯承担朝觐、纳贡和随王出征等义务。",
+      "curriculum": {
+        "lesson": "g7a-l4",
+        "points": [
+          "RJ-HIS-J-G7A-U02-K009"
+        ],
+        "caption": "七年级上册 · 第4课 夏商西周王朝的更替"
+      },
+      "sourceRefs": [
+        "sA4-25"
+      ],
+      "layout": {
+        "wide": [
+          617,
+          183
+        ],
+        "compact": [
+          291,
+          138
+        ]
+      }
+    },
+    {
+      "id": "cn-pre-qin-east-zhou",
+      "title": "周平王迁都洛邑",
+      "label": "平王东迁",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 770
+        },
+        "precision": "year"
+      },
+      "summary": "周平王迁都洛邑，东周由此开始。周王室与诸侯仍长期并存。",
+      "curriculum": {
+        "lesson": "g7a-l5",
+        "points": [
+          "RJ-HIS-J-G7A-U02-K013"
+        ],
+        "caption": "七年级上册 · 第5课 动荡变化中的春秋时期"
+      },
+      "sourceRefs": [
+        "sA5-28"
+      ],
+      "layout": {
+        "wide": [
+          385,
+          182
+        ],
+        "compact": [
+          180,
+          136
+        ]
+      }
+    },
+    {
+      "id": "cn-pre-qin-shang-yang",
+      "title": "秦国开始商鞅变法",
+      "label": "商鞅变法",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 356
+        },
+        "precision": "year",
+        "qualifier": "起始年，改革先后分阶段推行。"
+      },
+      "summary": "秦孝公任用商鞅。改革涉及军功奖励、户籍、耕战与县级行政等方面。",
+      "curriculum": {
+        "lesson": "g7a-l6",
+        "points": [
+          "RJ-HIS-J-G7A-U02-K027",
+          "RJ-HIS-J-G7A-U02-K028",
+          "RJ-HIS-J-G7A-U02-K029"
+        ],
+        "caption": "七年级上册 · 第6课 战国时期的社会变革"
+      },
+      "sourceRefs": [
+        "sA6-35"
+      ],
+      "layout": {
+        "wide": [
+          145,
+          197
+        ],
+        "compact": [
+          62,
+          145
+        ]
+      }
+    },
+    {
+      "id": "cn-pre-qin-dujiangyan",
+      "title": "李冰主持修筑都江堰",
+      "label": "修都江堰",
+      "kind": "episode",
+      "date": {
+        "start": {
+          "era": "BCE",
+          "year": 256
+        },
+        "precision": "year",
+        "qualifier": "沿用教材所列修筑纪年，工程建设和维护持续较久。"
+      },
+      "summary": "秦国蜀郡修建分水、排沙和灌溉设施，形成成都平原的重要水利工程。",
+      "curriculum": {
+        "lesson": "g7a-l6",
+        "points": [
+          "RJ-HIS-J-G7A-U02-K033"
+        ],
+        "caption": "七年级上册 · 第6课 战国时期的社会变革"
+      },
+      "sourceRefs": [
+        "sA6-37"
+      ],
+      "layout": {
+        "wide": [
+          263,
+          307
+        ],
+        "compact": [
+          114,
+          235
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cn-pre-qin-xia-to-shang",
+      "from": "cn-pre-qin-xia",
+      "to": "cn-pre-qin-shang",
+      "type": "sequence",
+      "summary": "教材以夏、商更替叙述早期王朝顺序，两处年代均为约数。",
+      "sourceRefs": [
+        "sA4-22",
+        "sA4-23"
+      ]
+    },
+    {
+      "id": "cn-pre-qin-shang-to-zhou",
+      "from": "cn-pre-qin-shang",
+      "to": "cn-pre-qin-zhou",
+      "type": "development",
+      "summary": "牧野之战结束了商王朝的统治，周武王随后建立周朝。",
+      "sourceRefs": [
+        "sA4-23",
+        "sA4-24"
+      ]
+    },
+    {
+      "id": "cn-pre-qin-zhou-to-enfeoff",
+      "from": "cn-pre-qin-zhou",
+      "to": "cn-pre-qin-enfeoff",
+      "type": "development",
+      "summary": "西周在建立后借助分封组织地方统治，诸侯与王室之间形成权利和义务关系。",
+      "sourceRefs": [
+        "sA4-24",
+        "sA4-25"
+      ]
+    },
+    {
+      "id": "cn-pre-qin-enfeoff-to-east-zhou",
+      "from": "cn-pre-qin-enfeoff",
+      "to": "cn-pre-qin-east-zhou",
+      "type": "institution",
+      "summary": "分封制在东周仍有延续。随着王室衰微和诸侯势力发展，维系西周政治秩序的分封关系逐步瓦解。",
+      "sourceRefs": [
+        "sA4-25",
+        "sA5-28",
+        "sA5-29"
+      ]
+    },
+    {
+      "id": "cn-pre-qin-east-zhou-to-shang-yang",
+      "from": "cn-pre-qin-east-zhou",
+      "to": "cn-pre-qin-shang-yang",
+      "type": "sequence",
+      "summary": "平王东迁、春秋诸侯争霸和战国变法是先后出现的历史阶段。两事之间相隔四个多世纪。",
+      "sourceRefs": [
+        "sA5-28",
+        "sA6-35"
+      ]
+    },
+    {
+      "id": "cn-pre-qin-shang-yang-to-dujiangyan",
+      "from": "cn-pre-qin-shang-yang",
+      "to": "cn-pre-qin-dujiangyan",
+      "type": "sequence",
+      "summary": "商鞅在秦孝公时主持变法。约一个世纪后，秦已在蜀地置郡，由郡守李冰主持水利工程。",
+      "sourceRefs": [
+        "sA6-35",
+        "sA6-37"
+      ]
+    }
+  ]
+}

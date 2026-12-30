@@ -161,6 +161,7 @@ const state = {
   mapId: "",
   mapMode: "auto",
   lifeId: "",
+  lifeSelections: new Map(),
   relicId: "",
   quizRound: "",
   personFilter: "全部",
@@ -182,17 +183,19 @@ const state = {
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => Array.from(document.querySelectorAll(selector));
+const renderedViews = new Set();
+let viewTransitionToken = 0;
 
 function applyImageFallbacks() {
   $$("img[data-fallback]").forEach((img) => {
     if (img.dataset.fallbackBound === "1") return;
     img.dataset.fallbackBound = "1";
-    img.addEventListener("error", () => {
-      if (img.dataset.demoted !== "1" && img.dataset.jpg) {
-        img.dataset.demoted = "1";
-        img.closest("picture")?.querySelector("source")?.remove();
-        img.src = img.dataset.jpg;
-        return;
+    const recoverImage = () => {
+      const source = img.closest("picture")?.querySelector("source");
+      if (source) {
+        const failedUrl = img.currentSrc && new URL(img.currentSrc, document.baseURI).href;
+        source.remove();
+        if (!failedUrl || failedUrl !== img.src) return;
       }
       const fallback = img.dataset.fallback;
       if (fallback && img.getAttribute("src") !== fallback) {
@@ -201,7 +204,7 @@ function applyImageFallbacks() {
         img.src = fallback;
         return;
       }
-      const lifeImage = img.closest(".life-image-block");
+      const lifeImage = img.closest(".life-image-full");
       if (lifeImage) {
         const note = document.createElement("p");
         note.className = "muted life-image-unavailable";
@@ -210,20 +213,25 @@ function applyImageFallbacks() {
         return;
       }
       img.hidden = true;
-    });
+    };
+    img.addEventListener("error", recoverImage);
+    if (img.complete && !img.naturalWidth) recoverImage();
   });
 }
 
-function cinematicPicture(asset, alt, options = {}) {
-  if (!asset) return "";
-  const className = options.className ? ` class="${options.className}"` : "";
-  const loading = options.eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
-  const decorative = options.decorative ? ' aria-hidden="true"' : "";
-  const altText = options.decorative ? "" : escapeMarkup(alt);
-  return `<picture class="cinematic-picture">
-    <source type="image/webp" srcset="${escapeMarkup(asset.webp)}">
-    <img${className} src="${escapeMarkup(asset.jpg)}" data-webp="${escapeMarkup(asset.webp)}" data-jpg="${escapeMarkup(asset.jpg)}" data-fallback="${escapeMarkup(asset.svg)}" alt="${altText}"${decorative} width="${asset.width}" height="${asset.height}" ${loading} decoding="async">
-  </picture>`;
+function cinematicPicture(asset, alt, { className, id, eager, decorative } = {}) {
+  const src = asset?.jpg || asset?.webp || asset?.svg;
+  if (!src) return "";
+  const attrs = [
+    className ? `class="${escapeMarkup(className)}"` : "",
+    id ? `id="${escapeMarkup(id)}"` : "",
+    decorative ? 'aria-hidden="true"' : "",
+    asset.width && asset.height ? `width="${asset.width}" height="${asset.height}"` : "",
+    eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'
+  ].filter(Boolean).join(" ");
+  const img = `<img src="${escapeMarkup(src)}" data-fallback="${escapeMarkup(asset.fallback || asset.svg || "")}" alt="${decorative ? "" : escapeMarkup(alt)}" ${attrs} decoding="async">`;
+  if (!asset.webp || asset.webp === src) return img;
+  return `<picture class="cinematic-picture"><source type="image/webp" srcset="${escapeMarkup(asset.webp)}">${img}</picture>`;
 }
 
 async function loadJson(url) {
@@ -262,7 +270,7 @@ async function loadAll() {
     $("#global-state").hidden = false;
     $("#loading-state").hidden = true;
     $("#error-state").hidden = false;
-    $("#error-message").textContent = `数据加载失败：${error.message}。若直接双击打开了 HTML，请在项目目录运行 start-preview.bat 后访问 http://127.0.0.1:8765/。`;
+    $("#error-message").textContent = `数据加载失败：${error.message}。请通过本机预览服务打开此页。`;
   }
 }
 
@@ -272,19 +280,7 @@ function initializeData() {
   state.lifeId = state.life?.scenes?.[0]?.id || "";
   state.relicId = state.collection?.relics?.[0]?.id || "";
   state.quizRound = state.quizBank?.rounds?.[0]?.id || "";
-  renderTimeline();
-  renderBanners();
-  renderMapPicker();
-  renderMap();
-  renderPeople();
-  renderLifePicker();
-  renderLife();
-  renderInventions();
-  renderRelicPicker();
-  renderRelic();
-  renderQuizPicker();
-  renderQuiz();
-  renderBadges();
+  renderView($(".view.active").id.slice(5));
   applyImageFallbacks();
   initParallax();
   renderHeroDust();
@@ -293,20 +289,49 @@ function initializeData() {
   updateTimelineLayoutHeight();
 }
 
-function goToView(view) {
+function renderView(view) {
+  if (!state.history || renderedViews.has(view)) return;
+  renderedViews.add(view);
+  switch (view) {
+    case "timeline": renderTimeline(); break;
+    case "map": renderMap(); break;
+    case "people": renderBanners(view); renderPeople(); break;
+    case "life": renderLife(); break;
+    case "invention": renderBanners(view); renderInventions(); renderRelic(); break;
+    case "quiz": renderBanners(view); renderQuiz(); renderBadges(); break;
+  }
+}
+
+function viewFromLocation() {
+  const name = location.hash.slice(1);
+  return $$(".nav-btn[data-view]").some((button) => button.dataset.view === name) ? name : "home";
+}
+
+function goToView(view, { updateUrl = true, animate = true } = {}) {
+  if (updateUrl) {
+    const hash = view === "home" ? "" : "#" + view;
+    if (location.hash !== hash) history.pushState(null, "", location.pathname + location.search + hash);
+  }
   const curtain = $("#view-curtain");
+  const token = ++viewTransitionToken;
   const apply = () => {
     $$(".view").forEach((section) => section.classList.toggle("active", section.id === `view-${view}`));
-    $$(".nav-btn").forEach((button) => button.classList.toggle("active", button.dataset.view === view));
-    window.scrollTo({ top: 0, behavior: reduceMotionQuery.matches ? "auto" : "smooth" });
+    $$(".nav-btn[data-view]").forEach((button) => {
+      const current = button.dataset.view === view;
+      button.classList.toggle("active", current);
+      if (current) button.setAttribute("aria-current", "page");
+      else button.removeAttribute("aria-current");
+    });
+    renderView(view);
+    window.scrollTo({ top: 0, behavior: "instant" });
     initReveal();
     updateTimelineLayoutHeight();
   };
-  if (!curtain || reduceMotionQuery.matches) {
+  if (!animate || !curtain || reduceMotionQuery.matches) {
+    curtain?.classList.remove("is-sweeping");
     apply();
     return;
   }
-  const token = ++viewTransitionToken;
   curtain.classList.remove("is-sweeping");
   void curtain.offsetWidth;
   curtain.classList.add("is-sweeping");
@@ -346,17 +371,9 @@ function sceneAssetFor(period) {
   const key = PERIOD_CINEMATIC[period?.id];
   const asset = key ? CINEMATIC_ASSETS[key] : null;
   return {
-    webp: asset?.webp || "",
-    jpg: asset?.jpg || "",
+    ...asset,
     svg: period?.scene || asset?.svg || "assets/scenes/home.svg"
   };
-}
-
-function thumbMarkup(asset, alt) {
-  if (asset.webp || asset.jpg) {
-    return `<img src="${escapeMarkup(asset.jpg || asset.webp)}" data-webp="${escapeMarkup(asset.webp)}" data-jpg="${escapeMarkup(asset.jpg || asset.webp)}" data-fallback="${escapeMarkup(asset.svg)}" alt="${escapeMarkup(alt)}" loading="lazy" decoding="async">`;
-  }
-  return `<img src="${escapeMarkup(asset.svg)}" data-fallback="${escapeMarkup(asset.svg)}" alt="${escapeMarkup(alt)}" loading="lazy" decoding="async">`;
 }
 
 function renderFilmstrip() {
@@ -372,7 +389,7 @@ function renderFilmstrip() {
     }
     const color = periodColor(period);
     html.push(`<button type="button" class="film-frame" data-period="${escapeMarkup(period.id)}" style="--frame-accent:${color}" aria-current="false" aria-label="${escapeMarkup(period.name)}，${escapeMarkup(period.dateLabel || "")}">
-      <span class="film-frame-thumb">${thumbMarkup(sceneAssetFor(period), "")}</span>
+      <span class="film-frame-thumb">${cinematicPicture(sceneAssetFor(period), "")}</span>
       <span class="film-frame-name">${escapeMarkup(period.shortName || period.name)}</span>
       <span class="film-frame-years">${escapeMarkup(shortYearLabel(period))}</span>
     </button>`);
@@ -389,7 +406,7 @@ function renderDirectory() {
   host.innerHTML = periods.map((period) => {
     const color = periodColor(period);
     return `<button type="button" class="directory-item" data-period="${escapeMarkup(period.id)}" style="--dir-color:${color}" aria-current="false">
-      <span class="directory-thumb">${thumbMarkup(sceneAssetFor(period), "")}</span>
+      <span class="directory-thumb">${cinematicPicture(sceneAssetFor(period), "")}</span>
       <span>
         <span class="directory-name">${escapeMarkup(period.name)}</span>
         <span class="directory-years">${escapeMarkup(period.dateLabel || shortYearLabel(period))}</span>
@@ -517,20 +534,14 @@ function portraitFor(personId) {
   return portraits[personId] || null;
 }
 
-function portraitMarkup(portrait, name, className = "", fallback = "") {
+function portraitMarkup(portrait, name, className = "", fallback = "", eager = false) {
   if (!portrait) return "";
-  const webp = portrait.webp || "";
-  const jpg = portrait.jpg || "";
-  const fallbackPath = fallback || portrait.fallback || "assets/people/scholar.svg";
-  const cls = className ? ` class="${className}"` : "";
-  if (webp || jpg) {
-    return `<picture class="cinematic-picture"><source type="image/webp" srcset="${escapeMarkup(webp)}"><img${cls} src="${escapeMarkup(jpg || webp)}" data-webp="${escapeMarkup(webp)}" data-jpg="${escapeMarkup(jpg || webp)}" data-fallback="${escapeMarkup(fallbackPath)}" alt="${escapeMarkup(name)}的形象" loading="lazy" decoding="async"></picture>`;
-  }
-  return `<img${cls} src="${escapeMarkup(fallbackPath)}" data-fallback="${escapeMarkup(fallbackPath)}" alt="${escapeMarkup(name)}的形象" loading="lazy" decoding="async">`;
+  const svg = fallback || portrait.fallback || "assets/people/scholar.svg";
+  return cinematicPicture({ ...portrait, svg }, `${name}的形象`, { className, eager });
 }
 
 function renderStage(options = {}) {
-  const host = $("#period-stage");
+  const host = $("#stage-content");
   if (!host) return;
   const periods = state.history?.periods || [];
   const period = periods[state.periodIndex];
@@ -541,9 +552,7 @@ function renderStage(options = {}) {
   const color = periodColor(period);
   const asset = sceneAssetFor(period);
   const groupName = periodGroupName(period.id);
-  const scene = asset.webp || asset.jpg
-    ? cinematicPicture({ webp: asset.webp, jpg: asset.jpg, svg: asset.svg, width: 1920, height: 1081 }, `${period.name}场景插画`, { className: "stage-scene" })
-    : `<img class="stage-scene" src="${escapeMarkup(asset.svg)}" data-fallback="${escapeMarkup(asset.svg)}" alt="${escapeMarkup(period.name)}场景插画" loading="lazy" decoding="async">`;
+  const scene = cinematicPicture(asset, `${period.name}场景插画`, { className: "stage-scene", eager: true });
   const facts = (period.facts || []).slice(0, 3).map((fact) => `
     <article class="stage-fact">
       <h5>${escapeMarkup(fact.title)}<span class="evidence-type">${escapeMarkup(fact.evidenceType || "学术讨论")}</span></h5>
@@ -566,7 +575,7 @@ function renderStage(options = {}) {
     .map((event) => `<li class="stage-event"><span class="stage-event-year">${escapeMarkup(event.year || "")}</span><span><span class="stage-event-title">${escapeMarkup(event.title || "")}</span><span class="stage-event-text">${escapeMarkup(event.text || "")}</span></span></li>`)
     .join("");
   host.innerHTML = `
-    <article class="stage-card" style="--stage-accent:${color}">
+    <article class="stage-card${options.transition ? " is-changing" : ""}" style="--stage-accent:${color}">
       <div class="stage-hero" data-kb-container>
         <div class="stage-hero-media">${scene}</div>
         <div class="stage-hero-veil"></div>
@@ -578,23 +587,22 @@ function renderStage(options = {}) {
         </div>
         <span class="seal" aria-hidden="true">${escapeMarkup((period.shortName || period.name).slice(0, 1))}</span>
       </div>
+      <div class="stage-columns">
+        <section class="stage-col"><h4>知识点</h4>${facts}</section>
+        <section class="stage-col"><h4>代表人物</h4>${people}</section>
+        <section class="stage-col"><h4>文明成就与典型建筑</h4>
+          <div class="stage-achievement"><b>${escapeMarkup(period.achievement?.title || "暂无")}</b><span>${escapeMarkup(period.achievement?.text || "")}</span></div>
+          ${buildings}
+        </section>
+      </div>
       <div class="stage-meta">
         <div>
-          <h3 class="stage-name">${escapeMarkup(period.name)}</h3>
           <p class="stage-years"><b><span data-roll-to="${period.startYear}">${escapeMarkup(formatYear(period.startYear))}</span> — <span data-roll-to="${period.endYear}">${escapeMarkup(formatYear(period.endYear))}</span></b> · ${escapeMarkup(period.dateLabel || "")}</p>
         </div>
         <div class="stage-tags">
           <span class="tag tag-accent">都城：${escapeMarkup(period.capital || "未定")}</span>
           <span class="tag">${escapeMarkup(groupName)}</span>
         </div>
-      </div>
-      <div class="stage-columns">
-        <section class="stage-col" data-reveal><h4>知识点</h4>${facts}</section>
-        <section class="stage-col" data-reveal><h4>代表人物</h4>${people}</section>
-        <section class="stage-col" data-reveal><h4>文明成就与典型建筑</h4>
-          <div class="stage-achievement"><b>${escapeMarkup(period.achievement?.title || "暂无")}</b><span>${escapeMarkup(period.achievement?.text || "")}</span></div>
-          ${buildings}
-        </section>
       </div>
       <section class="stage-events" data-reveal><h4>历史事件</h4><ol class="stage-event-list">${events}</ol></section>
       <p class="stage-evidence">史料说明：${escapeMarkup(period.evidenceNote || "")}</p>
@@ -642,7 +650,11 @@ function updateSelectionHighlight() {
   });
   updateRulerSpan();
   const count = $("#timeline-count");
-  if (count) count.textContent = `${state.periodIndex + 1} / ${periods.length}`;
+  const position = `${state.periodIndex + 1} / ${periods.length}`;
+  if (count) count.textContent = position;
+  $("#stage-position").textContent = `${periods[state.periodIndex]?.name || ""} · ${position}`;
+  $("#period-prev").disabled = state.periodIndex === 0;
+  $("#period-next").disabled = state.periodIndex >= periods.length - 1;
 }
 
 function centerFilmFrame(index, behavior = "smooth") {
@@ -660,6 +672,16 @@ function renderTimeline() {
   renderLanes();
   updateSelectionHighlight();
   renderStage();
+  if (state.periodIndex > 0) centerFilmFrame(state.periodIndex, "instant");
+}
+
+function moveToPeriod(index) {
+  if (!state.history || index < 0 || index >= state.history.periods.length) return;
+  stopTimeline();
+  const focusedControl = document.activeElement;
+  selectPeriod(index, { scrollStage: true });
+  if (focusedControl === $("#period-prev") && focusedControl.disabled) $("#period-next").focus({ preventScroll: true });
+  if (focusedControl === $("#period-next") && focusedControl.disabled) $("#period-prev").focus({ preventScroll: true });
 }
 
 function selectPeriod(index, options = {}) {
@@ -670,15 +692,19 @@ function selectPeriod(index, options = {}) {
   state.periodIndex = clamped;
   updateSelectionHighlight();
   if (changed || options.force) {
-    centerFilmFrame(clamped);
-    renderStage();
+    if (renderedViews.has("timeline") && $("#view-timeline").classList.contains("active")) {
+      centerFilmFrame(clamped);
+      $("#period-stage").scrollTop = 0;
+      renderStage({ transition: changed });
+    } else {
+      renderedViews.delete("timeline");
+    }
   }
   const current = periods[clamped];
-  if (current?.map?.title) {
+  if (current?.map?.title && (state.mapId !== current.id || state.mapMode !== "auto")) {
     state.mapId = current.id;
     state.mapMode = "auto";
-    renderMapPicker();
-    renderMap();
+    renderedViews.delete("map");
   }
   if (options.scrollStage) scrollStageIntoView();
 }
@@ -687,8 +713,13 @@ function scrollStageIntoView() {
   const stage = $("#period-stage");
   if (!stage) return;
   const rect = stage.getBoundingClientRect();
-  if (rect.top >= 0 && rect.top < window.innerHeight - 120) return;
-  stage.scrollIntoView({ behavior: reduceMotionQuery.matches ? "auto" : "smooth", block: "start" });
+  const headerHeight = $("#site-header").offsetHeight;
+  const fact = stage.querySelector(".stage-fact");
+  if (rect.top >= headerHeight && (!fact || fact.getBoundingClientRect().bottom <= Math.min(rect.bottom, window.innerHeight))) return;
+  window.scrollTo({
+    top: Math.max(0, window.scrollY + rect.top - headerHeight - 8),
+    behavior: reduceMotionQuery.matches ? "instant" : "smooth"
+  });
 }
 
 function renderMapPicker() {
@@ -830,7 +861,7 @@ function renderMapModeSwitch(period, mode) {
     ? (activeMode === "real"
       ? "当前显示真实疆域图：图示年代、标注语言、作者与许可见图注。切换到「地点关系示意」可查看相对点位。"
       : "当前显示地点关系示意（相对点位，不表示疆域边界）。该时期有开放许可的真实疆域图，点上方「真实疆域图」切换查看。")
-    : "该时期暂无开放许可的真实疆域图，本图为地点关系示意，不表示疆域边界。";
+    : "当前提供地点关系示意。图中点位用于辅助阅读，不表示疆域边界。";
 }
 
 function renderMapReference(realMap) {
@@ -856,14 +887,30 @@ function renderMapReference(realMap) {
 function openMapImageDialog(realMap, metadata) {
   const large = $("#map-image-large");
   large.style.display = "";
-  large.src = realMap.image;
   large.alt = realMap.alt || realMap.title;
   large.style.width = "100%";
   large.classList.remove("zoomed");
   $("#map-image-metadata").innerHTML = metadata || "";
   $("#map-image-zoom").textContent = "放大图片";
   $("#map-image-zoom").setAttribute("aria-pressed", "false");
+  const note = $("#map-image-unavailable");
+  note.hidden = true;
+  loadMapImage(large, realMap, () => {
+    large.style.display = "none";
+    note.hidden = false;
+  });
   $("#map-image-dialog").showModal();
+}
+
+function loadMapImage(image, realMap, onUnavailable) {
+  const candidates = [...new Set([realMap.webp, realMap.jpg, realMap.image].filter(Boolean))];
+  let index = 0;
+  image.onerror = () => {
+    index += 1;
+    if (index < candidates.length) image.src = candidates[index];
+    else onUnavailable();
+  };
+  image.src = candidates[0];
 }
 
 function mapBackdropMarkup() {
@@ -979,22 +1026,16 @@ function renderMap() {
     <p>这些资料用于了解本阶段的历史背景，不作为边界绘制或精确点位的依据。</p>
     <ul class="source-list">${sources || "<li>本阶段尚未提供背景资料链接。</li>"}</ul>`;
   if (mode === "real" && realMap) {
-    const candidates = [...new Set([realMap.webp, realMap.jpg, realMap.image].filter(Boolean))];
     const metadata = realMapMetadataMarkup(realMap);
     stage.innerHTML = `<div class="map-real">
-        <div class="map-real-media"><img id="map-real-image" src="${escapeMarkup(candidates[0] || realMap.image)}" alt="${escapeMarkup(realMap.alt || realMap.title)}" loading="lazy" decoding="async"></div>
+        <div class="map-real-media"><img id="map-real-image" alt="${escapeMarkup(realMap.alt || realMap.title)}" fetchpriority="high" decoding="async"></div>
         <div class="map-real-caption">${metadata}
           <p><button type="button" class="ghost-btn" data-map-zoom>放大查看</button></p>
         </div>
       </div>`;
     const primary = stage.querySelector("#map-real-image");
-    let candidateIndex = 0;
-    primary.addEventListener("error", () => {
-      candidateIndex += 1;
-      if (candidateIndex < candidates.length) {
-        primary.src = candidates[candidateIndex];
-        return;
-      }
+    loadMapImage(primary, realMap, () => {
+      if (!primary.isConnected) return;
       state.mapMode = "schematic";
       renderMap();
       const note = $("#map-mode-note");
@@ -1032,7 +1073,7 @@ function renderMap() {
   info.innerHTML = `<h4>${map.title || period.name}</h4>
     <p><strong>年份：</strong>${map.yearLabel || period.dateLabel || "待补"}</p>
     <p><strong>性质：</strong>${escapeMarkup(note)}</p>
-    ${realMap ? "" : "<p class=\"muted\">该时期暂无开放许可的真实疆域图，本图为地点关系示意，不表示疆域边界。</p>"}
+    ${realMap ? "" : "<p class=\"muted\">图中点位用于辅助阅读，不表示疆域边界。</p>"}
     <p class="muted">${hints.join(" ")}</p>${backgroundSources}`;
   const showCapital = (node) => {
     info.innerHTML = `<h4>地点：${escapeMarkup(node.dataset.capital)}</h4>
@@ -1069,22 +1110,22 @@ function renderBanner(selector, assetKey, eyebrow, title, lede) {
   if (image) image.dataset.parallax = "1";
 }
 
-function renderBanners() {
-  renderBanner(
+function renderBanners(view) {
+  if (view === "people") renderBanner(
     "#people-banner",
     "people-bg",
     "跨越五千年的人物群像",
     "历史人物",
     "从造字的仓颉到持节的苏武，从修都江堰的李冰到下西洋的郑和。点开人物卡片，看他们怎样把一个时代推到我们面前。"
   );
-  renderBanner(
+  if (view === "quiz") renderBanner(
     "#quiz-banner",
     "quiz-bg",
     "四关试炼 · 集齐徽章",
     "历史闯关",
     "朝代排序、人物匹配、文物识别与知识问答，四种题型逐关推进。全部答对即可点亮徽章，徽章保存在本机，下次打开还在。"
   );
-  renderBanner(
+  if (view === "invention") renderBanner(
     "#invention-banner",
     "relic-bg",
     "器物里的中国",
@@ -1133,8 +1174,6 @@ function initParallax() {
    电影感动效系统
    ------------------------------------------------------------------ */
 let filmParallaxFrame = 0;
-let stageRefreshTimer = 0;
-let viewTransitionToken = 0;
 
 function requestFilmParallax() {
   if (filmParallaxFrame) return;
@@ -1158,20 +1197,6 @@ function updateFilmParallax() {
     const offset = reduceMotionQuery.matches ? 0 : Math.max(-16, Math.min(16, delta * 26));
     image.style.setProperty("--px", `${offset.toFixed(1)}px`);
   });
-  if (!frames.length) return;
-  let nearest = 0;
-  let best = Infinity;
-  frames.forEach((frame, index) => {
-    const frameCenter = frame.offsetLeft + frame.offsetWidth / 2;
-    const distance = Math.abs(frameCenter - center);
-    if (distance < best) { best = distance; nearest = index; }
-  });
-  if (nearest !== state.periodIndex) {
-    state.periodIndex = nearest;
-    updateSelectionHighlight();
-    clearTimeout(stageRefreshTimer);
-    stageRefreshTimer = setTimeout(() => renderStage({ roll: false }), 240);
-  }
 }
 
 // 舞台大图：鼠标移动时轻微反向位移（配合 Ken Burns 动画）
@@ -1315,7 +1340,7 @@ function updateTimelineLayoutHeight() {
   const mainPadding = parseFloat(getComputedStyle(document.querySelector("#main")).paddingTop) || 0;
   const gap = parseFloat(getComputedStyle(layout).marginTop) || 0;
   const available = window.innerHeight - headerHeight - mainPadding - headHeight - shellHeight - gap - 18;
-  layout.style.setProperty("--timeline-layout-h", `${Math.max(300, Math.round(available))}px`);
+  layout.style.setProperty("--timeline-layout-h", `${Math.max(510, Math.round(available))}px`);
 }
 
 // 电影模式（录屏）：自动逐段推进 + 缓动转场 + 字幕式标题
@@ -1370,7 +1395,7 @@ function showPerson(id) {
   if (!person) return;
   const portrait = portraitFor(person.id);
   const image = portrait
-    ? portraitMarkup(portrait, person.name, "person-modal-portrait", person.portrait || "")
+    ? portraitMarkup(portrait, person.name, "person-modal-portrait", person.portrait || "", true)
     : person.portrait
       ? `<img class="person-modal-portrait" src="${escapeMarkup(person.portrait)}" data-fallback="${escapeMarkup(person.portrait)}" alt="${escapeMarkup(person.name)}剪影">`
       : "";
@@ -1392,32 +1417,44 @@ function renderLifePicker() {
   $("#life-picker").innerHTML = scenes.map((scene) => `<button class="chip ${scene.id === state.lifeId ? "active" : ""}" data-life="${scene.id}">${scene.title}</button>`).join("");
 }
 
-function lifeImageMarkup(spot, enlarged = false) {
+function lifeImageMarkup(spot) {
   const image = manifestFilePaths({ file: spot.image })[0];
   if (!image || image !== spot.image) {
-    return '<p class="muted life-image-unavailable">该条目暂无可公开使用的实物图像</p>';
+    return '<p class="life-image-unavailable">该条目暂无可公开使用的图像。</p>';
   }
-  const picture = `<img src="${escapeMarkup(image)}" data-fallback="" alt="${escapeMarkup(spot.imageAlt)}" loading="lazy" decoding="async">`;
-  const isAiArt = spot.imageKind === "AI 艺术示意图";
-  const creditMarkup = isAiArt
+  const optimized = /^(assets\/life\/details\/web\/[\w-]+)\.jpg$/i.exec(image);
+  const asset = optimized ? { webp: `${optimized[1]}.webp`, jpg: image } : { jpg: image };
+  const creditMarkup = spot.imageKind === "AI 艺术示意图"
     ? `<p class="life-image-credit">${escapeMarkup(spot.imageCredit)}</p>`
     : `<p class="life-image-credit">${sourceLink({ title: spot.imageCredit, url: spot.imageSource?.url })} · ${sourceLink({ title: spot.imageLicense?.label, url: spot.imageLicense?.url })}</p>`;
-  const media = enlarged
-    ? `<div class="life-image-full">${picture}</div>`
-    : `<button type="button" class="life-image-open" aria-label="放大：${escapeMarkup(spot.imageCaption)}">${picture}<span class="life-image-kind">${escapeMarkup(spot.imageKind)}</span></button>`;
-  return `<figure class="life-image-block">${media}
-    <figcaption class="life-image-caption" title="${escapeMarkup(spot.imageCaption)}">${escapeMarkup(spot.imageCaption)}</figcaption>
-    ${creditMarkup}
-    <p class="life-image-note">${escapeMarkup(spot.imageNote)}</p>
+  return `<figure class="life-image-block">
+    <div class="life-image-full">${cinematicPicture(asset, spot.imageAlt, { eager: true })}</div>
+    <figcaption>
+      <span class="life-image-caption">${escapeMarkup(spot.imageCaption)}</span>
+      ${creditMarkup}
+      <p class="life-image-note">${escapeMarkup(spot.imageNote)}</p>
+    </figcaption>
   </figure>`;
 }
 
-function openLifeImage(spot) {
-  const dialog = $("#life-image-dialog");
-  $("#life-image-title").textContent = `${spot.imageKind} · ${spot.imageCaption}`;
-  $("#life-image-detail").innerHTML = lifeImageMarkup(spot, true);
+function openLifeSpot(scene, spot) {
+  const dialog = $("#life-spot-dialog");
+  state.lifeSelections.set(scene.id, spot.id);
+  $$("#life-stage [data-spot]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.spot === spot.id));
+  });
+  $("#life-spot-title").textContent = `${spot.category} · ${spot.title}`;
+  const kind = $("#life-spot-kind");
+  kind.textContent = spot.imageKind || "";
+  kind.hidden = !spot.imageKind;
+  $("#life-spot-detail").innerHTML = `${lifeImageMarkup(spot)}
+    <div class="life-spot-text">
+      <p>${escapeMarkup(spot.text)}</p>
+      <p class="life-image-credit">条目来源：${sourceLink(spot.source)}</p>
+    </div>`;
   applyImageFallbacks();
   dialog.showModal();
+  dialog.scrollTop = 0;
 }
 
 function renderLife() {
@@ -1427,23 +1464,22 @@ function renderLife() {
   renderLifePicker();
   const stage = $("#life-stage");
   if (!scene) { stage.innerHTML = '<div style="padding:40px;text-align:center;color:#5c5145">生活场景尚未生成。</div>'; return; }
-  const svgScene = scene.image || "";
-  const cinematicKey = LIFE_CINEMATIC[scene.id];
-  const asset = cinematicKey ? CINEMATIC_ASSETS[cinematicKey] : null;
-  const positionNote = asset
+  const asset = CINEMATIC_ASSETS[LIFE_CINEMATIC[scene.id]];
+  const positionNote = asset || scene.imageFallback
     ? '<p class="muted">场景为电影感插画，热点为示意位置，仅用于说明衣食住行，并非画面中的精确坐标。</p>'
     : "";
-  const sceneMarkup = asset
-    ? cinematicPicture({ ...asset, svg: svgScene || asset.svg }, `${scene.title}场景示意图`, { className: "life-scene" })
-    : `<img class="life-scene" src="${escapeMarkup(svgScene)}" data-fallback="${escapeMarkup(svgScene)}" alt="${escapeMarkup(scene.title)}场景示意图" loading="lazy" decoding="async">`;
+  const sceneAsset = asset
+    ? { ...asset, svg: scene.image || asset.svg }
+    : scene.imageFallback
+      ? { webp: scene.image, jpg: scene.imageFallback, svg: CINEMATIC_ASSETS[scene.periodId]?.svg }
+      : { svg: scene.image };
+  const sceneMarkup = cinematicPicture(sceneAsset, `${scene.title}场景示意图`, { className: "life-scene", eager: true });
   stage.innerHTML = `${sceneMarkup}
-    ${scene.hotspots?.map((spot) => `<button class="hotspot" data-spot="${spot.id}" style="left:${spot.x}%;top:${spot.y}%" aria-label="${spot.category}：${spot.title}" title="${spot.category}·${spot.title}"><span class="hotspot-label">${spot.category}</span></button>`).join("") || ""}`;
+    ${scene.hotspots?.map((spot) => `<button type="button" class="hotspot" data-spot="${escapeMarkup(spot.id)}" style="left:${spot.x}%;top:${spot.y}%" aria-haspopup="dialog" aria-pressed="${state.lifeSelections.get(scene.id) === spot.id}" aria-label="${escapeMarkup(`${spot.category}：${spot.title}`)}" title="${escapeMarkup(`${spot.category} · ${spot.title}`)}"><span class="hotspot-label" aria-hidden="true">${escapeMarkup(spot.category)}</span></button>`).join("") || ""}`;
   applyImageFallbacks();
   $$("#life-stage [data-spot]").forEach((node) => node.addEventListener("click", () => {
     const spot = scene.hotspots.find((item) => item.id === node.dataset.spot);
-    $("#life-info").innerHTML = `${lifeImageMarkup(spot)}<h4>${escapeMarkup(spot.title)}</h4><span class="evidence-type">${escapeMarkup(spot.category)}</span><p style="margin-top:10px">${escapeMarkup(spot.text)}</p>${positionNote}<p class="muted">来源：${sourceLink(spot.source)}</p>`;
-    $("#life-info .life-image-open")?.addEventListener("click", () => openLifeImage(spot));
-    applyImageFallbacks();
+    if (spot) openLifeSpot(scene, spot);
   }));
   const sceneSources = (scene.sources || []).map((source) => source.url ? `<a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.title}</a>` : source.title).join("、");
   $("#life-info").innerHTML = `<h4>${scene.title}</h4><p>${scene.intro || ""}</p><p class="muted">点击场景中的 ${scene.hotspots?.length || 0} 个朱砂色热点，查看衣、食、住、行细节。</p>${positionNote}<p class="muted">场景来源：${sceneSources || "待补"}</p>`;
@@ -1481,6 +1517,20 @@ function renderRelicPicker() {
   $("#relic-picker").innerHTML = relics.map((item) => `<button class="chip ${item.id === state.relicId ? "active" : ""}" data-relic="${item.id}">${item.name}</button>`).join("");
 }
 
+function renderRelicImage(relic, detail = false) {
+  const object = $("#relic-object");
+  const photo = relic?.photo || "";
+  const svg = relic?.image || "";
+  const asset = detail
+    ? { jpg: relic.photoDetail, fallback: relic.photoJpg || photo }
+    : { webp: relic?.photoWebp || (/\.webp$/i.test(photo) ? photo : ""), jpg: relic?.photoJpg || photo, svg };
+  const illustrationAlt = relic ? `${relic.name}示意图` : "文物示意图";
+  const alt = detail ? (relic.photoDetailAlt || `${relic.name} 细节`) : (relic?.photoAlt || illustrationAlt);
+  object.classList.toggle("has-photo", Boolean(photo));
+  object.innerHTML = cinematicPicture(asset, alt, { id: "relic-img", eager: true });
+  applyImageFallbacks();
+}
+
 function renderRelic() {
   const relics = state.collection?.relics || [];
   const relic = relics.find((item) => item.id === state.relicId) || relics[0];
@@ -1497,15 +1547,7 @@ function renderRelic() {
   const object = $("#relic-object");
   const photo = relic?.photo || "";
   const hasPhoto = Boolean(photo);
-  if (hasPhoto) {
-    const webp = relic.photoWebp || (/\.webp$/i.test(photo) ? photo : "");
-    const jpg = relic.photoJpg || (/\.jpe?g$/i.test(photo) ? photo : "");
-    object.classList.add("has-photo");
-    object.innerHTML = `<picture class="cinematic-picture"><source type="image/webp" srcset="${escapeMarkup(webp)}"><img id="relic-img" src="${escapeMarkup(jpg || photo)}" data-webp="${escapeMarkup(webp)}" data-jpg="${escapeMarkup(jpg || photo)}" data-fallback="${escapeMarkup(relic.image || "")}" alt="${escapeMarkup(relic.photoAlt || relic.name)}" loading="lazy" decoding="async"></picture>`;
-  } else {
-    object.classList.remove("has-photo");
-    object.innerHTML = `<img id="relic-img" src="${escapeMarkup(relic?.image || "")}" data-fallback="${escapeMarkup(relic?.image || "")}" alt="${escapeMarkup(relic ? `${relic.name}示意图` : "文物示意图")}" loading="lazy" decoding="async">`;
-  }
+  renderRelicImage(relic);
   delete object.dataset.fallback;
   object.style.transform = "";
   object.classList.remove("spin");
@@ -1841,9 +1883,11 @@ function stopTour() {
 }
 
 function bindEvents() {
-  $("#life-image-close").addEventListener("click", () => $("#life-image-dialog").close());
-  $("#life-image-dialog").addEventListener("click", (event) => {
-    if (event.target === $("#life-image-dialog")) $("#life-image-dialog").close();
+  const lifeDialog = $("#life-spot-dialog");
+  $("#life-spot-close").addEventListener("click", () => lifeDialog.close());
+  lifeDialog.addEventListener("close", () => {
+    $("#life-stage [aria-pressed='true']")?.focus({ preventScroll: true });
+    $("#life-spot-detail").replaceChildren();
   });
   $("#map-image-close").addEventListener("click", () => $("#map-image-dialog").close());
   $("#map-image-zoom").addEventListener("click", () => {
@@ -1866,7 +1910,7 @@ function bindEvents() {
     $("#map-image-zoom").setAttribute("aria-pressed", String(next > 100));
   }, { passive: false });
   $("#map-image-scroll").addEventListener("dblclick", resetMapImageZoom);
-  $$(".nav-btn").forEach((button) => button.addEventListener("click", () => goToView(button.dataset.view)));
+  $$(".nav-btn[data-view]").forEach((button) => button.addEventListener("click", () => goToView(button.dataset.view)));
   document.addEventListener("click", (event) => {
     const portal = event.target.closest("[data-goto]");
     if (portal) goToView(portal.dataset.goto);
@@ -1889,14 +1933,16 @@ function bindEvents() {
       const index = state.history.periods.findIndex((period) => period.id === lane.dataset.period);
       if (index >= 0) {
         const fromLanes = Boolean(lane.closest("#timeline-lanes-panel"));
-        const isNarrow = window.matchMedia("(max-width: 768px)").matches;
         if (fromLanes) toggleLanes(false);
-        selectPeriod(index, { scrollStage: fromLanes || isNarrow });
+        if (lane.closest(".directory-wrap") && window.matchMedia("(max-width: 1023px)").matches) toggleDirectory(false);
+        moveToPeriod(index);
       }
     }
   });
   $("#home-link").addEventListener("click", () => goToView("home"));
   $("#timeline-play").addEventListener("click", () => state.playing ? stopTimeline() : startTimeline());
+  $("#period-prev").addEventListener("click", () => moveToPeriod(state.periodIndex - 1));
+  $("#period-next").addEventListener("click", () => moveToPeriod(state.periodIndex + 1));
   $("#timeline-zoom-in").addEventListener("click", () => {
     state.timelineScale = Math.min(2.2, state.timelineScale + .2);
     renderFilmstrip();
@@ -1957,13 +2003,9 @@ function bindEvents() {
     const relic = state.collection?.relics.find((item) => item.id === state.relicId);
     if (!relic || $("#relic-details").disabled) return;
     if (relic.photo) {
-      const image = $("#relic-img");
-      if (!image) return;
+      if (!relic.photoDetail) return;
       state.relicDetailIndex = state.relicDetailIndex === 0 ? 1 : 0;
-      const source = state.relicDetailIndex === 0 ? (relic.photoJpg || relic.photo) : relic.photoDetail;
-      if (!source) { state.relicDetailIndex = 0; return; }
-      image.src = source;
-      image.alt = state.relicDetailIndex === 0 ? (relic.photoAlt || relic.name) : (relic.photoDetailAlt || `${relic.name} 细节`);
+      renderRelicImage(relic, state.relicDetailIndex === 1);
       $("#relic-details").textContent = state.relicDetailIndex === 0 ? "查看细节照片" : "查看整体照片";
       return;
     }
@@ -1975,8 +2017,8 @@ function bindEvents() {
     if (event.key === "Escape") { $("#person-modal").hidden = true; return; }
     if (event.target?.matches?.("input, textarea, select")) return;
     if (!$("#view-timeline")?.classList.contains("active")) return;
-    if (event.key === "ArrowRight") { event.preventDefault(); selectPeriod(state.periodIndex + 1); }
-    if (event.key === "ArrowLeft") { event.preventDefault(); selectPeriod(state.periodIndex - 1); }
+    if (event.key === "ArrowRight") { event.preventDefault(); moveToPeriod(state.periodIndex + 1); }
+    if (event.key === "ArrowLeft") { event.preventDefault(); moveToPeriod(state.periodIndex - 1); }
   });
 }
 
@@ -2009,7 +2051,11 @@ function toggleDirectory(open) {
 
 async function init() {
   bindEvents();
+  applyImageFallbacks();
   await loadAll();
+  const restoreView = () => goToView(viewFromLocation(), { updateUrl: false, animate: false });
+  if (location.hash) restoreView();
+  window.addEventListener("hashchange", restoreView);
 }
 
 init();

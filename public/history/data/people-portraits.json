@@ -9,7 +9,6 @@
       "role": "文化主题",
       "webp": "assets/people/portraits/pre-jiahu-player.webp",
       "jpg": "assets/people/portraits/pre-jiahu-player.jpg",
-      "source": "assets/people/portraits/source/pre-jiahu-player.png",
       "alt": "贾湖骨笛吹奏者的电影感艺术形象：新石器猎人，手持骨笛，篝火边",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -21,7 +20,6 @@
       "role": "文化主题",
       "webp": "assets/people/portraits/pre-liangzhu-jade.webp",
       "jpg": "assets/people/portraits/pre-liangzhu-jade.jpg",
-      "source": "assets/people/portraits/source/pre-liangzhu-jade.png",
       "alt": "良渚玉匠的电影感艺术形象：泥灶工坊中打磨玉琮",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -33,7 +31,6 @@
       "role": "文化主题",
       "webp": "assets/people/portraits/pre-yangshao-painter.webp",
       "jpg": "assets/people/portraits/pre-yangshao-painter.jpg",
-      "source": "assets/people/portraits/source/pre-yangshao-painter.png",
       "alt": "仰韶彩陶画手的电影感艺术形象：在陶釜上绘黑彩纹样",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -45,7 +42,6 @@
       "role": "神话传说人物",
       "webp": "assets/people/portraits/pre-huangdi.webp",
       "jpg": "assets/people/portraits/pre-huangdi.jpg",
-      "source": "assets/people/portraits/source/pre-huangdi.png",
       "alt": "黄帝的电影感艺术形象：传说人物，云海山岳间的上古王者",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -57,7 +53,6 @@
       "role": "传说人物 / 治水英雄",
       "webp": "assets/people/portraits/ssz-yu.webp",
       "jpg": "assets/people/portraits/ssz-yu.jpg",
-      "source": "assets/people/portraits/source/ssz-yu.png",
       "alt": "大禹的电影感艺术形象：传说时代的治水英雄，麻衣执耒",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -69,7 +64,6 @@
       "role": "商朝君主（传说与文献记载）",
       "webp": "assets/people/portraits/ssz-tang.webp",
       "jpg": "assets/people/portraits/ssz-tang.jpg",
-      "source": "assets/people/portraits/source/ssz-tang.png",
       "alt": "商汤的电影感艺术形象：商朝君主，殷商宗庙的青铜礼器",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -81,7 +75,6 @@
       "role": "商朝君主",
       "webp": "assets/people/portraits/ssz-wuding.webp",
       "jpg": "assets/people/portraits/ssz-wuding.jpg",
-      "source": "assets/people/portraits/source/ssz-wuding.png",
       "alt": "武丁的电影感艺术形象：商朝君主，象牙与青铜的商王室",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -93,7 +86,6 @@
       "role": "商朝王后、将领与祭司",
       "webp": "assets/people/portraits/ssz-fuhao.webp",
       "jpg": "assets/people/portraits/ssz-fuhao.jpg",
-      "source": "assets/people/portraits/source/ssz-fuhao.png",
       "alt": "妇好的电影感艺术形象：商朝王后与将领，饕餮纹铜甲与戈",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -105,7 +97,6 @@
       "role": "西周政治家",
       "webp": "assets/people/portraits/ssz-zhou-gong.webp",
       "jpg": "assets/people/portraits/ssz-zhou-gong.jpg",
-      "source": "assets/people/portraits/source/ssz-zhou-gong.png",
       "alt": "周公旦的电影感艺术形象：西周政治家，青铜礼器与简册",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -117,7 +108,6 @@
       "role": "思想家、教育家",
       "webp": "assets/people/portraits/sa-confucius.webp",
       "jpg": "assets/people/portraits/sa-confucius.jpg",
-      "source": "assets/people/portraits/source/sa-confucius.png",
       "alt": "孔子的电影感艺术形象：春秋思想家，缁衣广袖，竹简在手",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -129,7 +119,6 @@
       "role": "思想家（道家）",
       "webp": "assets/people/portraits/sa-lao-tzu.webp",
       "jpg": "assets/people/portraits/sa-lao-tzu.jpg",
-      "source": "assets/people/portraits/source/sa-lao-tzu.png",
       "alt": "老子的电影感艺术形象：道家哲人，散发麻衣，白须苍苍",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -141,7 +130,6 @@
       "role": "军事家",
       "webp": "assets/people/portraits/sa-sun-tzu.webp",
       "jpg": "assets/people/portraits/sa-sun-tzu.jpg",
-      "source": "assets/people/portraits/source/sa-sun-tzu.png",
       "alt": "孙武的电影感艺术形象：春秋军事家，甲胄佩剑与军旗",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -153,7 +141,6 @@
       "role": "政治家、法家",
       "webp": "assets/people/portraits/sa-shang-yang.webp",
       "jpg": "assets/people/portraits/sa-shang-yang.jpg",
-      "source": "assets/people/portraits/source/sa-shang-yang.png",
       "alt": "商鞅的电影感艺术形象：战国变法政治家，法简与深色朝服",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -165,7 +152,6 @@
       "role": "水利工程师",
       "webp": "assets/people/portraits/sa-li-bing.webp",
       "jpg": "assets/people/portraits/sa-li-bing.jpg",
-      "source": "assets/people/portraits/source/sa-li-bing.png",
       "alt": "李冰的电影感艺术形象：都江堰水利主持者，竹石渠道与江山",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -177,7 +163,6 @@
       "role": "秦朝开国皇帝",
       "webp": "assets/people/portraits/qin-shi-huangdi.webp",
       "jpg": "assets/people/portraits/qin-shi-huangdi.jpg",
-      "source": "assets/people/portraits/source/qin-shi-huangdi.png",
       "alt": "秦始皇嬴政的电影感艺术形象：冕旒朝服，侧逆光",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -189,7 +174,6 @@
       "role": "秦朝丞相",
       "webp": "assets/people/portraits/qin-li-si.webp",
       "jpg": "assets/people/portraits/qin-li-si.jpg",
-      "source": "assets/people/portraits/source/qin-li-si.png",
       "alt": "李斯的电影感艺术形象：秦朝丞相，进贤冠与竹简",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -201,7 +185,6 @@
       "role": "秦朝名将",
       "webp": "assets/people/portraits/qin-meng-tian.webp",
       "jpg": "assets/people/portraits/qin-meng-tian.jpg",
-      "source": "assets/people/portraits/source/qin-meng-tian.png",
       "alt": "蒙恬的电影感艺术形象：秦朝名将，铠甲长戈与大漠边关",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -213,7 +196,6 @@
       "role": "秦朝少年宰相",
       "webp": "assets/people/portraits/qin-gan-luo.webp",
       "jpg": "assets/people/portraits/qin-gan-luo.jpg",
-      "source": "assets/people/portraits/source/qin-gan-luo.png",
       "alt": "甘罗的电影感艺术形象：秦朝少年宰相，朱服冠帽",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -225,7 +207,6 @@
       "role": "起义领袖",
       "webp": "assets/people/portraits/qin-chen-sheng.webp",
       "jpg": "assets/people/portraits/qin-chen-sheng.jpg",
-      "source": "assets/people/portraits/source/qin-chen-sheng.png",
       "alt": "陈胜的电影感艺术形象：秦末起义领袖，粗麻衣与木杖",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -237,7 +218,6 @@
       "role": "西汉开国皇帝",
       "webp": "assets/people/portraits/han-liu-bang.webp",
       "jpg": "assets/people/portraits/han-liu-bang.jpg",
-      "source": "assets/people/portraits/source/han-liu-bang.png",
       "alt": "汉高祖刘邦的电影感艺术形象：西汉开国皇帝，朴拙的帝王冠服",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -249,7 +229,6 @@
       "role": "西汉第七位皇帝",
       "webp": "assets/people/portraits/han-liu-che.webp",
       "jpg": "assets/people/portraits/han-liu-che.jpg",
-      "source": "assets/people/portraits/source/han-liu-che.png",
       "alt": "汉武帝刘彻的电影感艺术形象：西汉天子，冕服宫殿",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -261,7 +240,6 @@
       "role": "外交家、凿空西域者",
       "webp": "assets/people/portraits/han-zhang-qian.webp",
       "jpg": "assets/people/portraits/han-zhang-qian.jpg",
-      "source": "assets/people/portraits/source/han-zhang-qian.png",
       "alt": "张骞的电影感艺术形象：凿空西域的使者，毡帽与节杖",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -273,7 +251,6 @@
       "role": "史学家、文学家",
       "webp": "assets/people/portraits/han-si-ma-qian.webp",
       "jpg": "assets/people/portraits/han-si-ma-qian.jpg",
-      "source": "assets/people/portraits/source/han-si-ma-qian.png",
       "alt": "司马迁的电影感艺术形象：汉代史家，竹简灯火与风霜面容",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -285,7 +262,6 @@
       "role": "宫廷官员、造纸术改进者",
       "webp": "assets/people/portraits/han-cai-lun.webp",
       "jpg": "assets/people/portraits/han-cai-lun.jpg",
-      "source": "assets/people/portraits/source/han-cai-lun.png",
       "alt": "蔡伦的电影感艺术形象：汉代宦官造纸者，手持新纸与竹简",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -297,7 +273,6 @@
       "role": "天文学家、发明家",
       "webp": "assets/people/portraits/han-zhang-heng.webp",
       "jpg": "assets/people/portraits/han-zhang-heng.jpg",
-      "source": "assets/people/portraits/source/han-zhang-heng.png",
       "alt": "张衡的电影感艺术形象：汉代天文学家，浑天仪与星夜",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -309,7 +284,6 @@
       "role": "魏国奠基者",
       "webp": "assets/people/portraits/tkg-cao-cao.webp",
       "jpg": "assets/people/portraits/tkg-cao-cao.jpg",
-      "source": "assets/people/portraits/source/tkg-cao-cao.png",
       "alt": "曹操的电影感艺术形象：三国权臣，袍甲佩剑与军帐",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -321,7 +295,6 @@
       "role": "蜀汉丞相",
       "webp": "assets/people/portraits/tkg-zhuge-liang.webp",
       "jpg": "assets/people/portraits/tkg-zhuge-liang.jpg",
-      "source": "assets/people/portraits/source/tkg-zhuge-liang.png",
       "alt": "诸葛亮的电影感艺术形象：蜀汉丞相，羽扇纶巾",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -333,7 +306,6 @@
       "role": "吴国开国皇帝",
       "webp": "assets/people/portraits/tkg-sun-quan.webp",
       "jpg": "assets/people/portraits/tkg-sun-quan.jpg",
-      "source": "assets/people/portraits/source/tkg-sun-quan.png",
       "alt": "孙权的电影感艺术形象：吴国开国皇帝，江表宫阙与剑",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -345,7 +317,6 @@
       "role": "书法家",
       "webp": "assets/people/portraits/tkg-wang-xi-zhi.webp",
       "jpg": "assets/people/portraits/tkg-wang-xi-zhi.jpg",
-      "source": "assets/people/portraits/source/tkg-wang-xi-zhi.png",
       "alt": "王羲之的电影感艺术形象：魏晋书法家，笔砚与墨迹",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -357,7 +328,6 @@
       "role": "数学家、天文学家",
       "webp": "assets/people/portraits/tkg-zu-cong-zhi.webp",
       "jpg": "assets/people/portraits/tkg-zu-cong-zhi.jpg",
-      "source": "assets/people/portraits/source/tkg-zu-cong-zhi.png",
       "alt": "祖冲之的电影感艺术形象：南北朝数学家，浑仪与算简",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -369,7 +339,6 @@
       "role": "北魏皇帝",
       "webp": "assets/people/portraits/tkg-xiao-wen-di.webp",
       "jpg": "assets/people/portraits/tkg-xiao-wen-di.jpg",
-      "source": "assets/people/portraits/source/tkg-xiao-wen-di.png",
       "alt": "北魏孝文帝拓跋宏的电影感艺术形象：北魏皇帝，鲜卑胡服冠冕",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -381,7 +350,6 @@
       "role": "隋朝开国皇帝",
       "webp": "assets/people/portraits/st-sui-wendi.webp",
       "jpg": "assets/people/portraits/st-sui-wendi.jpg",
-      "source": "assets/people/portraits/source/st-sui-wendi.png",
       "alt": "隋文帝杨坚的电影感艺术形象：隋朝开国皇帝，端严冠服",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -393,7 +361,6 @@
       "role": "唐朝第二位皇帝",
       "webp": "assets/people/portraits/st-tang-taizong.webp",
       "jpg": "assets/people/portraits/st-tang-taizong.jpg",
-      "source": "assets/people/portraits/source/st-tang-taizong.png",
       "alt": "唐太宗李世民的电影感艺术形象：圆领幞头，赭黄龙袍",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -405,7 +372,6 @@
       "role": "中国历史上唯一的女皇帝",
       "webp": "assets/people/portraits/st-wu-zetian.webp",
       "jpg": "assets/people/portraits/st-wu-zetian.jpg",
-      "source": "assets/people/portraits/source/st-wu-zetian.png",
       "alt": "武则天的电影感艺术形象：唐代女帝，凤冠华服与威仪",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -417,7 +383,6 @@
       "role": "高僧、翻译家",
       "webp": "assets/people/portraits/st-xuan-zang.webp",
       "jpg": "assets/people/portraits/st-xuan-zang.jpg",
-      "source": "assets/people/portraits/source/st-xuan-zang.png",
       "alt": "玄奘的电影感艺术形象：唐代高僧，袈裟锡杖与经卷",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -429,7 +394,6 @@
       "role": "诗人",
       "webp": "assets/people/portraits/st-li-bai.webp",
       "jpg": "assets/people/portraits/st-li-bai.jpg",
-      "source": "assets/people/portraits/source/st-li-bai.png",
       "alt": "李白的电影感艺术形象：唐代诗人，白衣长须与酒葫芦",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -441,7 +405,6 @@
       "role": "诗人",
       "webp": "assets/people/portraits/st-du-fu.webp",
       "jpg": "assets/people/portraits/st-du-fu.jpg",
-      "source": "assets/people/portraits/source/st-du-fu.png",
       "alt": "杜甫的电影感艺术形象：唐代诗圣，清瘦面容与秋风",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -453,7 +416,6 @@
       "role": "高僧、建筑与医学传播者",
       "webp": "assets/people/portraits/st-jian-zhen.webp",
       "jpg": "assets/people/portraits/st-jian-zhen.jpg",
-      "source": "assets/people/portraits/source/st-jian-zhen.png",
       "alt": "鉴真的电影感艺术形象：唐代高僧，闭目诵经与佛寺木构",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -465,7 +427,6 @@
       "role": "辽朝开国皇帝（契丹可汗）",
       "webp": "assets/people/portraits/fd-yelü-abuoji.webp",
       "jpg": "assets/people/portraits/fd-yelü-abuoji.jpg",
-      "source": "assets/people/portraits/source/fd-yelü-abuoji.png",
       "alt": "耶律阿保机的电影感艺术形象：契丹可汗，裘袍与草原",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -477,7 +438,6 @@
       "role": "后周第二代皇帝",
       "webp": "assets/people/portraits/fd-chai-rong.webp",
       "jpg": "assets/people/portraits/fd-chai-rong.jpg",
-      "source": "assets/people/portraits/source/fd-chai-rong.png",
       "alt": "后周世宗柴荣的电影感艺术形象：五代英主，甲胄与军阵",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -489,7 +449,6 @@
       "role": "南唐后主、词人",
       "webp": "assets/people/portraits/fd-li-yu.webp",
       "jpg": "assets/people/portraits/fd-li-yu.jpg",
-      "source": "assets/people/portraits/source/fd-li-yu.png",
       "alt": "李煜的电影感艺术形象：南唐后主，衮衣闲愁与花园",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -501,7 +460,6 @@
       "role": "五代大臣、刻书主持人",
       "webp": "assets/people/portraits/fd-feng-dao.webp",
       "jpg": "assets/people/portraits/fd-feng-dao.jpg",
-      "source": "assets/people/portraits/source/fd-feng-dao.png",
       "alt": "冯道的电影感艺术形象：五代大臣，长髯与刻书版片",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -513,7 +471,6 @@
       "role": "北宋开国皇帝",
       "webp": "assets/people/portraits/slxj-zhao-kuangyin.webp",
       "jpg": "assets/people/portraits/slxj-zhao-kuangyin.jpg",
-      "source": "assets/people/portraits/source/slxj-zhao-kuangyin.png",
       "alt": "宋太祖赵匡胤的电影感艺术形象：北宋开国皇帝，幞头龙袍",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -525,7 +482,6 @@
       "role": "北宋政治家",
       "webp": "assets/people/portraits/slxj-wang-anshi.webp",
       "jpg": "assets/people/portraits/slxj-wang-anshi.jpg",
-      "source": "assets/people/portraits/source/slxj-wang-anshi.png",
       "alt": "王安石的电影感艺术形象：北宋变法宰相，清瘦官服与诏令",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -537,7 +493,6 @@
       "role": "北宋科学家、学者",
       "webp": "assets/people/portraits/slxj-shen-kuo.webp",
       "jpg": "assets/people/portraits/slxj-shen-kuo.jpg",
-      "source": "assets/people/portraits/source/slxj-shen-kuo.png",
       "alt": "沈括的电影感艺术形象：北宋学者，观察仪器与竹简",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -549,7 +504,6 @@
       "role": "文学家、书画家",
       "webp": "assets/people/portraits/slxj-su-shi.webp",
       "jpg": "assets/people/portraits/slxj-su-shi.jpg",
-      "source": "assets/people/portraits/source/slxj-su-shi.png",
       "alt": "苏轼的电影感艺术形象：宋代文豪，东坡巾与江风",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -561,7 +515,6 @@
       "role": "宋代词人",
       "webp": "assets/people/portraits/slxj-li-qingzhao.webp",
       "jpg": "assets/people/portraits/slxj-li-qingzhao.jpg",
-      "source": "assets/people/portraits/source/slxj-li-qingzhao.png",
       "alt": "李清照的电影感艺术形象：宋代女词人，褙子长裙与黄花",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -573,7 +526,6 @@
       "role": "南宋抗金将领",
       "webp": "assets/people/portraits/slxj-yue-fei.webp",
       "jpg": "assets/people/portraits/slxj-yue-fei.jpg",
-      "source": "assets/people/portraits/source/slxj-yue-fei.png",
       "alt": "岳飞的电影感艺术形象：南宋抗金名将，银甲与战旗",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -585,7 +537,6 @@
       "role": "元朝开国皇帝",
       "webp": "assets/people/portraits/yuan-kublai-khan.webp",
       "jpg": "assets/people/portraits/yuan-kublai-khan.jpg",
-      "source": "assets/people/portraits/source/yuan-kublai-khan.png",
       "alt": "忽必烈的电影感艺术形象：元朝开国皇帝，蒙古袍与草原",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -597,7 +548,6 @@
       "role": "天文学家、水利工程师",
       "webp": "assets/people/portraits/yuan-guo-shou-jing.webp",
       "jpg": "assets/people/portraits/yuan-guo-shou-jing.jpg",
-      "source": "assets/people/portraits/source/yuan-guo-shou-jing.png",
       "alt": "郭守敬的电影感艺术形象：元代天文学家，浑仪与水车",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -609,7 +559,6 @@
       "role": "元曲作家",
       "webp": "assets/people/portraits/yuan-guan-han-qing.webp",
       "jpg": "assets/people/portraits/yuan-guan-han-qing.jpg",
-      "source": "assets/people/portraits/source/yuan-guan-han-qing.png",
       "alt": "关汉卿的电影感艺术形象：元曲作家，杂剧脚本与勾栏",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -621,7 +570,6 @@
       "role": "棉纺织技术推广者",
       "webp": "assets/people/portraits/yuan-huang-daopo.webp",
       "jpg": "assets/people/portraits/yuan-huang-daopo.jpg",
-      "source": "assets/people/portraits/source/yuan-huang-daopo.png",
       "alt": "黄道婆的电影感艺术形象：元代棉纺革新者，棉絮与织机",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -633,7 +581,6 @@
       "role": "明朝开国皇帝",
       "webp": "assets/people/portraits/ming-zhu-yuanzhang.webp",
       "jpg": "assets/people/portraits/ming-zhu-yuanzhang.jpg",
-      "source": "assets/people/portraits/source/ming-zhu-yuanzhang.png",
       "alt": "明太祖朱元璋的电影感艺术形象：明朝开国皇帝，龙袍乌纱",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -645,7 +592,6 @@
       "role": "航海家",
       "webp": "assets/people/portraits/ming-zheng-he.webp",
       "jpg": "assets/people/portraits/ming-zheng-he.jpg",
-      "source": "assets/people/portraits/source/ming-zheng-he.png",
       "alt": "郑和的电影感艺术形象：明代航海家，官服与宝船",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -657,7 +603,6 @@
       "role": "医药学家",
       "webp": "assets/people/portraits/ming-li-shizhen.webp",
       "jpg": "assets/people/portraits/ming-li-shizhen.jpg",
-      "source": "assets/people/portraits/source/ming-li-shizhen.png",
       "alt": "李时珍的电影感艺术形象：明代医药学家，采药背篓与本草",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -669,7 +614,6 @@
       "role": "抗倭名将",
       "webp": "assets/people/portraits/ming-qi-jiguang.webp",
       "jpg": "assets/people/portraits/ming-qi-jiguang.jpg",
-      "source": "assets/people/portraits/source/ming-qi-jiguang.png",
       "alt": "戚继光的电影感艺术形象：明代抗倭名将，蓑甲与海防",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -681,7 +625,6 @@
       "role": "地理学家、旅行家",
       "webp": "assets/people/portraits/ming-xu-xiake.webp",
       "jpg": "assets/people/portraits/ming-xu-xiake.jpg",
-      "source": "assets/people/portraits/source/ming-xu-xiake.png",
       "alt": "徐霞客的电影感艺术形象：明代地理学家，行囊竹杖与山川",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -693,7 +636,6 @@
       "role": "清朝第四位皇帝",
       "webp": "assets/people/portraits/qing-kangxi.webp",
       "jpg": "assets/people/portraits/qing-kangxi.jpg",
-      "source": "assets/people/portraits/source/qing-kangxi.png",
       "alt": "康熙帝的电影感艺术形象：清朝皇帝，朝冠与龙袍",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -705,7 +647,6 @@
       "role": "民族英雄、禁烟大臣",
       "webp": "assets/people/portraits/qing-lin-zexu.webp",
       "jpg": "assets/people/portraits/qing-lin-zexu.jpg",
-      "source": "assets/people/portraits/source/qing-lin-zexu.png",
       "alt": "林则徐的电影感艺术形象：清代禁烟大臣，官袍与海防",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -717,7 +658,6 @@
       "role": "太平天国领袖",
       "webp": "assets/people/portraits/qing-hong-xiuquan.webp",
       "jpg": "assets/people/portraits/qing-hong-xiuquan.jpg",
-      "source": "assets/people/portraits/source/qing-hong-xiuquan.png",
       "alt": "洪秀全的电影感艺术形象：太平天国领袖，长袍胡须",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -729,7 +669,6 @@
       "role": "革命家、中华民国缔造者",
       "webp": "assets/people/portraits/qing-sun-zhongshan.webp",
       "jpg": "assets/people/portraits/qing-sun-zhongshan.jpg",
-      "source": "assets/people/portraits/source/qing-sun-zhongshan.png",
       "alt": "孙中山的电影感艺术形象：清末民初革命家，长衫马褂",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -741,7 +680,6 @@
       "role": "革命家、中华民国缔造者",
       "webp": "assets/people/portraits/modern-sun-zhongshan.webp",
       "jpg": "assets/people/portraits/modern-sun-zhongshan.jpg",
-      "source": "assets/people/portraits/source/modern-sun-zhongshan.png",
       "alt": "孙中山的电影感艺术形象：中山装与勋章，近代中国",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -753,7 +691,6 @@
       "role": "作家、思想家",
       "webp": "assets/people/portraits/modern-lu-xun.webp",
       "jpg": "assets/people/portraits/modern-lu-xun.jpg",
-      "source": "assets/people/portraits/source/modern-lu-xun.png",
       "alt": "鲁迅的电影感艺术形象：近代作家，长衫烟斗与书稿",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -765,7 +702,6 @@
       "role": "科学家、“两弹一星”元勋",
       "webp": "assets/people/portraits/modern-qian-xuesen.webp",
       "jpg": "assets/people/portraits/modern-qian-xuesen.jpg",
-      "source": "assets/people/portraits/source/modern-qian-xuesen.png",
       "alt": "钱学森的电影感艺术形象：两弹一星元勋，中山装与火箭草图",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"
@@ -777,7 +713,6 @@
       "role": "杂交水稻之父",
       "webp": "assets/people/portraits/modern-yuan-longping.webp",
       "jpg": "assets/people/portraits/modern-yuan-longping.jpg",
-      "source": "assets/people/portraits/source/modern-yuan-longping.png",
       "alt": "袁隆平的电影感艺术形象：杂交水稻之父，白衬衫与稻田",
       "isAI": true,
       "label": "AI 生成的艺术形象，非历史照片"

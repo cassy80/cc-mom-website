@@ -8,6 +8,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>穿越五千年·中国历史时空博物馆</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="history-links.css">
 </head>
 <body>
 <div id="view-curtain" aria-hidden="true"><span class="curtain-gold"></span></div>
@@ -19,13 +20,14 @@
     <button id="home-link" class="brand" aria-label="返回首页">穿越五千年</button>
     <p class="brand-sub">中国历史时空博物馆</p>
     <div class="header-actions">
-      <a class="ghost-btn small" href="/">返回CC妈官网</a>
+      <a class="ghost-btn small site-exit" href="/">返回CC妈官网</a>
       <button id="cinema-mode-btn" class="ghost-btn small" aria-pressed="false">电影模式 · 适合录屏</button>
       <button id="fullscreen-btn" class="icon-btn" aria-label="全屏演示">⛶</button>
     </div>
   </div>
   <nav aria-label="主导航">
-    <button class="nav-btn active" data-view="home">首页</button>
+    <button class="nav-btn active" data-view="home" aria-current="page">首页</button>
+    <a class="nav-btn study-entry" href="study/">教材同步</a>
     <button class="nav-btn" data-view="timeline">朝代穿越</button>
     <button class="nav-btn" data-view="map">历史地图</button>
     <button class="nav-btn" data-view="people">历史人物</button>
@@ -52,7 +54,7 @@
     <div class="hero">
       <picture class="cinematic-picture">
         <source type="image/webp" srcset="assets/scenes/render/home.webp">
-        <img class="hero-image" id="hero-image" src="assets/scenes/render/home.jpg" data-webp="assets/scenes/render/home.webp" data-jpg="assets/scenes/render/home.jpg" data-fallback="assets/scenes/home.svg" alt="" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async" width="1920" height="960">
+        <img class="hero-image" id="hero-image" src="assets/scenes/render/home.jpg" data-fallback="assets/scenes/home.svg" alt="" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async" width="1920" height="960">
       </picture>
       <div id="hero-dust" class="hero-dust" aria-hidden="true"></div>
       <div class="hero-art" aria-hidden="true"></div>
@@ -63,6 +65,7 @@
         <div class="hero-actions">
           <button class="primary-btn" data-goto="timeline">开始朝代穿越</button>
           <button class="ghost-btn" id="auto-tour-btn">自动穿越</button>
+          <a class="ghost-btn study-entry" href="study/">教材同步</a>
         </div>
       </div>
     </div>
@@ -79,7 +82,7 @@
   <section id="view-timeline" class="view">
     <div class="section-head">
       <h2>朝代穿越</h2>
-      <p class="muted">左侧目录选朝代，右侧舞台立刻换景；胶片条可横向滑动，<kbd>←</kbd> <kbd>→</kbd> 键切换阶段。</p>
+      <p class="muted">从目录或胶片条选择朝代，也可用 <kbd>←</kbd> <kbd>→</kbd> 键连续探索。</p>
     </div>
 
     <div class="timeline-shell">
@@ -110,7 +113,14 @@
         <button id="directory-toggle" class="directory-toggle" aria-expanded="false" aria-controls="period-directory">朝代目录 · 展开选择</button>
         <aside id="period-directory" class="period-directory" aria-label="历史阶段目录"></aside>
       </div>
-      <section id="period-stage" class="period-stage" aria-live="polite" aria-label="朝代舞台"></section>
+      <section id="period-stage" class="period-stage" aria-label="朝代舞台">
+        <div class="stage-navigation" role="group" aria-label="按顺序探索朝代">
+          <button id="period-prev" type="button" disabled>← 上一朝代</button>
+          <span id="stage-position" role="status" aria-atomic="true"></span>
+          <button id="period-next" type="button" disabled>下一朝代 →</button>
+        </div>
+        <div id="stage-content"></div>
+      </section>
     </div>
   </section>
 
@@ -143,6 +153,7 @@
       </div>
       <div id="map-image-metadata"></div>
       <div id="map-image-scroll" class="map-image-scroll" tabindex="0" aria-label="参考图，可滚动查看；滚轮缩放，双击复位"><img id="map-image-large" alt="" style="display:none"></div>
+      <p id="map-image-unavailable" hidden>参考图暂时无法加载，来源与许可见下方说明。</p>
       <p class="muted map-image-hint">滚轮缩放 · 双击复位</p>
     </dialog>
   </section>
@@ -161,9 +172,12 @@
       <div id="life-stage" class="life-stage"></div>
       <aside id="life-info" class="info-card"></aside>
     </div>
-    <dialog id="life-image-dialog" aria-labelledby="life-image-title">
-      <div class="life-image-heading"><h3 id="life-image-title"></h3><button id="life-image-close" class="ghost-btn" type="button" aria-label="关闭生活图像大图">关闭 ✕</button></div>
-      <div id="life-image-detail"></div>
+    <dialog id="life-spot-dialog" aria-labelledby="life-spot-title">
+      <div class="life-spot-heading">
+        <div><h3 id="life-spot-title"></h3><span id="life-spot-kind" class="life-image-kind" hidden></span></div>
+        <button id="life-spot-close" class="ghost-btn" type="button" autofocus>← 返回场景</button>
+      </div>
+      <div id="life-spot-detail"></div>
     </dialog>
   </section>
 

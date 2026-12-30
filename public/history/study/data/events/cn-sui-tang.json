@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-sui-tang",
+  "initial": [
+    "cn-sui-tang-sui-unifies",
+    "cn-sui-tang-canal",
+    "cn-sui-tang-exams",
+    "cn-sui-tang-tang",
+    "cn-sui-tang-zhenguan",
+    "cn-sui-tang-court-exams",
+    "cn-sui-tang-an-shi"
+  ],
+  "sources": {
+    "sB1-4": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第1课 隋朝统一与灭亡 · 印第 4 页（原件 p009）"
+    },
+    "sB1-5": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第1课 隋朝统一与灭亡 · 印第 5–6 页（原件 p010–p011）"
+    },
+    "sB1-6": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第1课 隋朝统一与灭亡 · 印第 6 页（原件 p011）"
+    },
+    "sB2-9": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第2课 唐朝建立与“贞观之治” · 印第 9–11 页（原件 p014–p016）"
+    },
+    "sB2-11": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第2课 唐朝建立与“贞观之治” · 印第 11–12 页（原件 p016–p017）"
+    },
+    "sB4-20": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第4课 安史之乱与唐朝衰亡 · 印第 20–21 页（原件 p025–p026）"
+    }
+  },
+  "events": [
+    {
+      "id": "cn-sui-tang-sui-unifies",
+      "title": "隋灭陈，完成统一",
+      "label": "隋灭陈",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 589
+        },
+        "precision": "year"
+      },
+      "summary": "隋文帝时期，隋军灭陈，结束长期南北分立。",
+      "curriculum": {
+        "lesson": "g7b-l1",
+        "points": [
+          "RJ-HIS-J-G7B-U01-K001",
+          "RJ-HIS-J-G7B-U01-K002"
+        ],
+        "caption": "七年级下册 · 第1课 隋朝统一与灭亡"
+      },
+      "sourceRefs": [
+        "sB1-4"
+      ],
+      "layout": {
+        "wide": [
+          135,
+          67
+        ],
+        "compact": [
+          60,
+          42
+        ]
+      }
+    },
+    {
+      "id": "cn-sui-tang-canal",
+      "title": "隋炀帝开始开凿大运河",
+      "label": "开凿大运河",
+      "kind": "episode",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 605
+        },
+        "precision": "year",
+        "qualifier": "年份指工程开始，河道陆续开通。"
+      },
+      "summary": "隋炀帝征调民力修建贯通南北的运河，以洛阳为中心连接多条河段。",
+      "curriculum": {
+        "lesson": "g7b-l1",
+        "points": [
+          "RJ-HIS-J-G7B-U01-K005",
+          "RJ-HIS-J-G7B-U01-K006"
+        ],
+        "caption": "七年级下册 · 第1课 隋朝统一与灭亡"
+      },
+      "sourceRefs": [
+        "sB1-5"
+      ],
+      "layout": {
+        "wide": [
+          372,
+          62
+        ],
+        "compact": [
+          174,
+          45
+        ]
+      }
+    },
+    {
+      "id": "cn-sui-tang-exams",
+      "title": "隋炀帝设置进士科",
+      "label": "创设进士科",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 604
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 618
+        },
+        "qualifier": "按隋炀帝在位期标示，教材未在该段给出具体年份。"
+      },
+      "summary": "教材以进士科的设置作为科举制创立的标志。此后考试逐渐成为选官的重要途径。",
+      "curriculum": {
+        "lesson": "g7b-l1",
+        "points": [
+          "RJ-HIS-J-G7B-U01-K007",
+          "RJ-HIS-J-G7B-U01-K008"
+        ],
+        "caption": "七年级下册 · 第1课 隋朝统一与灭亡"
+      },
+      "sourceRefs": [
+        "sB1-6"
+      ],
+      "layout": {
+        "wide": [
+          610,
+          78
+        ],
+        "compact": [
+          291,
+          48
+        ]
+      }
+    },
+    {
+      "id": "cn-sui-tang-tang",
+      "title": "李渊建立唐朝",
+      "label": "唐朝建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "precision": "year"
+      },
+      "summary": "李渊在长安建唐，随后唐廷陆续平定多支割据力量。",
+      "curriculum": {
+        "lesson": "g7b-l2",
+        "points": [
+          "RJ-HIS-J-G7B-U01-K011"
+        ],
+        "caption": "七年级下册 · 第2课 唐朝建立与“贞观之治”"
+      },
+      "sourceRefs": [
+        "sB2-9"
+      ],
+      "layout": {
+        "wide": [
+          617,
+          183
+        ],
+        "compact": [
+          291,
+          138
+        ]
+      }
+    },
+    {
+      "id": "cn-sui-tang-zhenguan",
+      "title": "唐太宗时期的贞观之治",
+      "label": "贞观之治",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 627
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 649
+        },
+        "qualifier": "按贞观年号标示。"
+      },
+      "summary": "唐太宗时期重视纳谏、减轻徭役赋税，并调整刑律与选官制度。",
+      "curriculum": {
+        "lesson": "g7b-l2",
+        "points": [
+          "RJ-HIS-J-G7B-U01-K012",
+          "RJ-HIS-J-G7B-U01-K014",
+          "RJ-HIS-J-G7B-U01-K015"
+        ],
+        "caption": "七年级下册 · 第2课 唐朝建立与“贞观之治”"
+      },
+      "sourceRefs": [
+        "sB2-9"
+      ],
+      "layout": {
+        "wide": [
+          385,
+          182
+        ],
+        "compact": [
+          180,
+          136
+        ]
+      }
+    },
+    {
+      "id": "cn-sui-tang-court-exams",
+      "title": "武则天亲自考试贡士",
+      "label": "开创殿试",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 690
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 705
+        },
+        "qualifier": "按武周时期标示。制度逐步演变。"
+      },
+      "summary": "武则天在位时亲自面试应试者，教材将其作为殿试制度开端。",
+      "curriculum": {
+        "lesson": "g7b-l2",
+        "points": [
+          "RJ-HIS-J-G7B-U01-K018"
+        ],
+        "caption": "七年级下册 · 第2课 唐朝建立与“贞观之治”"
+      },
+      "sourceRefs": [
+        "sB2-11"
+      ],
+      "layout": {
+        "wide": [
+          145,
+          197
+        ],
+        "compact": [
+          62,
+          145
+        ]
+      }
+    },
+    {
+      "id": "cn-sui-tang-an-shi",
+      "title": "安禄山起兵，安史之乱爆发",
+      "label": "安史之乱",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 755
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 763
+        },
+        "qualifier": "755年起兵，763年唐廷平定其残部。按叛乱起讫展示。"
+      },
+      "summary": "安禄山、史思明等发动叛乱，唐军历时多年平定。战争重创唐朝，地方军镇的地位随之变化。",
+      "curriculum": {
+        "lesson": "g7b-l4",
+        "points": [
+          "RJ-HIS-J-G7B-U01-K031",
+          "RJ-HIS-J-G7B-U01-K032",
+          "RJ-HIS-J-G7B-U01-K033"
+        ],
+        "caption": "七年级下册 · 第4课 安史之乱与唐朝衰亡"
+      },
+      "sourceRefs": [
+        "sB4-20"
+      ],
+      "layout": {
+        "wide": [
+          263,
+          307
+        ],
+        "compact": [
+          114,
+          235
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cn-sui-tang-sui-unifies-to-canal",
+      "from": "cn-sui-tang-sui-unifies",
+      "to": "cn-sui-tang-canal",
+      "type": "development",
+      "summary": "完成统一后，隋炀帝时期修通南北运河，便利各地区联系并加强统治。",
+      "sourceRefs": [
+        "sB1-4",
+        "sB1-5"
+      ]
+    },
+    {
+      "id": "cn-sui-tang-canal-to-exams",
+      "from": "cn-sui-tang-canal",
+      "to": "cn-sui-tang-exams",
+      "type": "coexistence",
+      "summary": "修凿运河和设置进士科都发生在隋炀帝在位期间，分别涉及南北交通与选官。",
+      "sourceRefs": [
+        "sB1-5",
+        "sB1-6"
+      ],
+      "timing": {
+        "start": {
+          "era": "CE",
+          "year": 605
+        },
+        "precision": "year",
+        "qualifier": "605年大运河开工处在隋炀帝在位期内；进士科的具体设置年份在本课未标。"
+      }
+    },
+    {
+      "id": "cn-sui-tang-tang-to-zhenguan",
+      "from": "cn-sui-tang-tang",
+      "to": "cn-sui-tang-zhenguan",
+      "type": "development",
+      "summary": "唐朝建立后逐步平定割据，李世民继位，随后改元贞观。",
+      "sourceRefs": [
+        "sB2-9"
+      ]
+    },
+    {
+      "id": "cn-sui-tang-exams-to-court-exams",
+      "from": "cn-sui-tang-exams",
+      "to": "cn-sui-tang-court-exams",
+      "type": "institution",
+      "summary": "隋朝以进士科取士，唐代继续发展科举，武则天亲自考查贡士是这一制度的一次变化。",
+      "sourceRefs": [
+        "sB1-6",
+        "sB2-11"
+      ]
+    },
+    {
+      "id": "cn-sui-tang-zhenguan-to-an-shi",
+      "from": "cn-sui-tang-zhenguan",
+      "to": "cn-sui-tang-an-shi",
+      "type": "sequence",
+      "summary": "贞观在初唐，安史之乱发生在唐玄宗后期及其后数年。",
+      "sourceRefs": [
+        "sB2-9",
+        "sB4-20"
+      ]
+    }
+  ]
+}

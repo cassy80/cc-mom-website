@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
+  <title>鉴真从萨摩秋目前往平城京</title>
+  <rect width="720" height="420" fill="#192023"/>
+  <rect x="28" y="28" width="664" height="364" rx="8" fill="none" stroke="#b09660"/>
+  <g fill="#f4e5c4" font-family="sans-serif" text-anchor="middle">
+    <text x="360" y="105" font-size="24">鉴真东渡 · 日本侧抵达</text>
+    <text x="196" y="210" font-size="38">萨摩秋目</text>
+    <text x="524" y="210" font-size="38">平城京</text>
+    <text x="360" y="210" font-size="38">→</text>
+    <text x="196" y="263" font-size="21">753 年岁末 · 抵达</text>
+    <text x="524" y="263" font-size="21">754 年 · 入都</text>
+    <text x="360" y="340" font-size="19">纪事顺序示意</text>
+  </g>
+</svg>

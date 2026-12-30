@@ -1,0 +1,62 @@
+#site-header a, .hero-actions a { text-decoration: none; }
+#site-header .site-exit { display: inline-flex; align-items: center; padding: 8px 12px; font-size: 13px; }
+#site-header .study-entry { border-color: #c8a34f; }
+
+.study-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 10px clamp(16px, 4vw, 42px);
+  border-bottom: 1px solid rgb(200 163 79 / 25%);
+  background: rgb(23 19 15 / 94%);
+  backdrop-filter: blur(10px);
+}
+.study-header .brand-row { display: flex; align-items: center; gap: 14px; }
+.study-header .brand {
+  color: #c8a34f;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+.study-header .brand-sub { margin: 0 0 0 -4px; color: #b9ad9b; font-size: 13px; }
+.study-header .header-actions { margin-left: auto; }
+.study-header .site-exit { border: 1px solid #c8a34f; border-radius: 999px; color: #e8cb85; }
+.study-header .site-exit:hover { background: rgb(200 163 79 / 12%); }
+.study-header nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.study-header .nav-btn {
+  padding: 7px 13px;
+  border: 1px solid rgb(200 163 79 / 28%);
+  border-radius: 999px;
+  color: #e9dfca;
+  font-size: 14px;
+  line-height: normal;
+}
+.study-header .nav-btn:hover, .study-header .nav-btn.active {
+  background: #c8a34f;
+  color: #17130f;
+  font-weight: 600;
+}
+.study-header + #navigation { margin-top: 8px; }
+body > .skip { z-index: 21; }
+
+@media (max-width: 768px) {
+  .study-header { padding: 8px 14px; }
+  .study-header .brand { font-size: 19px; }
+  .study-header .brand-sub { display: none; }
+  .study-header nav { margin-top: 6px; gap: 6px; }
+  .study-header .nav-btn { padding: 6px 11px; font-size: 13px; }
+}
+@media (max-width: 760px) {
+  .study-header nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    white-space: nowrap;
+  }
+  .study-header .nav-btn { flex: 0 0 auto; }
+}
+@media (max-width: 560px) {
+  #site-header:not(.study-header) .brand-row { flex-wrap: wrap; gap: 6px 10px; }
+  #site-header:not(.study-header) .header-actions { flex-wrap: wrap; margin-left: 0; }
+  #site-header:not(.study-header) .icon-btn { width: 34px; height: 34px; }
+}

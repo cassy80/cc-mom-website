@@ -1,0 +1,54 @@
+中华文明宇宙总览 · 文物图标许可
+每个时期对应两个 WebP 文件，后缀 -40 和 -80 表示像素边长。
+全部图标改动包括沿实物轮廓去除背景、裁切、等比缩放和透明 WebP 编码。
+下列许可分别适用于以对应时期代号开头的两张图标。
+
+pre-qin · 后母戊青铜方鼎，商代晚期
+原照 Mlogic（Yan Li）
+来源 https://commons.wikimedia.org/wiki/File:HouMuWuDingFullView.jpg
+图标许可 CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+qin · 跪射武士俑，秦代
+原照 Gary Lee Todd, Ph.D.
+来源 https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Kneeling_Archer.jpg
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+han · 绿釉陶骑马俑，东汉（1–2 世纪）
+图像提供 The Metropolitan Museum of Art, Open Access, 16.149.2
+来源 https://www.metmuseum.org/art/collection/search/62843
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+wei-jin · 彩绘陶持盾武士俑，6 世纪中晚期（馆方归为北魏至北齐）
+图像提供 The Metropolitan Museum of Art, Open Access, 25.228
+来源 https://www.metmuseum.org/art/collection/search/44796
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+sui-tang · 三彩釉陶载乐骆驼，唐开元十一年（723）
+原照 Gary Lee Todd, Ph.D.
+来源 https://commons.wikimedia.org/wiki/File:Tang_Sancai_Porcelain_with_Musicians_on_a_Camel.jpg
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+five-dynasties · 越窑青釉鹦鹉纹执壶，五代（10 世纪）
+图像提供 The Metropolitan Museum of Art, Open Access, 1979.502
+来源 https://www.metmuseum.org/art/collection/search/42434
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+song · 汝窑天青釉弦纹三足樽，北宋
+原照 Siyuwj
+来源 https://commons.wikimedia.org/wiki/File:Light-sky-blue_Glazed_Zun_Container_with_Bowstring_Patterns,_Ru_Ware,_2017-05-21.jpg
+图标许可 CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+yuan · 青花菊纹罐，元（14 世纪）
+图像提供 The Metropolitan Museum of Art, Open Access, 1985.334.2
+来源 https://www.metmuseum.org/art/collection/search/50655
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+ming · 青花团花纹扁壶，明（15 世纪初）
+图像提供 The Metropolitan Museum of Art, Open Access, 1991.253.37
+来源 https://www.metmuseum.org/art/collection/search/42505
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+qing · 玉龙环，清代（所用来源未细分年款）
+原照 Gary Lee Todd, Ph.D.
+来源 https://commons.wikimedia.org/wiki/File:Qing_Jade_Dragon_01.jpg
+图标许可 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/

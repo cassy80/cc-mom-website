@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-song",
+  "initial": [
+    "cn-song-liao",
+    "cn-song-chanyuan",
+    "cn-song-western-xia",
+    "cn-song-song-xia",
+    "cn-song-jin",
+    "cn-song-jingkang",
+    "cn-song-song-jin"
+  ],
+  "sources": {
+    "sB9-49": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第9课 辽、西夏与北宋并立 · 印第 49–50 页（原件 p054–p055）"
+    },
+    "sB9-51": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第9课 辽、西夏与北宋并立 · 印第 51–52 页（原件 p056–p057）"
+    },
+    "sB9-50": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第9课 辽、西夏与北宋并立 · 印第 50–51 页（原件 p055–p056）"
+    },
+    "sB10-53": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第10课 金与南宋对峙 · 印第 53–54 页（原件 p058–p059）"
+    },
+    "sB10-54": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第10课 金与南宋对峙 · 印第 54 页（原件 p059）"
+    },
+    "sB10-55": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第10课 金与南宋对峙 · 印第 55–56 页（原件 p060–p061）"
+    },
+    "museum-regimes": {
+      "title": "中国历史时空博物馆 · 朝代穿越",
+      "locator": "宋辽夏金展区的政权年代，按年展示",
+      "url": "../#timeline"
+    }
+  },
+  "events": [
+    {
+      "id": "cn-song-liao",
+      "title": "耶律阿保机建立契丹政权",
+      "label": "契丹建国",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 916
+        },
+        "precision": "year",
+        "qualifier": "该节点早于入口所列北宋起年（960年）。国号后来曾有更易。"
+      },
+      "summary": "耶律阿保机统一契丹诸部，建立契丹政权。后来的历史叙述也以辽称这一政权。",
+      "curriculum": {
+        "lesson": "g7b-l9",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K011"
+        ],
+        "caption": "七年级下册 · 第9课 辽、西夏与北宋并立"
+      },
+      "sourceRefs": [
+        "sB9-49"
+      ],
+      "layout": {
+        "wide": [
+          125,
+          77
+        ],
+        "compact": [
+          54,
+          46
+        ]
+      }
+    },
+    {
+      "id": "cn-song-chanyuan",
+      "title": "北宋与辽达成澶渊之盟",
+      "label": "澶渊之盟",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1005
+        },
+        "precision": "year",
+        "qualifier": "1004年指此前战事，议和年份沿用教材1005年。"
+      },
+      "summary": "宋辽在澶州战事后议和。双方约定交往与岁币等安排，边境相对稳定。",
+      "curriculum": {
+        "lesson": "g7b-l9",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K016",
+          "RJ-HIS-J-G7B-U02-K018"
+        ],
+        "caption": "七年级下册 · 第9课 辽、西夏与北宋并立"
+      },
+      "sourceRefs": [
+        "sB9-51"
+      ],
+      "layout": {
+        "wide": [
+          138,
+          234
+        ],
+        "compact": [
+          57,
+          148
+        ]
+      }
+    },
+    {
+      "id": "cn-song-western-xia",
+      "title": "元昊称帝，西夏建立",
+      "label": "西夏建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1038
+        },
+        "precision": "year"
+      },
+      "summary": "党项首领元昊称帝，以兴庆府为都，史称西夏。",
+      "curriculum": {
+        "lesson": "g7b-l9",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K013"
+        ],
+        "caption": "七年级下册 · 第9课 辽、西夏与北宋并立"
+      },
+      "sourceRefs": [
+        "sB9-50"
+      ],
+      "layout": {
+        "wide": [
+          336,
+          271
+        ],
+        "compact": [
+          89,
+          233
+        ]
+      }
+    },
+    {
+      "id": "cn-song-song-xia",
+      "title": "北宋与西夏达成和议",
+      "label": "宋夏和议",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1044
+        },
+        "precision": "year"
+      },
+      "summary": "北宋与西夏议定名分、岁赐等安排，边境贸易与交往得以继续。",
+      "curriculum": {
+        "lesson": "g7b-l9",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K017",
+          "RJ-HIS-J-G7B-U02-K018"
+        ],
+        "caption": "七年级下册 · 第9课 辽、西夏与北宋并立"
+      },
+      "sourceRefs": [
+        "sB9-51"
+      ],
+      "layout": {
+        "wide": [
+          371,
+          53
+        ],
+        "compact": [
+          183,
+          153
+        ]
+      }
+    },
+    {
+      "id": "cn-song-jin",
+      "title": "完颜阿骨打建立金朝",
+      "label": "金朝建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1115
+        },
+        "precision": "year"
+      },
+      "summary": "完颜阿骨打统一女真各部并建立金，随后金对辽扩张。",
+      "curriculum": {
+        "lesson": "g7b-l10",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K021"
+        ],
+        "caption": "七年级下册 · 第10课 金与南宋对峙"
+      },
+      "sourceRefs": [
+        "sB10-53"
+      ],
+      "layout": {
+        "wide": [
+          432,
+          132
+        ],
+        "compact": [
+          174,
+          47
+        ]
+      }
+    },
+    {
+      "id": "cn-song-jingkang",
+      "title": "金军攻破东京，北宋灭亡",
+      "label": "北宋灭亡",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1127
+        },
+        "precision": "year"
+      },
+      "summary": "金军攻破东京，掳走徽、钦二帝。赵构随后在同年建立南宋。",
+      "curriculum": {
+        "lesson": "g7b-l10",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K022",
+          "RJ-HIS-J-G7B-U02-K023"
+        ],
+        "caption": "七年级下册 · 第10课 金与南宋对峙"
+      },
+      "sourceRefs": [
+        "sB10-54"
+      ],
+      "layout": {
+        "wide": [
+          625,
+          131
+        ],
+        "compact": [
+          297,
+          58
+        ]
+      }
+    },
+    {
+      "id": "cn-song-song-jin",
+      "title": "南宋与金达成绍兴和议",
+      "label": "宋金和议",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1141
+        },
+        "precision": "year",
+        "qualifier": "沿用教材1141年达成和议的口径。"
+      },
+      "summary": "南宋与金约定岁贡和分界等安排，南北对峙的格局比较稳定。",
+      "curriculum": {
+        "lesson": "g7b-l10",
+        "points": [
+          "RJ-HIS-J-G7B-U02-K025"
+        ],
+        "caption": "七年级下册 · 第10课 金与南宋对峙"
+      },
+      "sourceRefs": [
+        "sB10-55"
+      ],
+      "layout": {
+        "wide": [
+          612,
+          282
+        ],
+        "compact": [
+          292,
+          188
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cn-song-liao-to-chanyuan",
+      "from": "cn-song-liao",
+      "to": "cn-song-chanyuan",
+      "type": "development",
+      "summary": "辽建立后与北宋发生战争，澶州战事结束后双方达成盟约。",
+      "sourceRefs": [
+        "sB9-49",
+        "sB9-51"
+      ]
+    },
+    {
+      "id": "cn-song-western-xia-to-song-xia",
+      "from": "cn-song-western-xia",
+      "to": "cn-song-song-xia",
+      "type": "development",
+      "summary": "西夏建立后与北宋交战，数年后两方通过和议暂时稳定边境。",
+      "sourceRefs": [
+        "sB9-50",
+        "sB9-51"
+      ]
+    },
+    {
+      "id": "cn-song-liao-to-jin",
+      "from": "cn-song-liao",
+      "to": "cn-song-jin",
+      "type": "coexistence",
+      "summary": "金建立时辽仍存在，辽于1125年灭亡。两个政权在1115–1125年有交叠。",
+      "sourceRefs": [
+        "sB9-49",
+        "sB10-53",
+        "sB10-54",
+        "museum-regimes"
+      ],
+      "timing": {
+        "start": {
+          "era": "CE",
+          "year": 1115
+        },
+        "precision": "range",
+        "qualifier": "按政权存续年份标示。辽在1125年灭亡。",
+        "end": {
+          "era": "CE",
+          "year": 1125
+        }
+      }
+    },
+    {
+      "id": "cn-song-western-xia-to-jin",
+      "from": "cn-song-western-xia",
+      "to": "cn-song-jin",
+      "type": "coexistence",
+      "summary": "1115年金建立时，西夏仍是与辽、北宋并立的政权。可结合年代带观察四政权交叠。",
+      "sourceRefs": [
+        "sB9-50",
+        "sB10-53",
+        "museum-regimes"
+      ],
+      "timing": {
+        "start": {
+          "era": "CE",
+          "year": 1115
+        },
+        "precision": "range",
+        "qualifier": "按政权存续年份标示。这里的共同年代包括宋辽夏金同时并存的阶段。",
+        "end": {
+          "era": "CE",
+          "year": 1227
+        }
+      }
+    },
+    {
+      "id": "cn-song-jin-to-jingkang",
+      "from": "cn-song-jin",
+      "to": "cn-song-jingkang",
+      "type": "development",
+      "summary": "金灭辽后继续向南进攻宋朝，在1127年攻破北宋都城。",
+      "sourceRefs": [
+        "sB10-53",
+        "sB10-54"
+      ]
+    },
+    {
+      "id": "cn-song-jingkang-to-song-jin",
+      "from": "cn-song-jingkang",
+      "to": "cn-song-song-jin",
+      "type": "sequence",
+      "summary": "北宋灭亡后，南宋与金持续战争。双方在1141年达成和议。",
+      "sourceRefs": [
+        "sB10-54",
+        "sB10-55"
+      ]
+    }
+  ]
+}

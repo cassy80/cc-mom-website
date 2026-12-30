@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: '/history/study',
+        destination: '/history/study/index.html',
+        permanent: false,
+      },
+    ];
+  },
   async rewrites() {
     return [
       { source: '/history', destination: '/history/index.html' },

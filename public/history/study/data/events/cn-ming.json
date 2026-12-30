@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-ming",
+  "initial": [
+    "cn-ming-founded",
+    "cn-ming-abolish",
+    "cn-ming-neige",
+    "cn-ming-zheng-he",
+    "cn-ming-beijing",
+    "cn-ming-qi",
+    "cn-ming-li"
+  ],
+  "sources": {
+    "sB15-86": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第15课 明朝的统治 · 印第 86–87 页（原件 p091–p092）"
+    },
+    "sB15-87": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第15课 明朝的统治 · 印第 87–88 页（原件 p092–p093）"
+    },
+    "abolish": {
+      "title": "故宫博物院《宫廷世系》",
+      "locator": "明太祖在位年份",
+      "url": "https://www.dpm.org.cn/court/lineages.html"
+    },
+    "neige": {
+      "title": "故宫博物院《永乐皇帝》",
+      "locator": "朱棣即位、文渊阁入直与卒年",
+      "url": "https://www.dpm.org.cn/court/lineage/226257.html"
+    },
+    "sB16-91": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第16课 明朝的对外关系 · 印第 91–93 页（原件 p096–p098）"
+    },
+    "sB16-94": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第16课 明朝的对外关系 · 印第 94–95 页（原件 p099–p100）"
+    },
+    "sB17-98": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第17课 明朝的灭亡和清朝的建立 · 印第 98–100 页（原件 p103–p105）"
+    }
+  },
+  "events": [
+    {
+      "id": "cn-ming-founded",
+      "title": "朱元璋建立明朝",
+      "label": "明朝建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1368
+        },
+        "precision": "year"
+      },
+      "summary": "朱元璋在应天府称帝，建立明朝。同年明军攻占元大都。",
+      "curriculum": {
+        "lesson": "g7b-l15",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K001"
+        ],
+        "caption": "七年级下册 · 第15课 明朝的统治"
+      },
+      "sourceRefs": [
+        "sB15-86"
+      ],
+      "layout": {
+        "wide": [
+          135,
+          67
+        ],
+        "compact": [
+          60,
+          42
+        ]
+      }
+    },
+    {
+      "id": "cn-ming-abolish",
+      "title": "明太祖废除丞相",
+      "label": "废丞相",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1368
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 1398
+        },
+        "qualifier": "按明太祖在位时段标示制度变革。"
+      },
+      "summary": "明太祖废除丞相，将原有部分政务分交六部，由六部直接对皇帝负责。",
+      "curriculum": {
+        "lesson": "g7b-l15",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K003",
+          "RJ-HIS-J-G7B-U03-K007"
+        ],
+        "caption": "七年级下册 · 第15课 明朝的统治"
+      },
+      "sourceRefs": [
+        "sB15-87",
+        "abolish"
+      ],
+      "layout": {
+        "wide": [
+          372,
+          62
+        ],
+        "compact": [
+          174,
+          45
+        ]
+      }
+    },
+    {
+      "id": "cn-ming-neige",
+      "title": "明成祖时期内阁形成",
+      "label": "设明内阁",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1402
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 1424
+        },
+        "qualifier": "按明成祖在位阶段标示。"
+      },
+      "summary": "明成祖任命官员在文渊阁处理文书并提供咨询。后来内阁的权力和角色不断变化。",
+      "curriculum": {
+        "lesson": "g7b-l15",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K004"
+        ],
+        "caption": "七年级下册 · 第15课 明朝的统治"
+      },
+      "sourceRefs": [
+        "sB15-87",
+        "neige"
+      ],
+      "layout": {
+        "wide": [
+          610,
+          78
+        ],
+        "compact": [
+          291,
+          48
+        ]
+      }
+    },
+    {
+      "id": "cn-ming-zheng-he",
+      "title": "郑和七次下西洋",
+      "label": "郑和下西洋",
+      "kind": "episode",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1405
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 1433
+        },
+        "qualifier": "起讫年涵盖七次远航，其间有返航与间隔。"
+      },
+      "summary": "郑和带领船队多次穿越印度洋，访问亚洲和非洲多地，推进海上交往。",
+      "curriculum": {
+        "lesson": "g7b-l16",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K013",
+          "RJ-HIS-J-G7B-U03-K015"
+        ],
+        "caption": "七年级下册 · 第16课 明朝的对外关系"
+      },
+      "sourceRefs": [
+        "sB16-91"
+      ],
+      "layout": {
+        "wide": [
+          617,
+          183
+        ],
+        "compact": [
+          291,
+          138
+        ]
+      }
+    },
+    {
+      "id": "cn-ming-beijing",
+      "title": "明成祖正式迁都北京",
+      "label": "迁都北京",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1421
+        },
+        "precision": "year"
+      },
+      "summary": "明成祖把都城从南京迁到北京，北京由此成为明朝的政治中心。",
+      "curriculum": {
+        "lesson": "g7b-l15",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K002"
+        ],
+        "caption": "七年级下册 · 第15课 明朝的统治"
+      },
+      "sourceRefs": [
+        "sB15-86"
+      ],
+      "layout": {
+        "wide": [
+          385,
+          182
+        ],
+        "compact": [
+          180,
+          136
+        ]
+      }
+    },
+    {
+      "id": "cn-ming-qi",
+      "title": "戚继光率军在台州抗倭",
+      "label": "台州抗倭",
+      "kind": "episode",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1561
+        },
+        "precision": "year"
+      },
+      "summary": "戚继光率部在浙江台州一带作战，接连击退倭寇。",
+      "curriculum": {
+        "lesson": "g7b-l16",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K017",
+          "RJ-HIS-J-G7B-U03-K018"
+        ],
+        "caption": "七年级下册 · 第16课 明朝的对外关系"
+      },
+      "sourceRefs": [
+        "sB16-94"
+      ],
+      "layout": {
+        "wide": [
+          145,
+          197
+        ],
+        "compact": [
+          62,
+          145
+        ]
+      }
+    },
+    {
+      "id": "cn-ming-li",
+      "title": "李自成攻入北京，明朝灭亡",
+      "label": "李自成入京",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1644
+        },
+        "precision": "year",
+        "qualifier": "这里以北京明廷覆亡为分期节点，南明政权随后仍在其他地区活动。"
+      },
+      "summary": "李自成建立大顺政权并攻入北京，崇祯帝自缢。",
+      "curriculum": {
+        "lesson": "g7b-l17",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K025",
+          "RJ-HIS-J-G7B-U03-K026",
+          "RJ-HIS-J-G7B-U03-K031"
+        ],
+        "caption": "七年级下册 · 第17课 明朝的灭亡和清朝的建立"
+      },
+      "sourceRefs": [
+        "sB17-98"
+      ],
+      "layout": {
+        "wide": [
+          263,
+          307
+        ],
+        "compact": [
+          114,
+          235
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cn-ming-founded-to-abolish",
+      "from": "cn-ming-founded",
+      "to": "cn-ming-abolish",
+      "type": "development",
+      "summary": "明朝建立后，朱元璋通过调整中枢官制加强皇权。",
+      "sourceRefs": [
+        "sB15-86",
+        "sB15-87",
+        "abolish"
+      ]
+    },
+    {
+      "id": "cn-ming-abolish-to-neige",
+      "from": "cn-ming-abolish",
+      "to": "cn-ming-neige",
+      "type": "institution",
+      "summary": "丞相废除后，明成祖设置供皇帝咨询、处理文书的内阁。内阁职掌随时势变化。",
+      "sourceRefs": [
+        "sB15-87",
+        "abolish",
+        "neige"
+      ]
+    },
+    {
+      "id": "cn-ming-neige-to-zheng-he",
+      "from": "cn-ming-neige",
+      "to": "cn-ming-zheng-he",
+      "type": "coexistence",
+      "summary": "内阁形成和郑和船队开始远航都处在明成祖统治时期，涉及中枢政务和海上交往两个面向。",
+      "sourceRefs": [
+        "sB15-87",
+        "neige",
+        "sB16-91"
+      ],
+      "timing": {
+        "start": {
+          "era": "CE",
+          "year": 1405
+        },
+        "precision": "range",
+        "qualifier": "交叠范围取明成祖统治后段，内阁与航海活动具体进程各自延续。",
+        "end": {
+          "era": "CE",
+          "year": 1424
+        }
+      }
+    },
+    {
+      "id": "cn-ming-zheng-he-to-beijing",
+      "from": "cn-ming-zheng-he",
+      "to": "cn-ming-beijing",
+      "type": "coexistence",
+      "summary": "1421年迁都北京时，郑和系列远航仍在进行。",
+      "sourceRefs": [
+        "sB16-91",
+        "sB15-86"
+      ],
+      "timing": {
+        "start": {
+          "era": "CE",
+          "year": 1421
+        },
+        "precision": "year",
+        "qualifier": "按系列远航的起讫时段与迁都年份对读。"
+      }
+    },
+    {
+      "id": "cn-ming-beijing-to-qi",
+      "from": "cn-ming-beijing",
+      "to": "cn-ming-qi",
+      "type": "sequence",
+      "summary": "迁都属于明朝前期的政治调整，台州抗倭发生在明朝中期。",
+      "sourceRefs": [
+        "sB15-86",
+        "sB16-94"
+      ]
+    },
+    {
+      "id": "cn-ming-qi-to-li",
+      "from": "cn-ming-qi",
+      "to": "cn-ming-li",
+      "type": "sequence",
+      "summary": "戚继光抗倭之后八十余年，明末起义军进入北京。两事属于不同时段与历史背景。",
+      "sourceRefs": [
+        "sB16-94",
+        "sB17-98"
+      ]
+    }
+  ]
+}

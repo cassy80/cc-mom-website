@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-qing",
+  "initial": [
+    "cn-qing-founded",
+    "cn-qing-entry",
+    "cn-qing-taiwan",
+    "cn-qing-opium-war",
+    "cn-qing-nanjing",
+    "cn-qing-shimonoseki",
+    "cn-qing-wuchang",
+    "cn-qing-abdication"
+  ],
+  "sources": {
+    "sB17-100": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第17课 明朝的灭亡和清朝的建立 · 印第 100–101 页（原件 p105–p106）"
+    },
+    "sB18-104": {
+      "title": "人民教育出版社《中国历史七年级下册》（2024年统编版）",
+      "locator": "第18课 清朝的边疆治理 · 印第 104 页（原件 p109）"
+    },
+    "sC1-6": {
+      "title": "人民教育出版社《中国历史八年级上册》（2024年统编版）",
+      "locator": "第1课 鸦片战争 · 印第 6–8 页（原件 p011–p013）"
+    },
+    "sC1-8": {
+      "title": "人民教育出版社《中国历史八年级上册》（2024年统编版）",
+      "locator": "第1课 鸦片战争 · 印第 8–9 页（原件 p013–p014）"
+    },
+    "sC5-31": {
+      "title": "人民教育出版社《中国历史八年级上册》（2024年统编版）",
+      "locator": "第5课 甲午中日战争与列强瓜分中国狂潮 · 印第 31–32 页（原件 p036–p037）"
+    },
+    "sC9-52": {
+      "title": "人民教育出版社《中国历史八年级上册》（2024年统编版）",
+      "locator": "第9课 辛亥革命 · 印第 52–54 页（原件 p057–p059）"
+    },
+    "sC9-55": {
+      "title": "人民教育出版社《中国历史八年级上册》（2024年统编版）",
+      "locator": "第9课 辛亥革命 · 印第 55 页（原件 p060）"
+    }
+  },
+  "events": [
+    {
+      "id": "cn-qing-founded",
+      "title": "皇太极定国号为大清",
+      "label": "定国号大清",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1636
+        },
+        "precision": "year"
+      },
+      "summary": "后金国主皇太极改国号为大清，明与清由此有一段政权并存时期。",
+      "curriculum": {
+        "lesson": "g7b-l17",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K028"
+        ],
+        "caption": "七年级下册 · 第17课 明朝的灭亡和清朝的建立"
+      },
+      "sourceRefs": [
+        "sB17-100"
+      ],
+      "layout": {
+        "wide": [
+          135,
+          67
+        ],
+        "compact": [
+          60,
+          42
+        ]
+      }
+    },
+    {
+      "id": "cn-qing-entry",
+      "title": "清军入关并进入北京",
+      "label": "清军入关",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1644
+        },
+        "precision": "year"
+      },
+      "summary": "明廷覆亡后，吴三桂降清。清军在山海关击败大顺军，随后入北京。",
+      "curriculum": {
+        "lesson": "g7b-l17",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K029",
+          "RJ-HIS-J-G7B-U03-K030"
+        ],
+        "caption": "七年级下册 · 第17课 明朝的灭亡和清朝的建立"
+      },
+      "sourceRefs": [
+        "sB17-100"
+      ],
+      "layout": {
+        "wide": [
+          372,
+          62
+        ],
+        "compact": [
+          174,
+          45
+        ]
+      }
+    },
+    {
+      "id": "cn-qing-taiwan",
+      "title": "清廷设置台湾府",
+      "label": "设置台湾府",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1684
+        },
+        "precision": "year"
+      },
+      "summary": "清军击败郑氏后，清廷设置台湾府，隶属福建省。",
+      "curriculum": {
+        "lesson": "g7b-l18",
+        "points": [
+          "RJ-HIS-J-G7B-U03-K034"
+        ],
+        "caption": "七年级下册 · 第18课 清朝的边疆治理"
+      },
+      "sourceRefs": [
+        "sB18-104"
+      ],
+      "layout": {
+        "wide": [
+          610,
+          78
+        ],
+        "compact": [
+          291,
+          48
+        ]
+      }
+    },
+    {
+      "id": "cn-qing-opium-war",
+      "title": "英国发动鸦片战争",
+      "label": "鸦片战争",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1840
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 1842
+        },
+        "qualifier": "1840年英军封锁珠江口，1842年签订《南京条约》。"
+      },
+      "summary": "英国派军舰封锁珠江口并扩大军事行动，清朝多处沿海与长江防线遭到攻击。",
+      "curriculum": {
+        "lesson": "g8a-l1",
+        "points": [
+          "RJ-HIS-J-G8A-U01-K005",
+          "RJ-HIS-J-G8A-U01-K006"
+        ],
+        "caption": "八年级上册 · 第1课 鸦片战争"
+      },
+      "sourceRefs": [
+        "sC1-6"
+      ],
+      "layout": {
+        "wide": [
+          145,
+          197
+        ],
+        "compact": [
+          62,
+          145
+        ]
+      }
+    },
+    {
+      "id": "cn-qing-nanjing",
+      "title": "清政府被迫签订《南京条约》",
+      "label": "《南京条约》",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1842
+        },
+        "precision": "year",
+        "qualifier": "按签订年份标示。"
+      },
+      "summary": "战事失败后，清政府向英国让渡香港岛，并承诺开放通商口岸、赔款等。",
+      "curriculum": {
+        "lesson": "g8a-l1",
+        "points": [
+          "RJ-HIS-J-G8A-U01-K008",
+          "RJ-HIS-J-G8A-U01-K010"
+        ],
+        "caption": "八年级上册 · 第1课 鸦片战争"
+      },
+      "sourceRefs": [
+        "sC1-8"
+      ],
+      "layout": {
+        "wide": [
+          385,
+          182
+        ],
+        "compact": [
+          180,
+          136
+        ]
+      }
+    },
+    {
+      "id": "cn-qing-shimonoseki",
+      "title": "清政府被迫签订《马关条约》",
+      "label": "《马关条约》",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1895
+        },
+        "precision": "year"
+      },
+      "summary": "甲午中日战争战败后，清政府被迫接受割地、赔款、增开口岸等条款。",
+      "curriculum": {
+        "lesson": "g8a-l5",
+        "points": [
+          "RJ-HIS-J-G8A-U02-K017",
+          "RJ-HIS-J-G8A-U02-K018"
+        ],
+        "caption": "八年级上册 · 第5课 甲午中日战争与列强瓜分中国狂潮"
+      },
+      "sourceRefs": [
+        "sC5-31"
+      ],
+      "layout": {
+        "wide": [
+          617,
+          183
+        ],
+        "compact": [
+          291,
+          138
+        ]
+      }
+    },
+    {
+      "id": "cn-qing-wuchang",
+      "title": "武昌起义爆发",
+      "label": "武昌起义",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1911,
+          "month": 10,
+          "day": 10
+        },
+        "precision": "day"
+      },
+      "summary": "武昌的革命力量发动起义，随后多省陆续宣布脱离清政府。",
+      "curriculum": {
+        "lesson": "g8a-l9",
+        "points": [
+          "RJ-HIS-J-G8A-U03-K014",
+          "RJ-HIS-J-G8A-U03-K015"
+        ],
+        "caption": "八年级上册 · 第9课 辛亥革命"
+      },
+      "sourceRefs": [
+        "sC9-52"
+      ],
+      "layout": {
+        "wide": [
+          530,
+          297
+        ],
+        "compact": [
+          245,
+          235
+        ]
+      }
+    },
+    {
+      "id": "cn-qing-abdication",
+      "title": "宣统帝退位，清朝统治结束",
+      "label": "清帝退位",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 1912,
+          "month": 2,
+          "day": 12
+        },
+        "precision": "day",
+        "qualifier": "本馆古代史星图的截止节点。"
+      },
+      "summary": "清廷接受优待条件，发布退位诏书，清朝统治结束。",
+      "curriculum": {
+        "lesson": "g8a-l9",
+        "points": [
+          "RJ-HIS-J-G8A-U03-K021"
+        ],
+        "caption": "八年级上册 · 第9课 辛亥革命"
+      },
+      "sourceRefs": [
+        "sC9-55"
+      ],
+      "layout": {
+        "wide": [
+          263,
+          307
+        ],
+        "compact": [
+          114,
+          235
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cn-qing-founded-to-entry",
+      "from": "cn-qing-founded",
+      "to": "cn-qing-entry",
+      "type": "development",
+      "summary": "皇太极定国号后清已在关外建立政权。1644年明廷覆亡，清军入关并进入北京。",
+      "sourceRefs": [
+        "sB17-100"
+      ]
+    },
+    {
+      "id": "cn-qing-entry-to-taiwan",
+      "from": "cn-qing-entry",
+      "to": "cn-qing-taiwan",
+      "type": "sequence",
+      "summary": "清军入北京后，清廷继续扩大统治范围。1684年清廷设置台湾府。",
+      "sourceRefs": [
+        "sB17-100",
+        "sB18-104"
+      ]
+    },
+    {
+      "id": "cn-qing-opium-war-to-nanjing",
+      "from": "cn-qing-opium-war",
+      "to": "cn-qing-nanjing",
+      "type": "cause",
+      "summary": "清朝在鸦片战争中战败，因此被迫与英国签订《南京条约》。",
+      "sourceRefs": [
+        "sC1-6",
+        "sC1-8"
+      ]
+    },
+    {
+      "id": "cn-qing-nanjing-to-shimonoseki",
+      "from": "cn-qing-nanjing",
+      "to": "cn-qing-shimonoseki",
+      "type": "sequence",
+      "summary": "两次条约分别签于鸦片战争和甲午中日战争之后，便于对照通商、割地和赔款条款。",
+      "sourceRefs": [
+        "sC1-8",
+        "sC5-31"
+      ]
+    },
+    {
+      "id": "cn-qing-shimonoseki-to-wuchang",
+      "from": "cn-qing-shimonoseki",
+      "to": "cn-qing-wuchang",
+      "type": "sequence",
+      "summary": "《马关条约》签订于甲午战后，武昌起义发生于清末危机与革命活动继续发展的时期。",
+      "sourceRefs": [
+        "sC5-31",
+        "sC9-52"
+      ]
+    },
+    {
+      "id": "cn-qing-wuchang-to-abdication",
+      "from": "cn-qing-wuchang",
+      "to": "cn-qing-abdication",
+      "type": "development",
+      "summary": "武昌起义后多省宣布独立。革命力量与清方谈判，清廷在1912年发布退位诏书。",
+      "sourceRefs": [
+        "sC9-52",
+        "sC9-55"
+      ]
+    }
+  ]
+}

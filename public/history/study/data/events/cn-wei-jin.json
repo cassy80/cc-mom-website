@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-wei-jin",
+  "initial": [
+    "cn-wei-jin-three-kingdoms",
+    "cn-wei-jin-jin-unifies",
+    "cn-wei-jin-eastern-jin",
+    "cn-wei-jin-southern-economy",
+    "cn-wei-jin-fei-river",
+    "cn-wei-jin-northern-wei",
+    "cn-wei-jin-luoyang"
+  ],
+  "sources": {
+    "sA16-94": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第16课 三国鼎立 · 印第 94–95 页（原件 p099–p100）"
+    },
+    "sA17-98": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第17课 西晋的短暂统一和北方各族的内迁 · 印第 98 页（原件 p103）"
+    },
+    "sA18-102": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第18课 东晋南朝政治和江南地区开发 · 印第 102 页（原件 p107）"
+    },
+    "sA18-104": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第18课 东晋南朝政治和江南地区开发 · 印第 104–106 页（原件 p109–p111）"
+    },
+    "sA19-107": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第19课 北朝政治和北方民族大交融 · 印第 107–108 页（原件 p112–p113）"
+    },
+    "sA19-109": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第19课 北朝政治和北方民族大交融 · 印第 109–110 页（原件 p114–p115）"
+    },
+    "sA17-100": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第17课 西晋的短暂统一和北方各族的内迁 · 印第 100 页（原件 p105）"
+    },
+    "sA18-103": {
+      "title": "人民教育出版社《中国历史七年级上册》（2024年统编版）",
+      "locator": "第18课 东晋南朝政治和江南地区开发 · 印第 103 页（原件 p108）"
+    }
+  },
+  "events": [
+    {
+      "id": "cn-wei-jin-three-kingdoms",
+      "title": "魏、蜀汉、吴先后建立",
+      "label": "三国鼎立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 220
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 229
+        },
+        "qualifier": "时段为这三个政权的建国过程，三国并存另见年代带。"
+      },
+      "summary": "曹丕、刘备、孙权先后称帝，魏、蜀汉、吴形成并立格局。",
+      "curriculum": {
+        "lesson": "g7a-l16",
+        "points": [
+          "RJ-HIS-J-G7A-U04-K008",
+          "RJ-HIS-J-G7A-U04-K009",
+          "RJ-HIS-J-G7A-U04-K010",
+          "RJ-HIS-J-G7A-U04-K011"
+        ],
+        "caption": "七年级上册 · 第16课 三国鼎立"
+      },
+      "sourceRefs": [
+        "sA16-94"
+      ],
+      "layout": {
+        "wide": [
+          135,
+          67
+        ],
+        "compact": [
+          60,
+          42
+        ]
+      }
+    },
+    {
+      "id": "cn-wei-jin-jin-unifies",
+      "title": "西晋灭吴，完成统一",
+      "label": "西晋统一",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 280
+        },
+        "precision": "year"
+      },
+      "summary": "曹魏灭蜀后，司马炎建立西晋。西晋灭吴，结束三国鼎立。",
+      "curriculum": {
+        "lesson": "g7a-l17",
+        "points": [
+          "RJ-HIS-J-G7A-U04-K016"
+        ],
+        "caption": "七年级上册 · 第17课 西晋的短暂统一和北方各族的内迁"
+      },
+      "sourceRefs": [
+        "sA17-98"
+      ],
+      "layout": {
+        "wide": [
+          372,
+          62
+        ],
+        "compact": [
+          174,
+          45
+        ]
+      }
+    },
+    {
+      "id": "cn-wei-jin-eastern-jin",
+      "title": "司马睿建立东晋",
+      "label": "东晋建立",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 317
+        },
+        "precision": "year"
+      },
+      "summary": "西晋灭亡的次年，司马睿以建康为都建立东晋。",
+      "curriculum": {
+        "lesson": "g7a-l18",
+        "points": [
+          "RJ-HIS-J-G7A-U04-K025"
+        ],
+        "caption": "七年级上册 · 第18课 东晋南朝政治和江南地区开发"
+      },
+      "sourceRefs": [
+        "sA18-102"
+      ],
+      "layout": {
+        "wide": [
+          610,
+          78
+        ],
+        "compact": [
+          291,
+          48
+        ]
+      }
+    },
+    {
+      "id": "cn-wei-jin-southern-economy",
+      "title": "东晋南朝时期江南地区开发",
+      "label": "江南开发",
+      "kind": "episode",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 317
+        },
+        "precision": "range",
+        "end": {
+          "era": "CE",
+          "year": 589
+        },
+        "qualifier": "用东晋至南朝的时段标示长期变化。"
+      },
+      "summary": "北方人口南迁带来劳动力、技术和生产经验，江南原有自然条件和相对安定的环境也是开发的重要条件。",
+      "curriculum": {
+        "lesson": "g7a-l18",
+        "points": [
+          "RJ-HIS-J-G7A-U04-K033",
+          "RJ-HIS-J-G7A-U04-K034",
+          "RJ-HIS-J-G7A-U04-K035"
+        ],
+        "caption": "七年级上册 · 第18课 东晋南朝政治和江南地区开发"
+      },
+      "sourceRefs": [
+        "sA18-104"
+      ],
+      "layout": {
+        "wide": [
+          617,
+          183
+        ],
+        "compact": [
+          291,
+          138
+        ]
+      }
+    },
+    {
+      "id": "cn-wei-jin-fei-river",
+      "title": "东晋在淝水击败前秦",
+      "label": "淝水之战",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 383
+        },
+        "precision": "year"
+      },
+      "summary": "前秦试图攻取东晋。东晋取得胜利，前秦此后失去对北方的控制。",
+      "curriculum": {
+        "lesson": "g7a-l19",
+        "points": [
+          "RJ-HIS-J-G7A-U04-K039",
+          "RJ-HIS-J-G7A-U04-K040"
+        ],
+        "caption": "七年级上册 · 第19课 北朝政治和北方民族大交融"
+      },
+      "sourceRefs": [
+        "sA19-107"
+      ],
+      "layout": {
+        "wide": [
+          385,
+          182
+        ],
+        "compact": [
+          180,
+          136
+        ]
+      }
+    },
+    {
+      "id": "cn-wei-jin-northern-wei",
+      "title": "北魏统一北方",
+      "label": "北魏统一",
+      "kind": "turning-point",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 439
+        },
+        "precision": "year"
+      },
+      "summary": "鲜卑拓跋部建立的北魏兼并北方其他政权，结束十六国以来的分裂局面。",
+      "curriculum": {
+        "lesson": "g7a-l19",
+        "points": [
+          "RJ-HIS-J-G7A-U04-K041"
+        ],
+        "caption": "七年级上册 · 第19课 北朝政治和北方民族大交融"
+      },
+      "sourceRefs": [
+        "sA19-109"
+      ],
+      "layout": {
+        "wide": [
+          145,
+          197
+        ],
+        "compact": [
+          62,
+          145
+        ]
+      }
+    },
+    {
+      "id": "cn-wei-jin-luoyang",
+      "title": "北魏孝文帝迁都洛阳",
+      "label": "迁都洛阳",
+      "kind": "policy",
+      "date": {
+        "start": {
+          "era": "CE",
+          "year": 494
+        },
+        "precision": "year",
+        "qualifier": "沿用教材所列494年；迁都相关活动跨越多个年份。"
+      },
+      "summary": "孝文帝迁都洛阳，并在官员语言、服饰等方面推行改革，促进北方各族交流。",
+      "curriculum": {
+        "lesson": "g7a-l19",
+        "points": [
+          "RJ-HIS-J-G7A-U04-K042",
+          "RJ-HIS-J-G7A-U04-K043",
+          "RJ-HIS-J-G7A-U04-K044"
+        ],
+        "caption": "七年级上册 · 第19课 北朝政治和北方民族大交融"
+      },
+      "sourceRefs": [
+        "sA19-109"
+      ],
+      "layout": {
+        "wide": [
+          263,
+          307
+        ],
+        "compact": [
+          114,
+          235
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cn-wei-jin-three-kingdoms-to-jin-unifies",
+      "from": "cn-wei-jin-three-kingdoms",
+      "to": "cn-wei-jin-jin-unifies",
+      "type": "development",
+      "summary": "魏灭蜀、西晋代魏和西晋灭吴，构成从三国鼎立到西晋统一的主要政治过程。",
+      "sourceRefs": [
+        "sA16-94",
+        "sA17-98"
+      ]
+    },
+    {
+      "id": "cn-wei-jin-jin-unifies-to-eastern-jin",
+      "from": "cn-wei-jin-jin-unifies",
+      "to": "cn-wei-jin-eastern-jin",
+      "type": "sequence",
+      "summary": "西晋统一之后经历八王之乱等动荡，316年灭亡，次年东晋建立。",
+      "sourceRefs": [
+        "sA17-98",
+        "sA18-102",
+        "sA17-100"
+      ]
+    },
+    {
+      "id": "cn-wei-jin-eastern-jin-to-fei-river",
+      "from": "cn-wei-jin-eastern-jin",
+      "to": "cn-wei-jin-fei-river",
+      "type": "development",
+      "summary": "淝水之战发生于东晋时期，东晋抵挡了前秦的南下进攻。",
+      "sourceRefs": [
+        "sA18-102",
+        "sA19-107"
+      ]
+    },
+    {
+      "id": "cn-wei-jin-southern-economy-to-luoyang",
+      "from": "cn-wei-jin-southern-economy",
+      "to": "cn-wei-jin-luoyang",
+      "type": "coexistence",
+      "summary": "494年北魏迁洛阳时，南方处在南朝齐时期。两地社会变化在同时段展开。",
+      "sourceRefs": [
+        "sA18-104",
+        "sA19-109",
+        "sA18-103"
+      ],
+      "timing": {
+        "start": {
+          "era": "CE",
+          "year": 494
+        },
+        "precision": "year",
+        "qualifier": "北魏迁都时，南方处在南朝齐时期的江南开发过程中。"
+      }
+    },
+    {
+      "id": "cn-wei-jin-fei-river-to-northern-wei",
+      "from": "cn-wei-jin-fei-river",
+      "to": "cn-wei-jin-northern-wei",
+      "type": "sequence",
+      "summary": "淝水之战后北方重新分裂。数十年后北魏重新统一北方。",
+      "sourceRefs": [
+        "sA19-107",
+        "sA19-109"
+      ]
+    },
+    {
+      "id": "cn-wei-jin-northern-wei-to-luoyang",
+      "from": "cn-wei-jin-northern-wei",
+      "to": "cn-wei-jin-luoyang",
+      "type": "development",
+      "summary": "统一北方后，北魏孝文帝将都城由平城迁到洛阳，推进一系列改革。",
+      "sourceRefs": [
+        "sA19-109"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "cn-qin",
+  "initial": ["cn-qin-unification", "cn-qin-script-standard", "cn-qin-coin-standard", "cn-qin-measure-standard", "cn-qin-dazexiang", "cn-qin-ziying-surrender"],
+  "sources": {
+    "text52": {"ref": "textbook", "locator": "印第 52 页，第 9 课「秦灭六国」"},
+    "text54": {"ref": "textbook", "locator": "印第 54 页，第 9 课「巩固统一的措施」文字段"},
+    "text55coin": {"ref": "textbook", "locator": "印第 55 页，第 9 课「巩固统一的措施」货币段"},
+    "text55measure": {"ref": "textbook", "locator": "印第 55 页，第 9 课「巩固统一的措施」度量衡段"},
+    "text59": {"ref": "textbook", "locator": "印第 59 页，第 10 课「陈胜、吴广起义」"},
+    "text60": {"ref": "textbook", "locator": "印第 60 页，第 10 课张楚政权段"},
+    "text61": {"ref": "textbook", "locator": "印第 61 页，第 10 课「秦朝的灭亡」"},
+    "qin26": {"ref": "qin", "locator": "秦王政二十六年，灭齐、称帝及推行共同尺度和书写规范"},
+    "chen209rain": {"ref": "chen", "locator": "二世元年七月，赴戍遇雨及陈胜、吴广商议起事"},
+    "chen209chu": {"ref": "chen", "locator": "自大泽乡进至陈县、陈胜称王及张楚政权段"},
+    "gaoSurrender": {"ref": "gao", "locator": "汉元年十月，刘邦先至霸上，子婴在轵道旁投降"},
+    "banliang": {"ref": "money", "locator": "藏品 9/4，藏品断代、半两钱早期流通及秦始皇在位期间的标准化说明"},
+    "national": {"title": "中国国家博物馆《古代中国·秦汉时期》", "locator": "展览综述，统一措施、陈胜吴广起义及前 206 年秦被推翻的分期", "url": "https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail4.html"}
+  },
+  "events": [
+    {
+      "id": "cn-qin-unification", "title": "秦完成统一", "label": "秦完成统一", "kind": "turning-point",
+      "date": {"start": {"era": "BCE", "year": 221}, "precision": "year"},
+      "summary": "秦灭齐，完成对六国的兼并。秦王政称皇帝，都城设在咸阳。",
+      "curriculum": {"lesson": "l9", "points": ["RJ-HIS-J-G7A-U03-K001", "RJ-HIS-J-G7A-U03-K002"]},
+      "sourceRefs": ["text52", "qin26"], "layout": {"wide": [283, 193], "compact": [117, 133]}
+    },
+    {
+      "id": "cn-qin-script-standard", "title": "秦推行统一文字", "label": "统一文字", "kind": "policy",
+      "date": {"start": {"era": "BCE", "year": 221}, "precision": "year", "qualifier": "本纪列于二十六年，指政策记载，实际推行有过程。"},
+      "summary": "秦廷推行统一的书写规范，以小篆作为通行文字，方便政令传达和不同地区交流。",
+      "curriculum": {"lesson": "l9", "points": ["RJ-HIS-J-G7A-U03-K007"]},
+      "sourceRefs": ["text54", "qin26"], "layout": {"wide": [120, 106], "compact": [65, 48]}
+    },
+    {
+      "id": "cn-qin-coin-standard", "title": "秦推行半两钱标准", "label": "推行半两钱", "kind": "policy",
+      "date": {"start": {"era": "BCE", "year": 221}, "end": {"era": "BCE", "year": 210}, "precision": "range", "qualifier": "按秦统一后至秦始皇在位末年标示政策范围。"},
+      "summary": "秦廷以圆形方孔半两钱作为统一货币。半两钱在统一前已经存在，汉初仍有流通。",
+      "curriculum": {"lesson": "l9", "points": ["RJ-HIS-J-G7A-U03-K008"]},
+      "sourceRefs": ["text55coin", "banliang"], "layout": {"wide": [148, 277], "compact": [59, 202]}
+    },
+    {
+      "id": "cn-qin-measure-standard", "title": "秦推行统一度量衡", "label": "统一度量衡", "kind": "policy",
+      "date": {"start": {"era": "BCE", "year": 221}, "precision": "year", "qualifier": "本纪列于二十六年，指政策记载，实际推行有过程。"},
+      "summary": "秦廷统一长度、容量和重量的计量标准，使各地使用可对照的尺度。",
+      "curriculum": {"lesson": "l9", "points": ["RJ-HIS-J-G7A-U03-K009"]},
+      "sourceRefs": ["text55measure", "qin26"], "layout": {"wide": [323, 321], "compact": [131, 265]}
+    },
+    {
+      "id": "cn-qin-dazexiang", "title": "大泽乡起事", "label": "大泽乡起事", "kind": "turning-point", "tone": "cool",
+      "date": {"start": {"era": "BCE", "year": 209}, "precision": "year"},
+      "summary": "陈胜、吴广在大泽乡组织戍卒起事。队伍随后攻占多地，陈胜在陈县建立张楚政权。",
+      "curriculum": {"lesson": "l10", "points": ["RJ-HIS-J-G7A-U03-K016"]},
+      "sourceRefs": ["text59", "chen209rain", "chen209chu"], "layout": {"wide": [511, 139], "compact": [247, 97]}
+    },
+    {
+      "id": "cn-qin-ziying-surrender", "title": "子婴投降，秦廷失去统治", "label": "子婴投降", "kind": "turning-point",
+      "date": {"start": {"era": "BCE", "year": 207}, "precision": "year", "qualifier": "按教材的秦亡年份。《史记》用「汉元年十月」纪事。国家博物馆的展览综述将秦被推翻列为前 206 年。"},
+      "summary": "刘邦率军进入关中，秦王子婴在轵道旁投降。教材以此叙述秦朝灭亡。后来项羽进入咸阳是另一事件。",
+      "curriculum": {"lesson": "l10", "points": ["RJ-HIS-J-G7A-U03-K021"]},
+      "sourceRefs": ["text61", "gaoSurrender", "national"], "layout": {"wide": [658, 257], "compact": [284, 204]}
+    },
+    {
+      "id": "cn-qin-dazexiang-rain", "title": "赴戍队伍在大泽乡遇雨受阻", "label": "赴戍遇雨", "kind": "episode",
+      "date": {"start": {"era": "BCE", "year": 209}, "precision": "year", "qualifier": "《史记》记为秦二世元年七月，此处采用年份精度。"},
+      "summary": "按《史记》记载，戍卒前往渔阳途中遇雨，道路中断。陈胜、吴广估计无法如期到达，随后商议起事。",
+      "curriculum": {"lesson": "l10", "points": ["RJ-HIS-J-G7A-U03-K016"]},
+      "sourceRefs": ["text59", "chen209rain"], "layout": {"wide": [560, 42], "compact": [237, 32]}
+    },
+    {
+      "id": "cn-qin-zhangchu", "title": "陈胜在陈县建立张楚", "label": "建立张楚", "kind": "episode",
+      "date": {"start": {"era": "BCE", "year": 209}, "precision": "year"},
+      "summary": "大泽乡起事队伍进入陈县后，陈胜在当地拥立下称王，建立张楚政权。",
+      "curriculum": {"lesson": "l10", "points": ["RJ-HIS-J-G7A-U03-K018"]},
+      "sourceRefs": ["text60", "chen209chu"], "layout": {"wide": [498, 302], "compact": [254, 267]}
+    }
+  ],
+  "edges": [
+    {"id": "cn-qin-unification-script", "from": "cn-qin-unification", "to": "cn-qin-script-standard", "type": "policy-context", "summary": "各地原有不同写法。秦完成统一后推行共同书写规范，以适应跨地区治理和交流。", "sourceRefs": ["text54", "qin26"]},
+    {"id": "cn-qin-unification-coin", "from": "cn-qin-unification", "to": "cn-qin-coin-standard", "type": "policy-context", "summary": "列国原有不同货币。秦廷在统一后把已有的秦半两钱推为统一货币标准。", "sourceRefs": ["text55coin", "banliang"]},
+    {"id": "cn-qin-unification-measure", "from": "cn-qin-unification", "to": "cn-qin-measure-standard", "type": "policy-context", "summary": "不同地区原有的尺度、容积和重量标准有差异。秦廷在统一后推广共同尺度。", "sourceRefs": ["text55measure", "qin26"]},
+    {"id": "cn-qin-unification-dazexiang", "from": "cn-qin-unification", "to": "cn-qin-dazexiang", "type": "sequence", "summary": "秦完成统一在前 221 年，大泽乡起事在前 209 年。这条线标示两个事件的先后。", "sourceRefs": ["text52", "text59"]},
+    {"id": "cn-qin-dazexiang-surrender", "from": "cn-qin-dazexiang", "to": "cn-qin-ziying-surrender", "type": "sequence", "summary": "大泽乡起事在子婴投降之前。其间多支反秦力量参与，教材在秦亡段另述项羽与刘邦的行动。", "sourceRefs": ["text59", "text61", "gaoSurrender"]},
+    {"id": "cn-qin-rain-dazexiang", "from": "cn-qin-dazexiang-rain", "to": "cn-qin-dazexiang", "type": "reported-trigger", "summary": "按《史记》的叙事，雨阻和对误期后果的担忧促使陈胜、吴广商议起事。这是史料记载的契机，长期背景仍需结合其他依据理解。", "sourceRefs": ["text59", "chen209rain"]},
+    {"id": "cn-qin-dazexiang-zhangchu", "from": "cn-qin-dazexiang", "to": "cn-qin-zhangchu", "type": "development", "summary": "《史记》记载同一支起事队伍在进至陈县后，陈胜称王，政权号张楚。", "sourceRefs": ["text60", "chen209chu"]}
+  ]
+}
