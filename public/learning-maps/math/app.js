@@ -30,7 +30,7 @@ if(['q-facing','q-speed-sum','q-meeting-time'].includes(t.id)){const host=docume
 function selectTopic(id,center=false){if(unified&&metaById.get(id)?.kind==='theme'&&metaById.get(id)?.filter){id=topics.find(t=>t.parent===id)?.id||id;}if(!byId.has(id)&&!(unified&&metaById.has(id)))return;if(unified&&!inFilter(atlasById.get(id),phase))setPhase('all');if(!mapIds.has(id)){location.href=topicHref(id,subject);return;}showView('map');selected=id;if(unified)space.reveal();history.replaceState(null,'','#'+encodeURIComponent(id));draw();renderDetail();$('#inspector').scrollTop=0;$('#inspector').classList.add('open');if(center)centerNode(id);}
 function centerNode(id){space.focus(id);}
 function setZoom(next){scale=Math.max(.6,Math.min(unified?5:1.8,next));space.setZoom(scale);$('#zoom-value').textContent=Math.round(scale*100)+'%';$('#zoom-out').disabled=scale<=.6;$('#zoom-in').disabled=scale>=(unified?5:1.8);}
-function showView(view){activeView=view;$('#home-view').hidden=view!=='home';$('#map-view').hidden=view!=='map';$('#plan-view').hidden=view!=='plan';for(const key of ['home','map','plan']){$(`#${key}-tab`).classList.toggle('active',view===key);$(`#${key}-tab`).setAttribute('aria-pressed',view===key);}if(view==='plan'){renderPlan();closeInspector();}else if(view==='map')setZoom(scale);else closeInspector();}
+function showView(view){activeView=view;$('#map-view').hidden=view!=='map';$('#plan-view').hidden=view!=='plan';for(const key of ['map','plan']){$(`#${key}-tab`).classList.toggle('active',view===key);$(`#${key}-tab`).setAttribute('aria-pressed',view===key);}if(view==='plan'){renderPlan();closeInspector();}else setZoom(scale);}
 function step(t,index){return `<div class="plan-step"><span class="step-number">${index+1}</span><div class="plan-step-content"><button data-topic="${t.id}">${t.name} ↗</button><p>${t.activity} <span>约 ${t.minutes} 分钟</span></p><label class="sr-only" for="plan-status-${t.id}-${index}">${t.name}的学习状态</label><select aria-label="${t.name}的学习状态" data-state="${t.id}">${Object.entries(statusLabels).map(([k,l])=>`<option value="${k}" ${state.status[t.id]===k?'selected':''}>${l}</option>`).join('')}</select></div></div>`;}
 function renderPlan(){const done=topics.filter(t=>state.status[t.id]==='mastered').length;$('#plan-view').innerHTML=`<div class="plan-heading"><div><h2>把下一次陪学，安排得简单一点</h2><p>${state.plan.length} 个学习目标 · 已记录掌握 ${done} / ${topics.length} 个知识点</p></div><div class="plan-actions"><button class="secondary" id="export">导出备份</button><button class="secondary" id="import">导入备份</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></div>${!storageOK?'<p class="storage-warning">当前浏览器无法保存，关闭前请导出备份。</p>':''}${state.plan.length?`<div class="plan-list">${state.plan.map(id=>{const t=byId.get(id),route=suggestedRoute(id,state.status),first=route.slice(0,3),rest=route.slice(3);return `<article class="plan-item"><div class="plan-item-header"><div><h3>${t.name}</h3><p>参考 ${t.age} 岁 · ${({arithmetic:'数与代数',quantity:'数量关系',geometry:'图形与几何',statistics:'统计与概率',practice:'综合与实践'}[t.subject]||'分数与相关基础')}</p></div><button class="remove-plan" data-remove="${id}" aria-label="移除${t.name}学习目标">移除目标</button></div><div class="plan-item-body">${route.length?`<p>先从未掌握的相关基础开始。下面每项可安排一次陪学，已掌握的内容会自动跳过。</p>${first.map(step).join('')}${rest.length?`<details><summary>查看后续 ${rest.length} 项活动</summary><div>${rest.map((t,i)=>step(t,i+3)).join('')}</div></details>`:''}`:'<div class="plan-done">这个目标和图中的相关基础都已标记掌握。换一个生活情境，再听听孩子的解释吧。</div>'}</div></article>`;}).join('')}</div>`:'<div class="plan-empty"><h3>先选一个孩子正在接触的知识点</h3><p>回到地图，点击「加入陪学计划」。这里会整理相关基础与家庭活动，一次做一点就好。</p><button class="primary" id="back-map">去地图选一个知识点</button></div>'}<p class="plan-storage">记录仅保存在当前浏览器。备份包含学习状态和目标，可带到另一台设备。导入会合并目标，并以备份中的同名知识点状态为准。</p>`;
  $('#back-map')?.addEventListener('click',()=>showView('map'));
@@ -66,7 +66,7 @@ window.addEventListener('resize',()=>{if(activeView==='map')setZoom(scale);});
 window.addEventListener('storage',e=>{if(e.key===KEY){try{state=normalizeState(JSON.parse(e.newValue));updateCount();draw();renderDetail();if(activeView==='plan')renderPlan();}catch{}}});
 updateCount();draw();renderDetail();setZoom(1);
 
-function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}if(id==='plan')showView('plan');else if(mapIds.has(id))selectTopic(id,true);else if(id==='map')showView('map');else showView(new URLSearchParams(location.search).has('filter')?'map':'home');}
+function followHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}if(id==='plan')showView('plan');else if(mapIds.has(id))selectTopic(id,true);else showView('map');}
 if(unified){const filter=new URLSearchParams(location.search).get('filter');if(['A','G','S','P','fraction','quantity'].includes(filter))setPhase(filter);}
 followHash();window.addEventListener('hashchange',followHash);
 
@@ -89,24 +89,6 @@ $('#question-form').onsubmit=e=>{
  box.scrollIntoView({block:'start',behavior:'instant'});
  box.querySelectorAll('[data-question-topic]').forEach(button=>button.onclick=()=>{questionDialog.close();showView('map');setPhase('all');selectTopic(button.dataset.questionTopic,true);});
 };
-
-// Parent-facing entry points reuse the existing map and question finder.
-$('#home-tab').onclick=()=>{history.replaceState(null,'',location.pathname+location.search);showView('home');};
-$('#entry-map').onclick=()=>{history.replaceState(null,'','#map');showView('map');};
-$('#entry-question').onclick=()=>$('#question-open').click();
-const knowledgeDialog=$('#knowledge-dialog');
-$('#entry-search').onclick=()=>{knowledgeDialog.showModal();$('#knowledge-search').focus();};
-$('#knowledge-close').onclick=()=>knowledgeDialog.close();
-function searchKnowledge(){
- const q=$('#knowledge-search').value.trim(),box=$('#knowledge-results');
- if(!q){box.innerHTML='<p>输入关键词，或点击上面的常用知识点。</p>';return;}
- const matches=[...topics,...metaNodes.filter(t=>t.kind==='theme')].filter(t=>t.name.includes(q)||t.description.includes(q)).slice(0,16);
- box.innerHTML=matches.length?matches.map(t=>`<button class="knowledge-result" data-knowledge="${t.id}"><strong>${escape(t.name)}</strong><small>${t.kind?'主题范围':escape(t.age)+' 岁 · 参考年龄'}</small><span aria-hidden="true">→</span></button>`).join(''):'<p>暂时没有匹配结果。试试更短的关键词，例如「面积」，也可以直接浏览地图。</p>';
- box.querySelectorAll('[data-knowledge]').forEach(b=>b.onclick=()=>{knowledgeDialog.close();setPhase('all');selectTopic(b.dataset.knowledge,true);requestAnimationFrame(()=>centerNode(b.dataset.knowledge));});
-}
-$('#knowledge-search').addEventListener('input',searchKnowledge);
-$('#knowledge-search').addEventListener('keydown',e=>{if(e.key==='Enter')$('#knowledge-results button')?.click();});
-knowledgeDialog.querySelectorAll('[data-query]').forEach(b=>b.onclick=()=>{$('#knowledge-search').value=b.dataset.query;searchKnowledge();});
 
 import {setupPhotoQuestion} from './photo-question.js?v=photo-20260923';
 setupPhotoQuestion();
