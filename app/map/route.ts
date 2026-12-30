@@ -8,8 +8,8 @@ const mapHtml = path.join(process.cwd(), 'public', 'learning-maps', 'math', 'ind
 export async function GET() {
   const html = await readFile(mapHtml, 'utf8');
   const page = html
-    .replace('<head>', '<head><base href="/learning-maps/math/"><link rel="canonical" href="https://ccma-ai.com/map">')
-    .replace('class="brand" href="./"', 'class="brand" href="/map"');
+    .replace('class="brand" href="./"', 'class="brand" href="/map"')
+    .replace(/\b(src|href)="\.\/([^"]+)"/g, '$1="/learning-maps/math/$2"');
 
   return new Response(page, {
     headers: {

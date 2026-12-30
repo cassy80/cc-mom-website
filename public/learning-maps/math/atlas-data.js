@@ -1,4 +1,4 @@
-import {topics,quantityConnections,fractionTopics,quantityTopics} from './catalog.js';
+import {topics,quantityConnections,fractionTopics,quantityTopics} from './catalog.js?v=algebra-20261103';
 import {entries} from './overview-data.js';
 import {arrangeFunnel} from './funnel-layout.js';
 export const domains=[
@@ -8,7 +8,7 @@ export const domains=[
  {id:'P',name:'综合与实践',description:'在购物、时间安排、测量和项目活动中运用数学。',x:1010,y:710,color:'#e6cfab'}
 ];
 const palette=Object.fromEntries(domains.map(d=>[d.id,d.color]));
-const ready={A04:'fraction',A07:'quantity',...Object.fromEntries(entries.filter(e=>'GSP'.includes(e.id[0])).map(e=>[e.id,e.id[0]]))};
+const ready={A01:'A',A02:'A',A03:'A',A04:'fraction',A05:'A',A06:'A',A07:'quantity',A08:'A',A09:'A',...Object.fromEntries(entries.filter(e=>'GSP'.includes(e.id[0])).map(e=>[e.id,e.id[0]]))};
 const aLocations={A01:[150,140],A02:[450,540],A03:[175,290],A04:[295,230],A05:[125,410],A06:[700,135],A07:[640,260],A08:[790,355],A09:[790,190]};
 export const metaNodes=[...domains.map(d=>({...d,domain:d.id,kind:'domain',age:'6—12岁，按内容逐步深入'})),...entries.map(e=>{
  const domain=e.id[0],siblings=entries.filter(t=>t.id[0]===domain),i=siblings.indexOf(e),d=domains.find(d=>d.id===domain);
@@ -19,7 +19,7 @@ export const metaNodes=[...domains.map(d=>({...d,domain:d.id,kind:'domain',age:'
 const fractional=topics.filter(t=>!t.subject&&!['equal','division'].includes(t.id));
 const quantitative=topics.filter(t=>t.subject==='quantity');
 export const knowledgeNodes=topics.map(t=>{
- if(t.domain&&t.domain!=='A')return {...t,kind:'knowledge',x:0,y:0,color:palette[t.domain]};
+ if(t.domain)return {...t,kind:'knowledge',x:0,y:0,color:palette[t.domain]};
  const shared=['equal','division'].includes(t.id),list=t.subject==='quantity'?quantitative:fractional,index=list.indexOf(t),angle=index*2.3999632297;
  const radius=35+Math.sqrt(Math.max(0,index))*21;
  const x=shared?420+(t.id==='division'?68:0):(t.subject==='quantity'?620:300)+Math.cos(angle)*radius;
@@ -33,6 +33,10 @@ export const themeConnections=[
  {from:'A04',to:'S04',kind:'connection',reason:'分数表示整体中的一部分，帮助理解百分数表示的比例；不要求先完成整个分数专题。'},
  {from:'A03',to:'S04',kind:'connection',reason:'小数与百分数可以表示同一比例，联系数据情境理解不同表示。'},
  {from:'A02',to:'S03',kind:'connection',reason:'平均分和除法经验帮助计算平均数，还需要理解一组数据的代表意义。'},
+ {from:'A05',to:'A04',kind:'connection',reason:'公因数与公倍数支持分数的约分、通分和异分母运算。'},
+ {from:'A06',to:'A02',kind:'connection',reason:'运算律、估算与检验帮助理解并灵活使用整数四则运算。'},
+ {from:'A08',to:'A07',kind:'connection',reason:'等式和方程可以把实际问题中的数量关系表达得更清楚。'},
+ {from:'A09',to:'G06',kind:'connection',reason:'比例和比例尺支持平面图、位置与实际距离之间的转换。'},
  {from:'G01',to:'G04',kind:'connection',reason:'辨认所研究的平面图形，结合面积单位理解测量与计算。'},
  {from:'G02',to:'G05',kind:'connection',reason:'认识立体的结构，帮助理解所占空间与容纳大小。'},
  {from:'G04',to:'G05',kind:'connection',reason:'底面积与层的累积可以帮助理解一些立体的体积。'},
@@ -40,6 +44,9 @@ export const themeConnections=[
  {from:'S02',to:'P05',kind:'connection',reason:'收集与整理数据可以支持节水、营养等真实生活任务。'}
 ];
 export const atlasEdges=[
+ {from:'d-fraction',to:'decimal',kind:'connection',reason:'用同一整体连接有限小数与分数的表示。'},
+ {from:'g-perimeter',to:'q-closed-interval',kind:'connection',reason:'先求一周长度，再根据间距计算封闭一圈的点数。'},
+ {from:'q-closed-interval',to:'q-price',kind:'connection',reason:'求出木桩数量后，用单价与数量计算费用。'},
  ...themeConnections,
  ...atlasNodes.filter(n=>n.parent).map(n=>({from:n.parent,to:n.id,kind:'contains'})),
  ...topics.flatMap(t=>t.prereqs.map(p=>({from:p,to:t.id,kind:'prerequisite'}))),

@@ -1,4 +1,4 @@
-import {topics as defaultTopics,byId,ancestors,descendants} from './catalog.js';
+import {topics as defaultTopics,byId,ancestors,descendants} from './catalog.js?v=algebra-20261103';
 import {position3D,project} from './space-math.js';
 const NS='http://www.w3.org/2000/svg';
 const colors={prepare:['#f0e8d8','#ffd6ca'],intro:['#ec6389','#ef91a7','#f65063'],develop:['#518aeb','#83a7d7','#a1cbe0','#3563ee'],calculate:['#5b70e8','#c9d7ed','#f1f0e9']};

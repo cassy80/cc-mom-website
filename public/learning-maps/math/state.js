@@ -1,4 +1,4 @@
-import {byId,statusLabels} from './catalog.js';
+import {byId,statusLabels} from './catalog.js?v=algebra-20261103';
 export const KEY='fraction-growth-map-v1';
 export function normalizeState(input){
  const state={version:1,status:{},plan:[]};

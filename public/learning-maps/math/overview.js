@@ -1,5 +1,5 @@
 import {entries} from './overview-data.js';
-import {byId,topicHref} from './catalog.js';
+import {byId,topicHref} from './catalog.js?v=algebra-20261103';
 const groups=[['A','数与代数','理解数，表达数量的联系'],['G','图形与几何','观察形状，感受空间与测量'],['S','统计与概率','用数据观察，用证据表达'],['P','综合与实践','在真实生活里，把数学用起来']];
 const ready={A04:{href:'fraction.html',count:27},A07:{href:'quantity.html',count:20}};
 const dialog=document.querySelector('#topic-dialog');
