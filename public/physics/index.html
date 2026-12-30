@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <base href="/physics/" />
+  <link rel="canonical" href="https://ccma-ai.com/physics" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>魔法物理实验书 · CC妈育见AI</title>
+  <link rel="stylesheet" href="./styles.css?v=29" />
+</head>
+<body>
+  <!-- ==================== TOP BAR ==================== -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand-title">
+        <span class="brand-badge">⚡</span>
+        <div>
+          魔法物理实验书
+          <span class="brand-sub">CC妈育见AI · 初中物理 3D 互动实验室</span>
+        </div>
+      </div>
+      <button class="pill-btn" id="backDeskBtn" style="display:none;">📕 合上封面</button>
+    </div>
+
+    <div class="topbar-center">
+      <span class="dot"></span>
+      <span id="breadcrumbText">物理实验桌 · 点击精装实验书直接翻开</span>
+    </div>
+
+    <div class="topbar-right">
+      <a class="brand-chip" href="/" style="text-decoration:none;" title="返回 CC妈育见AI 官网">← CC妈育见AI</a>
+      <button class="icon-pill" id="muteBtn" title="开启或关闭轻量音效">🔊 音效开</button>
+    </div>
+  </header>
+
+  <main class="viewport">
+    <!-- ==================== SCENE 1: SUNLIT PHYSICS LAB DESK & HARDCOVER JOURNAL ==================== -->
+    <section class="desk-scene" id="deskScene">
+      <!-- Subtle tactile physics lab props on the oak desk -->
+      <div class="desk-props" aria-hidden="true">
+        <!-- Brass ruler (top-left) -->
+        <svg class="desk-prop prop-ruler" viewBox="0 0 80 340">
+          <rect x="8" y="8" width="64" height="324" rx="6" fill="#dfb96d" stroke="#b58d3e" stroke-width="2"/>
+          <rect x="14" y="14" width="52" height="312" rx="3" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+          <g stroke="#6c501d" stroke-width="1.6">
+            <line x1="8" y1="36" x2="30" y2="36"/><line x1="8" y1="54" x2="22" y2="54"/>
+            <line x1="8" y1="72" x2="30" y2="72"/><line x1="8" y1="90" x2="22" y2="90"/>
+            <line x1="8" y1="108" x2="30" y2="108"/><line x1="8" y1="126" x2="22" y2="126"/>
+            <line x1="8" y1="144" x2="30" y2="144"/><line x1="8" y1="162" x2="22" y2="162"/>
+            <line x1="8" y1="180" x2="30" y2="180"/><line x1="8" y1="198" x2="22" y2="198"/>
+            <line x1="8" y1="216" x2="30" y2="216"/><line x1="8" y1="234" x2="22" y2="234"/>
+            <line x1="8" y1="252" x2="30" y2="252"/><line x1="8" y1="270" x2="22" y2="270"/>
+            <line x1="8" y1="288" x2="30" y2="288"/><line x1="8" y1="306" x2="22" y2="306"/>
+          </g>
+          <circle cx="48" cy="36" r="6" fill="#e5d4bb" stroke="#b58d3e" stroke-width="1.5"/>
+        </svg>
+
+        <!-- Physics formula sticky note (top-right) -->
+        <div class="desk-prop prop-note">
+          <b>📌 实验备忘卡</b>
+          I = U / R<br/>
+          P = U · I = I²R<br/>
+          1/u + 1/v = 1/f<br/>
+          F浮 = ρ液 g V排
+        </div>
+
+        <!-- Dry cell battery (bottom-left) -->
+        <svg class="desk-prop prop-battery" viewBox="0 0 150 76">
+          <rect x="14" y="16" width="112" height="44" rx="8" fill="#2c6eb8" stroke="#1d4d85" stroke-width="2"/>
+          <rect x="14" y="16" width="38" height="44" rx="8" fill="#dfb053"/>
+          <rect x="126" y="29" width="10" height="18" rx="3" fill="#cfd6de" stroke="#8a96a3" stroke-width="1.5"/>
+          <text x="84" y="44" text-anchor="middle" fill="#fff" font-size="14" font-weight="800" font-family="monospace">1.5V</text>
+          <text x="116" y="43" text-anchor="middle" fill="#fff" font-size="15" font-weight="800">+</text>
+        </svg>
+
+        <!-- Convex magnifier glass (bottom-right) -->
+        <svg class="desk-prop prop-magnifier" viewBox="0 0 180 180">
+          <line x1="118" y1="118" x2="164" y2="164" stroke="#6c4d2d" stroke-width="16" stroke-linecap="round"/>
+          <line x1="118" y1="118" x2="164" y2="164" stroke="#8c673f" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="74" cy="74" r="54" fill="rgba(182, 236, 255, 0.32)" stroke="#cfa352" stroke-width="9"/>
+          <path d="M46,48 A40,40 0 0,1 86,36" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- Centerpiece: Tactile Hardcover Journal -->
+      <div class="desk-stage">
+        <div class="desk-badge-tip">
+          <span class="dot-pulse"></span>
+          <span>点击桌上的精装《魔法物理实验书》，翻开并立起 3D 互动实验室</span>
+        </div>
+
+        <div class="journal-wrap" id="journalCover" title="点击翻开《魔法物理实验书》">
+          <!-- True 3D Volumetric Faces -->
+          <div class="book3d-back"></div>
+          <div class="book3d-spine"><span>魔法物理实验书</span></div>
+          <div class="book3d-pages-right"></div>
+          <div class="book3d-pages-top"></div>
+          <div class="book3d-pages-bottom"></div>
+          <div class="journal-ribbon"></div>
+
+          <!-- Inner directory base revealed after 3 leaves flip -->
+          <div class="journal-pages-base">
+            <div class="leaf-tag">DIRECTORY · 全书目录</div>
+            <div class="leaf-title">10 大知识模块 · 100 个实验计划</div>
+            <div style="font-size:12px;color:#7a8896;margin-top:4px;">运动 · 声学 · 光学 · 热学 · 密度 · 力学 · 压强 · 机械 · 电学 · 电磁</div>
+          </div>
+
+          <!-- 3 Real Turning Inner Paper Leaves (cascade flip!) -->
+          <div class="book3d-leaf book3d-leaf-3">
+            <div class="leaf-front">
+              <div class="leaf-tag">OPTICS · 光影秘境</div>
+              <div class="leaf-title">凸透镜成像与光路</div>
+              <div class="leaf-formula">1 / u + 1 / v = 1 / f</div>
+            </div>
+            <div class="leaf-back">正在翻至全书目录…</div>
+          </div>
+
+          <div class="book3d-leaf book3d-leaf-2">
+            <div class="leaf-front">
+              <div class="leaf-tag">ELECTRICITY · 电学工坊</div>
+              <div class="leaf-title">欧姆定律与串并联</div>
+              <div class="leaf-formula">I = U / R</div>
+            </div>
+            <div class="leaf-back">3D 互动实验室</div>
+          </div>
+
+          <div class="book3d-leaf book3d-leaf-1">
+            <div class="leaf-front">
+              <div class="leaf-tag">TITLE PAGE · 扉页</div>
+              <div class="leaf-title">魔法物理实验书</div>
+              <div style="font-size:12px;color:#6c7b8a;margin-top:6px;">动手旋转 · 实时调节 · 亲眼看见物理规律</div>
+            </div>
+            <div class="leaf-back">CC妈育见AI 出品</div>
+          </div>
+
+          <!-- Hinged 3D Front Hardcover -->
+          <div class="book3d-cover-front">
+            <div class="journal-cover-face">
+              <div class="journal-gold-frame">
+                <span class="journal-corner tr"></span>
+                <span class="journal-corner br"></span>
+
+                <div class="jc-kicker">CC妈育见AI · 3D PHYSICS LAB</div>
+
+                <div class="jc-emblem">
+                  <svg width="64" height="64" viewBox="0 0 60 60" fill="none">
+                    <ellipse cx="30" cy="30" rx="24" ry="9" stroke="#e8c67c" stroke-width="1.8" transform="rotate(30 30 30)"/>
+                    <ellipse cx="30" cy="30" rx="24" ry="9" stroke="#e8c67c" stroke-width="1.8" transform="rotate(-30 30 30)"/>
+                    <ellipse cx="30" cy="30" rx="24" ry="9" stroke="#e8c67c" stroke-width="1.8" transform="rotate(90 30 30)"/>
+                    <circle cx="30" cy="30" r="4.8" fill="#fff3cf"/>
+                  </svg>
+                </div>
+
+                <div>
+                  <div class="jc-title">魔法物理实验书</div>
+                  <div class="jc-sub">初中物理 · 3D 互动实验室</div>
+                  <div class="jc-plan">10 大知识模块 · 100 个实验计划</div>
+                  <div class="jc-live-pill" id="coverLivePill">已上线 33 / 100 个 3D 实验 · 持续更新</div>
+                </div>
+
+                <div class="jc-open-btn">翻开实验书 →</div>
+                <div class="jc-foot">CC妈育见AI · 探索看不见的物理世界</div>
+              </div>
+            </div>
+            <div class="journal-cover-inside"></div>
+          </div>
+        </div>
+
+        <div class="desk-footer-note">
+          鼠标移动感受精装封面立体光影 · 点击封面任意位置即可翻开
+        </div>
+        <button class="skip-anim-btn" id="skipIntroBtn">跳过开场，直达 100 实验目录 →</button>
+      </div>
+      <div class="magic-particles" id="magicParticles"></div>
+    </section>
+
+    <!-- ==================== SCENE 2: OPEN DOUBLE-PAGE BOOK ==================== -->
+    <section class="book-scene" id="bookScene">
+      <div class="book-shell" id="bookShell">
+        <div class="book-page left-page" id="leftPage"></div>
+        <div class="book-page right-page" id="rightPage"></div>
+        <div class="book-spine"></div>
+
+        <!-- 3D Page Turn Flipper -->
+        <div class="page-flipper" id="pageFlipper">
+          <div class="flipper-front"></div>
+          <div class="flipper-back"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book bottom navigation dock -->
+    <nav class="book-dock hidden" id="bookDock">
+      <button class="dock-btn" id="prevPageBtn">◀ 上一页</button>
+      <div class="dock-sep"></div>
+      <button class="dock-btn dock-tab active" data-page="0">100 实验目录</button>
+      <select class="dock-btn" id="dockPageSelect" style="cursor:pointer;padding-right:10px;max-width:200px;"></select>
+      <div class="dock-sep"></div>
+      <button class="dock-btn" id="nextPageBtn">下一页 ▶</button>
+      <button class="dock-btn cta-green" id="dockOpen3DBtn" style="display:none;">▲ 立起 3D 立体实验</button>
+    </nav>
+
+    <!-- ==================== SCENE 3: 3D POP-UP STAGE & LEFT INQUIRY PANEL ==================== -->
+    <section class="popup-overlay" id="popupOverlay">
+      <!-- Left 3-Step Inquiry Drawer -->
+      <aside class="inquiry-panel">
+        <div class="panel-head">
+          <h3 id="panelTitle">欧姆定律 · 3 步探究</h3>
+          <small id="panelSub">电学篇 · 专题 01 · 3D 立体实验台</small>
+        </div>
+
+        <div class="step-tabs">
+          <button class="step-tab" data-step="1"><span>步骤 1</span>先猜一猜</button>
+          <button class="step-tab active" data-step="2"><span>步骤 2</span>动手探究</button>
+          <button class="step-tab" data-step="3"><span>步骤 3</span>规律视角</button>
+        </div>
+
+        <div class="panel-body" id="panelBody"></div>
+      </aside>
+
+      <!-- Three.js 3D Stage -->
+      <div id="three-container"></div>
+      <div class="labels-layer" id="labelsLayer"></div>
+
+      <!-- 3 Scientific Observation Perspectives Bar (Ohm V2.0 Flagship) -->
+      <div class="perspective-bar" id="perspectiveBar" style="display:none;">
+        <button class="persp-btn active" data-persp="real">🔬 真实实验</button>
+        <button class="persp-btn" data-persp="micro">⚛️ 微观透视</button>
+        <button class="persp-btn" data-persp="law">📐 物理规律</button>
+      </div>
+      <div class="micro-note-pill" id="microNotePill">⚛️ 科学示意：蓝色粒子表示定向移动电荷，红橙微粒表示电阻晶格热振动</div>
+      <div class="law-hud-card" id="lawHudCard"></div>
+
+      <!-- 3D Stage Bottom Dock -->
+      <div class="stage-dock">
+        <span class="dock-hint">拖转 3D 旋钮 / 拖拽旋转 / 滚轮缩放</span>
+        <div class="dock-sep"></div>
+        <div id="cameraPresets" style="display:flex;gap:5px;"></div>
+        <div class="dock-sep"></div>
+        <button class="dock-btn" id="slowMoBtn" title="切换慢放/暂停">▶ 正常</button>
+        <button class="dock-btn" id="toggleLabelsBtn">隐藏标注</button>
+        <button class="dock-btn" id="livestreamBtn" title="隐藏侧边栏与标签，适合直播/录屏">📺 直播全屏</button>
+        <button class="dock-btn close-book" id="closePopupBtn">合回书页</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast-box"></div>
+
+  <script src="./lib/three.min.js"></script>
+  <script src="./js/catalog-100.js?v=27"></script>
+  <script src="./js/audio-fx.js?v=14"></script>
+  <script src="./js/physics-core.js?v=25"></script>
+  <script src="./js/lab-kit-3d.js?v=13"></script>
+  <script src="./js/map-3d.js?v=12"></script>
+  <script src="./js/book-data.js?v=27"></script>
+  <script src="./js/book-data-em.js?v=12"></script>
+  <script src="./js/book-data-batch2.js?v=12"></script>
+  <script src="./js/book-data-batch3.js?v=12"></script>
+  <script src="./js/book-data-batch4.js?v=19"></script>
+  <script src="./js/book-data-batch5.js?v=23"></script>
+  <script src="./js/scene-3d.js?v=16"></script>
+  <script src="./js/scenes-em-3d.js?v=15"></script>
+  <script src="./js/scenes-batch2-3d.js?v=17"></script>
+  <script src="./js/scenes-batch3-3d.js?v=18"></script>
+  <script src="./js/scenes-batch4-3d.js?v=22"></script>
+  <script src="./js/scenes-batch5-3d.js?v=26"></script>
+  <script src="./js/panels-em.js?v=15"></script>
+  <script src="./js/panels-batch2.js?v=17"></script>
+  <script src="./js/panels-batch3.js?v=18"></script>
+  <script src="./js/panels-batch4.js?v=22"></script>
+  <script src="./js/panels-batch5.js?v=26"></script>
+  <script src="./js/app.js?v=27"></script>
+</body>
+</html>
