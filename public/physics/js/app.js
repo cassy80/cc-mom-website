@@ -1254,7 +1254,7 @@
       } else if (targetPage !== null && !isNaN(Number(targetPage))) {
         const pNum = Math.max(0, Math.min(BOOK_PAGES.length - 1, Number(targetPage)));
         openBook(pNum, true);
-      } else if (hash === 'toc') {
+      } else {
         openBook(0, true);
       }
     } catch (_) {}
