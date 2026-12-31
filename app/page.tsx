@@ -1,267 +1,330 @@
-import Navbar from '@/components/navbar';
-import Footer from '@/components/footer';
-import Hero from '@/components/hero';
-import FeatureCard from '@/components/feature-card';
-import ArticleCard from '@/components/article-card';
-import ToolsGrid from '@/components/tools-grid';
+import type { Metadata } from 'next';
+import './home-lab.css';
+
+export const metadata: Metadata = {
+  title: 'CC妈育见AI · AI互动学习实验室',
+  description: '跟着CC妈探索历史时空博物馆、魔法物理实验书和小学数学知识地图。',
+  alternates: { canonical: 'https://ccma-ai.com/' },
+};
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background">
-      {/* 导航栏 */}
-      <Navbar />
-
-      {/* Hero区域 */}
-      <Hero />
-
-      {/* 核心内容区块 */}
-      <section id="learning-tools" className="scroll-mt-20 py-16 px-4 bg-background-alt">
-        <div className="container-content">
-          {/* 标题 - 优化设计 */}
-          <div className="text-center mb-16">
-            <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-6">
-              从这里开始探索
-            </h2>
-            <p className="text-foreground-muted max-w-2xl mx-auto text-lg leading-relaxed">
-              认识CC妈，阅读实战分享，体验历史博物馆、学习地图与数学益智游戏
+    <div className="ccma-home">
+      <a className="skip" href="#learning-tools">
+        跳到产品展示
+      </a>
+      <header>
+        <div className="wrap bar">
+          <a className="brand" href="#top">
+            <span>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-36 12 12)">
+                </ellipse>
+                <ellipse cx="12" cy="12" rx="4" ry="10" transform="rotate(-36 12 12)">
+                </ellipse>
+                <circle cx="12" cy="12" r="1" fill="currentColor">
+                </circle>
+              </svg>
+            </span>
+            CC妈育见AI
+          </a>
+          <nav aria-label="主导航">
+            <a href="#learning-tools">
+              AI学习工具
+            </a>
+            <a href="#course">
+              实战课程
+            </a>
+            <a href="/about">
+              关于我
+            </a>
+          </nav>
+        </div>
+      </header>
+      <main id="top" className="wrap">
+        <section className="hero">
+          <div>
+            <span className="eyebrow">
+              AI × EDUCATION
+            </span>
+            <h1>
+              用AI，重新想象孩子的学习方式
+            </h1>
+            <p>
+              一个妈妈的AI教育实验室，让学习从被动接受走向主动探索。
             </p>
           </div>
-
-          {/* 核心内容卡片 - 使用新配色 */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <FeatureCard
-              title="关于我"
-              description="了解CC妈的教育背景、专业认证和AI教育实践历程"
-              icon="👩‍🏫"
-              href="/about"
-              stats={{
-                label: "个人介绍",
-                value: "认识CC妈"
-              }}
-            />
-            <FeatureCard
-              title="小红书精选"
-              description="精选高点赞笔记，涵盖AI教学工具、ChatGPT应用等"
-              icon="📱"
-              href="/xiaohongshu"
-              stats={{
-                label: "精选内容",
-                value: "50+篇"
-              }}
-            />
-            <FeatureCard
-              title="原创文章"
-              description="深度分析AI+教育趋势，分享实践经验和方法论"
-              icon="✍️"
-              href="/articles"
-              stats={{
-                label: "原创文章",
-                value: "8篇"
-              }}
-            />
-            <FeatureCard
-              title="英语学习"
-              description="AI错题分析、趣味单词游戏、科学复习系统"
-              icon="📚"
-              href="/english"
-              stats={{
-                label: "学习工具",
-                value: "3个"
-              }}
-            />
-            <FeatureCard
-              title="游戏空间"
-              description="寓教于乐的益智游戏，培养孩子的逻辑思维和心算能力"
-              icon="🎮"
-              href="/games"
-              stats={{
-                label: "益智游戏",
-                value: "1个"
-              }}
-            />
-            <FeatureCard
-              title="历史时空博物馆"
-              description="穿越五千年，在朝代、地图、人物与古人生活中探索中国历史"
-              icon="🏛️"
-              href="/history"
-              fullPage
-              actionLabel="进入博物馆"
-              stats={{
-                label: "互动探索",
-                value: "六大主题"
-              }}
-            />
-            <FeatureCard
-              title="小学数学知识地图"
-              description="按主题探索小学数学，查找知识点和它们之间的联系"
-              icon="🗺️"
-              href="/map"
-              fullPage
-              actionLabel="打开数学地图"
-            />
-            <FeatureCard
-              title="魔法物理实验书"
-              description="初中物理 3D 互动实验室，亲手操作立体实验，探索看不见的物理世界"
-              icon="⚡"
-              href="/physics"
-              fullPage
-              actionLabel="翻开实验书"
-              stats={{
-                label: "3D 互动实验",
-                value: "33个已上线"
-              }}
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* AI+教育优势 */}
-      <section className="py-24 px-4 bg-background">
-        <div className="container-content">
-          <div className="text-center mb-16">
-            <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-6">
-              AI 赋能教育的四大维度
+          <figure className="family">
+            <img className="family-photo" src="/images/cc-mom-hero-avatar.jpg" width="720" height="801" alt="CC妈和孩子的合影" />
+            <figcaption>
+              CC妈育见AI
+            </figcaption>
+          </figure>
+        </section>
+        <section id="learning-tools">
+          <div className="heading">
+            <h2>
+              AI互动学习实验室
             </h2>
-            <p className="text-foreground-muted max-w-2xl mx-auto text-lg leading-relaxed">
-              从理论到实践，从工具到方法，全方位助力教育创新
-            </p>
+            <small>
+              持续更新
+            </small>
           </div>
-
-          <div className="grid md:grid-cols-2 gap-8">
-            {/* 维度1 */}
-            <div className="bg-white border border-border rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
-              <div className="flex items-start gap-4">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-primary to-brand-primary-light flex items-center justify-center flex-shrink-0 shadow-lg">
-                  <span className="text-3xl">⚡</span>
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-3">
-                    效能跨越：从"体力消耗"到"逻辑管理"
-                  </h3>
-                  <div className="space-y-2 text-sm text-foreground-muted">
-                    <p><strong className="text-foreground">现状：</strong>摆脱辅导作业时的"鸡飞狗跳"与机械重复。</p>
-                    <p><strong className="text-foreground">AI价值：</strong>每天系统性节省 2-3 小时低效时间，让家长和孩子把精力从"刷题"转向"策略与复盘"。</p>
-                  </div>
-                </div>
+          <div className="products">
+            <a className="product history" href="/history">
+              <div className="visual">
+                <img src="/home-lab/history-480.webp" srcSet="/home-lab/history-480.webp 480w, /home-lab/history-960.webp 960w" sizes="(max-width:760px) 94vw,(max-width:1350px) 31vw,400px" width="960" height="640" alt="鎏金星轨下的古代宫殿与朝代时间轴" />
+                <i className="dust" aria-hidden="true">
+                </i>
               </div>
-            </div>
-
-            {/* 维度2 */}
-            <div className="bg-white border border-border rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
-              <div className="flex items-start gap-4">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-secondary to-brand-secondary-light flex items-center justify-center flex-shrink-0 shadow-lg">
-                  <span className="text-3xl">🎯</span>
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-3">
-                    认知破局：每个孩子都有专属的"私教级"外挂
-                  </h3>
-                  <div className="space-y-2 text-sm text-foreground-muted">
-                    <p><strong className="text-foreground">现状：</strong>拒绝"一刀切"的进度焦虑，打破普娃与牛娃的信息差。</p>
-                    <p><strong className="text-foreground">AI价值：</strong>实时动态调整学习坡度。不再是冷冰冰的答案，而是 24 小时在线、能根据孩子理解力不断进化的"第二大脑"。</p>
-                  </div>
-                </div>
+              <div className="body">
+                <h3>
+                  历史时空博物馆
+                </h3>
+                <p>
+                  沿着朝代时间轴，走进古人的世界。
+                </p>
+                <span className="action">
+                  进入博物馆
+                  <b>
+                    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M5 12h14m-6-6 6 6-6 6">
+                      </path>
+                    </svg>
+                  </b>
+                </span>
               </div>
-            </div>
-
-            {/* 维度3 */}
-            <div className="bg-white border border-border rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
-              <div className="flex items-start gap-4">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-accent to-brand-accent-hover flex items-center justify-center flex-shrink-0 shadow-lg">
-                  <span className="text-3xl">💡</span>
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-3">
-                    角色重塑：从"被动接收者"变为"未来创造者"
-                  </h3>
-                  <div className="space-y-2 text-sm text-foreground-muted">
-                    <p><strong className="text-foreground">现状：</strong>害怕孩子被 AI 取代？最好的办法是学会调度它。</p>
-                    <p><strong className="text-foreground">AI价值：</strong>降低技术门槛，让 8 岁孩子也能"手搓"属于自己的程序。培养的是跨界整合力，而非单一的记忆技能。</p>
-                  </div>
-                </div>
+            </a>
+            <a className="product physics" href="/physics">
+              <div className="visual">
+                <img src="/home-lab/physics-v4-480.webp" srcSet="/home-lab/physics-v4-480.webp 480w, /home-lab/physics-v4-960.webp 960w" sizes="(max-width:760px) 94vw,(max-width:1350px) 31vw,400px" width="960" height="640" alt="孩子微笑观察书上的凸透镜聚光和电磁线圈实验" />
+                <i className="dust" aria-hidden="true">
+                </i>
               </div>
-            </div>
-
-            {/* 维度4 */}
-            <div className="bg-white border border-border rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
-              <div className="flex items-start gap-4">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-primary-dark to-brand-primary flex items-center justify-center flex-shrink-0 shadow-lg">
-                  <span className="text-3xl">🌍</span>
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-3">
-                    资源平权：用"指挥官思维"抹平教育鸿沟
-                  </h3>
-                  <div className="space-y-2 text-sm text-foreground-muted">
-                    <p><strong className="text-foreground">现状：</strong>顶级逻辑教育不再是少数人的特权。</p>
-                    <p><strong className="text-foreground">AI价值：</strong>将 20 年大厂商业逻辑与全球最先进的教育模型缝合。只要会正确提问，任何孩子都能站在"巨人的肩膀"上思考。</p>
-                  </div>
-                </div>
+              <div className="body">
+                <h3>
+                  魔法物理实验书
+                </h3>
+                <p>
+                  翻开立体实验书，亲手验证物理原理。
+                </p>
+                <span className="action">
+                  开始实验
+                  <b>
+                    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M5 12h14m-6-6 6 6-6 6">
+                      </path>
+                    </svg>
+                  </b>
+                </span>
               </div>
-            </div>
+            </a>
+            <a className="product math" href="/map">
+              <div className="visual">
+                <img src="/home-lab/math-v4-480.webp" srcSet="/home-lab/math-v4-480.webp 480w, /home-lab/math-v4-960.webp 960w" sizes="(max-width:760px) 94vw,(max-width:1350px) 31vw,400px" width="960" height="640" alt="分数、图形与几何、统计与概率在立体知识图谱中相连" />
+                <i className="dust" aria-hidden="true">
+                </i>
+              </div>
+              <div className="body">
+                <h3>
+                  小学数学知识地图
+                </h3>
+                <p>
+                  串起 148 个知识点，找到下一步学习方向。
+                </p>
+                <span className="action">
+                  探索地图
+                  <b>
+                    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M5 12h14m-6-6 6 6-6 6">
+                      </path>
+                    </svg>
+                  </b>
+                </span>
+              </div>
+            </a>
           </div>
-        </div>
-      </section>
-
-      {/* 常用工具 */}
-      <ToolsGrid />
-
-      {/* 最新推荐 */}
-      <section className="py-24 px-4 bg-background-alt">
-        <div className="container-content">
-          {/* 标题 - 优化设计 */}
-          <div className="flex items-center justify-between mb-16">
-            <div>
-              <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-3">
-                最新文章
-              </h2>
-              <p className="text-foreground-muted text-lg">
-                持续输出AI+教育领域的深度内容
-              </p>
-            </div>
-            <a
-              href="/articles"
-              className="hidden md:flex items-center gap-2 px-6 py-3 bg-brand-primary !text-white rounded-xl font-bold hover:bg-brand-primary-dark transition-all duration-300 group shadow-lg hover:shadow-xl"
-            >
-              查看全部
-              <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+        </section>
+        <section>
+          <h2>
+            更多AI学习工具
+          </h2>
+          <div className="tiles">
+            <a className="tile" href="/english">
+              <span className="symbol">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M2 5h12M8 2v3m4 0c-1 5-4 8-9 11m2-8c1 3 3 5 6 7m2 7 4-12 5 12m-7-4h5">
+                  </path>
+                </svg>
+              </span>
+              <div>
+                <h3>
+                  英语学习空间
+                </h3>
+                <p>
+                  从单词积累到科学复习
+                </p>
+              </div>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M5 12h14m-6-6 6 6-6 6">
+                </path>
+              </svg>
+            </a>
+            <a className="tile" href="/games">
+              <span className="symbol">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M8 6h8c3 0 4 2 5 6l1 4c.5 4-2 5-5 2l-2-2H9l-2 2c-3 3-5.5 2-5-2l1-4c1-4 2-6 5-6Z">
+                  </path>
+                  <path d="M5 11h5m-2.5-2.5v5M16 10h.1M18 12h.1">
+                  </path>
+                </svg>
+              </span>
+              <div>
+                <h3>
+                  益智游戏空间
+                </h3>
+                <p>
+                  在游戏中练习观察与推理
+                </p>
+              </div>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M5 12h14m-6-6 6 6-6 6">
+                </path>
               </svg>
             </a>
           </div>
-
-          {/* 文章列表 */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <ArticleCard
-              title="AI能帮老师做什么？5个实用场景分享"
-              excerpt="AI可以帮助老师完成备课辅助、个性化辅导、作业批改、学情分析和智能答疑，每天能节省2-3小时。"
-              date="2026-02-27"
-              readTime="5分钟"
-              category="AI教学"
-              href="/articles/ai-teaching-benefits"
-            />
-            <ArticleCard
-              title="如何用ChatGPT备课？完整指南"
-              excerpt="详细介绍使用ChatGPT备课的完整流程，包括提示词模板、最佳实践和注意事项。"
-              date="2026-02-25"
-              readTime="8分钟"
-              category="ChatGPT应用"
-              href="/articles/chatgpt-lesson-planning"
-            />
-            <ArticleCard
-              title="5个AI教学工具推荐"
-              excerpt="精选5个最适合教育场景的AI工具，详细介绍功能、价格和使用方法。"
-              date="2026-02-20"
-              readTime="6分钟"
-              category="工具测评"
-              href="/articles/ai-teaching-tools"
-            />
+        </section>
+        <section id="course">
+          <h2>
+            跟着CC妈学AI
+          </h2>
+          <div className="course">
+            <div>
+              <h3>
+                AI家长实战课
+              </h3>
+              <p>
+                学习工作台搭建教程
+              </p>
+            </div>
+            <div className="course-links">
+              <a className="course-shop" href="https://xhslink.com/m/83ZCFCTnLYP" target="_blank" rel="noopener noreferrer">
+                去小红书看课 ↗
+              </a>
+              {/* 微信店铺上线时，给下方入口添加 href 属性，按钮即会显示。 */}
+              <a className="course-shop wechat-shop" target="_blank" rel="noopener noreferrer">
+                去微信店铺看课 ↗
+              </a>
+              <a className="course-contact" href="/contact">
+                咨询课程
+              </a>
+            </div>
           </div>
-        </div>
-      </section>
-
-      {/* 页脚 */}
-      <Footer />
+        </section>
+        <section className="stories">
+          <a href="/about">
+            <h3>
+              关于我
+            </h3>
+            <p>
+              认识CC妈与她的家庭教育实践
+            </p>
+          </a>
+          <a href="/xiaohongshu">
+            <h3>
+              小红书精选
+            </h3>
+            <p>
+              看看日常陪学中的工具与发现
+            </p>
+          </a>
+          <a href="/articles">
+            <h3>
+              原创文章
+            </h3>
+            <p>
+              阅读AI教育实践记录与方法
+            </p>
+          </a>
+        </section>
+        <footer>
+          <div>
+            <strong>
+              CC妈育见AI
+            </strong>
+            <a href="/resources">
+              资源中心
+            </a>
+            <a href="/contact">
+              联系我
+            </a>
+          </div>
+          <details>
+            <summary>
+              常用AI工具与站点导航
+            </summary>
+            <div className="all">
+              <a href="https://www.doubao.com">
+                豆包 字节跳动出品的AI助手，易上手
+              </a>
+              <a href="https://chat.openai.com">
+                ChatGPT OpenAI开发的强大AI模型
+              </a>
+              <a href="https://kimi.moonshot.cn">
+                Kimi 月之暗面出品，中文处理能力强
+              </a>
+              <a href="https://www.deepseek.com">
+                DeepSeek 深度求索，国产开源AI
+              </a>
+              <a href="https://gemini.google.com">
+                Gemini Google开发的多模态AI
+              </a>
+              <a href="https://qianwen.aliyun.com">
+                千问 阿里云通义千问，中文大模型
+              </a>
+              <a href="https://www.trae.ai">
+                Trae AI创作工具
+              </a>
+              <a href="https://qoder.ai">
+                Qoder AI编程辅助工具
+              </a>
+              <a href="https://manus.im">
+                Manus AI写作工具
+              </a>
+              <a href="https://cursor.sh">
+                Cursor AI编程工具
+              </a>
+              <a href="https://claude.ai">
+                Claude Code AI编程助手
+              </a>
+              <a href="https://www.midjourney.com">
+                Midjourney AI绘画工具
+              </a>
+              <a href="https://www.xiaohongshu.com/user/profile/5ac5cc5411be107deceab7f9">
+                官方小红书：CC妈育见AI ↗ （在新标签页打开）
+              </a>
+              <a href="/articles/2026-global-parenting-roadmap">
+                2026 全球 AI 养育图谱：从技术小白到 AI 指挥官的进阶路径
+              </a>
+              <a href="/articles/ai-hallucination-detection">
+                当 AI 说谎时，你的孩子能发现吗？
+              </a>
+              <a href="/articles/three-prompt-games-for-kids">
+                今晚就能玩：3 个简单的小游戏，让孩子瞬间掌握 Prompt 核心技巧
+              </a>
+              <a href="/ai-news">
+                AI教育资讯
+              </a>
+              <a href="/faq">
+                常见问题
+              </a>
+              <a href="mailto:contact@ccma-ai.com">
+                Email contact@ccma-ai.com
+              </a>
+            </div>
+          </details>
+        </footer>
+      </main>
     </div>
   );
 }
